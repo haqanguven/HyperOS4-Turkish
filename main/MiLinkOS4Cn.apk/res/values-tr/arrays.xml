@@ -97,6 +97,11 @@
         <item>Ara bağlantı/Bildirimler</item>
         <item>Cihazlar arası bildirimler</item>
     </string-array>
+    <string-array name="settings_search_unlock_device">
+        <item>Cihazlar arası kilit açma</item>
+        <item>Cihazlar arası bağlantı/kilit açma</item>
+        <item>Cihazlar arası kilit açma</item>
+    </string-array>
     <string-array name="settings_search_upay">
         <item>Cihazlar arası ödemeler</item>
         <item>Ara bağlantı/Cihazlar arası ödemeler</item>

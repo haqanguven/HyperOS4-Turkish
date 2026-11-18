@@ -11,7 +11,7 @@
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Kontrol+</string>
     <string name="abc_menu_delete_shortcut_label">Sil</string>
-    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_enter_shortcut_label">Giriş</string>
     <string name="abc_menu_function_shortcut_label">İşlev+</string>
     <string name="abc_menu_meta_shortcut_label">Meta+</string>
     <string name="abc_menu_shift_shortcut_label">Üst karakter+</string>
@@ -120,9 +120,9 @@ bulamıyor musunuz?"</string>
     <string name="appfunctions_connect_settings_screen_projection_help">Yayın yardımı</string>
     <string name="appfunctions_connect_settings_set_key_not_exist">Ayar öğesi mevcut değil veya bu ayar yöntemini desteklemiyor</string>
     <string name="appfunctions_connect_settings_set_key_not_unlocked">Lütfen ayarları yapmadan önce telefonun kilidini açın</string>
-    <string name="appfunctions_connect_settings_share_camera_page">"Video görüşmeleri veya belge tarama için aynı hesaptaki başka bir cihazın kamera girişi olarak bir HyperOS cihazının kamerasını kullanır"</string>
+    <string name="appfunctions_connect_settings_share_camera_page">Video görüşmeleri veya belge tarama için aynı hesaptaki başka bir cihazın kamera girişi olarak bir HyperOS cihazının kamerasını kullanır</string>
     <string name="appfunctions_connect_settings_share_clipboard_page">Aynı Xiaomi hesabındaki HyperOS cihazları arasında pano içeriğini senkronize eder. Bir cihazda kopyalayın ve diğerinde yapıştırın</string>
-    <string name="appfunctions_connect_settings_share_launcher_page">Çalışan uygulamaları, sorunsuz görev devamlılığı için telefondan yakındaki tabletlere, TV'lere veya bilgisayarlara aktarır. Aynı Xiaomi hesabında HyperOS yüklü tüm cihazları gerektirir</string>
+    <string name="appfunctions_connect_settings_share_launcher_page">"Çalışan uygulamaları, sorunsuz görev devamlılığı için telefondan yakındaki tabletlere, TV'lere veya bilgisayarlara aktarır. Aynı Xiaomi hesabında HyperOS yüklü tüm cihazları gerektirir"</string>
     <string name="appfunctions_connect_settings_share_notification_page">Aynı Xiaomi hesabındaki HyperOS cihazları arasında uygulama bildirimlerini ve gelen arama uyarılarını senkronize eder</string>
     <string name="appfunctions_connect_settings_summary_global_v2">"Xiaomi hesabınıza giriş yapmış yakındaki cihazları otomatik olarak keşfeder ve birden fazla cihazda çeşitli görevler gerçekleştirmek için birbirine bağlar. Kullanmadan önce Wifi ve Bluetooth'u açın"</string>
     <string name="appfunctions_connect_settings_summary_relay_app">Xiaomi hesabınıza giriş yapmış cihazlar arasında aynı uygulamayı kullanın. Telefonlar, tabletler ve bilgisayarlar için desteklenir</string>
@@ -137,7 +137,7 @@ bulamıyor musunuz?"</string>
     <string name="ask_for_using_camera">İzin vermek için cihazın kilidini açın</string>
     <string name="ask_for_using_camera_car">"EV'nin ana ekranı bu cihazın kamera akışına erişiyor. Seçenekleri yönetmek için kilidi açın"</string>
     <string name="audio_record_des">Mobil cihazınızdan harici monitörlere ses iletmek içindir</string>
-    <string name="audio_virtualization_camera_dist_permission_subtitle">Bu cihazın diğer cihazlardaki kameraları kullanmasına ve diğer cihazların da bu cihazın kamerasını kullanmasına cihazlar arası video ve fotoğraf çekimi için izin verilsin mi?"</string>
+    <string name="audio_virtualization_camera_dist_permission_subtitle">Bu cihazın diğer cihazlardaki kameraları kullanmasına ve diğer cihazların da bu cihazın kamerasını kullanmasına cihazlar arası video ve fotoğraf çekimi için izin verilsin mi?\"</string>
     <string name="audio_virtualization_mic_dist_permission_subtitle">Diğer cihazların cihazlar arası kayıt veya aramalar için bu cihazın mikrofonuna erişmesine izin verilsin mi?</string>
     <string name="aw_allow_access_milink_cancel">İptal et</string>
     <string name="aw_allow_access_milink_confirm">İzin ver</string>
@@ -217,7 +217,7 @@ bulamıyor musunuz?"</string>
     <string name="camera_composed_title">Bu cihazın kamerasıyla birleştir</string>
     <string name="camera_composed_using_title">Birleştirilmiş kameralar</string>
     <string name="camera_connect_fail">Bağlantı kurulamadı. Tekrar deneyin</string>
-    <string name="camera_connecting">"%s, bu cihazın kamerasını kullanmak istiyor</string>
+    <string name="camera_connecting">\"%s, bu cihazın kamerasını kullanmak istiyor</string>
     <string name="camera_connecting_description">Bağlanılıyor</string>
     <string name="camera_connecting_device">%s cihazına bağlanılıyor</string>
     <string name="camera_count_tip">Tüm kameralar</string>
@@ -395,11 +395,9 @@ bulamıyor musunuz?"</string>
     <string name="circulate_card_audio_change_phone_title">Telefon sesine geç</string>
     <string name="circulate_card_audio_playing_pad_title">Tablet sesi kullanılıyor</string>
     <string name="circulate_card_audio_playing_phone_title">Telefon sesi kullanılıyor</string>
-    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
     <string name="circulate_card_car_tv_gesture_ok_title">Onaylamak için kontrol alanına dokunun</string>
     <string name="circulate_card_car_tv_gesture_panel_line1">Yukarı, aşağı, sola veya sağa yönlendirmek için kaydırın</string>
     <string name="circulate_card_car_tv_gesture_panel_line2">Onaylamak için dokunun</string>
-    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
     <string name="circulate_card_car_tv_gesture_slide_title">Değiştirmek için kontrol alanını kaydırın</string>
     <string name="circulate_card_disconnect">Bağlantıyı kes</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereo sistem</string>
@@ -513,9 +511,9 @@ diğer cihazlara sürükleyip bırakın"</string>
     <string name="circulate_cta_premission_mac_address_subtitle">Yakındaki cihazları keşfetmek içindir</string>
     <string name="circulate_cta_premission_obtain_information_subtitle">Kayıt veya yayın sırasında bu özelliği sağlayan hizmet, ses, şifreler, ödeme bilgileri, fotoğraflar ve fotoğraflar gibi hassas bilgiler de dahil olmak üzere ekranınızda görüntülenen veya cihazınızda oynatılan her türlü hassas bilgiyi yakalayabilir</string>
     <string name="circulate_cta_premission_read_call_log_subtitle">Ekran yansıtma sırasında aramaların cihazlar arasında aktarılması içindir</string>
-    <string name="circulate_cta_premission_read_call_log_subtitle_v2">Home screen+ kullanılırken aramaların cihazlar üzerinden yanıtlanabilmesi içindir</string>
-    <string name="circulate_cta_premission_sound_subtitle">Görüntü aktarımı ve ekran yansıtma sırasında cihaz sesinin kaydedilmesi içindir</string>
+    <string name="circulate_cta_premission_read_call_log_subtitle_v2">Ana ekran+ kullanılırken aramaların cihazlar üzerinden yanıtlanabilmesi içindir</string>
     <string name="circulate_cta_premission_sound_subtitle">Yayınlama ve ekran yansıtma sırasında yerel ses kaydı içindir</string>
+    <string name="circulate_cta_premission_sound_subtitle_v2">Yayınlama ve yansıtma sırasında cihaz sesini kaydetmek ve cihazlar arası kontroller için cihaz yönelimini belirlemek amacıyla</string>
     <string name="circulate_cta_premission_sound_title">Ses kaydet</string>
     <string name="circulate_cta_premission_storage_pad_title">Depolama alanına eriş ve ögeleri kaydet</string>
     <string name="circulate_cta_premission_storage_subtitle">Bu cihazdan içerik yayınlamak ve aktarmak içindir</string>
@@ -570,6 +568,7 @@ diğer cihazlara sürükleyip bırakın"</string>
     <string name="circulate_headset_back_to_box_title_pad">Kulaklığı bu cihazla eşleştir</string>
     <string name="circulate_headset_back_to_box_title_phone">Kulaklığı bu cihazla eşleştir</string>
     <string name="circulate_headset_back_to_box_title_tv">Kulaklıklarınızı eşleştirin</string>
+    <string name="circulate_headset_control_anc_adaptive">Uyarlanabilir</string>
     <string name="circulate_headset_control_anc_clear">Temizle</string>
     <string name="circulate_headset_control_anc_disable_hint">Kulaklık ikili bir cihaza bağlı. Bu cihazda yalnızca kulaklığın ses seviyesi ayarlanabilir</string>
     <string name="circulate_headset_control_anc_noise_cancel">İptal et</string>
@@ -682,7 +681,7 @@ bulamıyor musunuz?"</string>
     <string name="circulate_phone_card_use_camera">Telefonun kamerasını kullan</string>
     <string name="circulate_phone_card_use_cellular">Telefonun mobil verilerini kullan</string>
     <string name="circulate_phone_card_use_desktop">Telefonun ana ekranını görüntüle</string>
-    <string name="circulate_phone_card_use_desktop_v1">"Ana ekran+ı aç"</string>
+    <string name="circulate_phone_card_use_desktop_v1">Ana ekran+ı aç</string>
     <string name="circulate_phone_card_using_camera">Telefonun kamerası kullanılıyor</string>
     <string name="circulate_phone_card_using_cellular">Telefonun mobil verileri kullanılıyor</string>
     <string name="circulate_phone_card_using_cellular_wifi">Telefonun wifi sinyalini kullan</string>
@@ -756,7 +755,7 @@ bulamıyor musunuz?"</string>
     <string name="common_google_play_services_notification_channel_name">Google Play hizmetlerinin kullanılabilirliği</string>
     <string name="common_google_play_services_notification_ticker">Google Play hizmetleri hatası</string>
     <string name="common_google_play_services_unknown_issue">%1$s, Google Play hizmetleriyle ilgili sorun yaşıyor. Lütfen tekrar deneyin</string>
-    <string name="common_google_play_services_unsupported_text">"%1$s, cihazınız tarafından desteklenmeyen Google Play hizmetleri olmadan çalışmaz."</string>
+    <string name="common_google_play_services_unsupported_text">%1$s, cihazınız tarafından desteklenmeyen Google Play hizmetleri olmadan çalışmaz.</string>
     <string name="common_google_play_services_update_button">Güncelle</string>
     <string name="common_google_play_services_update_text">%1$s, Google Play hizmetlerini güncellemediğiniz sürece çalışmaz</string>
     <string name="common_google_play_services_update_title">Google Play hizmetlerini güncelle</string>
@@ -872,14 +871,17 @@ Televizyonlarda yemek siparişi ve araç çağırma uygulamalarıyla, tablet ve 
     <string name="connect_settings_share_notification_mi_device_category_v3">Bildirimleri yakındaki cihazlarla senkronize edin</string>
     <string name="connect_settings_share_notification_mi_device_v2">Xiaomi tablet veya televizyon</string>
     <string name="connect_settings_share_notification_mi_device_v3">Xiaomi tablet, bilgisayar veya televizyon</string>
+    <string name="connect_settings_share_notification_mi_device_v4">Xiaomi tablet, bilgisayar ve televizyon</string>
     <string name="connect_settings_share_notification_more_feature">Daha fazla özellik</string>
     <string name="connect_settings_share_notification_other_important">Ek senkronizasyon seçenekleri</string>
     <string name="connect_settings_share_notification_other_important_summary">"Xiaomi telefonunuzdan gelen düşük pil uyarılarını Xiaomi tablet ve bilgisayarlarda, yemek siparişi ve taksi çağırma uyarılarını ise Xiaomi TV'lerde görüntüleyin"</string>
     <string name="connect_settings_share_notification_other_important_title">"Xiaomi tabletler, bilgisayarlar ve TV'lerle senkronize edin"</string>
+    <string name="connect_settings_share_notification_other_important_v2">Diğer bildirimler</string>
     <string name="connect_settings_share_notification_other_mi_local_device">Yerel bildirimleri diğer Xiaomi telefonda görüntüleniyor</string>
     <string name="connect_settings_share_notification_pad_local">Xiaomi tabletinizde bu cihazdan gelen bildirimleri göster</string>
     <string name="connect_settings_share_notification_pad_mi_device_summary">Xiaomi telefonunuzdaki uygulama bildirimlerini bu cihazda gösterin. Telefonunuzda hangi bildirimlerin senkronize edileceğini Ayarlar > Bağlantı > Cihazlar arası bildirimler bölümünden seçin</string>
     <string name="connect_settings_share_notification_pad_mi_device_title">Uygulama bildirimleri</string>
+    <string name="connect_settings_share_notification_pc_local">Bu cihazdan gelen bildirimleri bilgisayarlarınızda gösterin</string>
     <string name="connect_settings_share_notification_receive_tab">Al</string>
     <string name="connect_settings_share_notification_receive_tab_device_category">Mevcut cihazlar</string>
     <string name="connect_settings_share_notification_receive_tab_device_category_v2">Bu cihazlardan alın</string>
@@ -904,6 +906,7 @@ Televizyonlarda yemek siparişi ve araç çağırma uygulamalarıyla, tablet ve 
     <string name="connect_settings_share_notification_send_tab_device_category">Telefonla senkronize et</string>
     <string name="connect_settings_share_notification_send_tab_device_category_v2">Yerel bildirimleri diğer telefonumla senkronize et</string>
     <string name="connect_settings_share_notification_send_tab_device_category_v3">Mevcut cihazlar</string>
+    <string name="connect_settings_share_notification_send_tab_device_category_v4">Kullanılabilir cihazlar</string>
     <string name="connect_settings_share_notification_send_tab_not_found_device_summary">Yukarıdaki talimatları uyguladığınızdan emin olun. Tekrar denemek için yenileye dokunun</string>
     <string name="connect_settings_share_notification_send_tab_summary">"Aynı hesaba giriş yapmış telefonlarda, tabletlerde veya televizyonlar bu cihazdan gelen bildirimleri gösterin.
 *Desteklenen özellikler: Telefonlar aramaları, mesajları ve uygulama bildirimlerini görüntüleyebilir; televizyon teslimat ve taksi çağırma uyarılarını görüntüleyebilir; tabletler ve bilgisayarlar telefonunuzdan gelen düşük pil uyarılarını görüntüleyebilir"</string>
@@ -914,6 +917,7 @@ Televizyonlarda yemek siparişi ve araç çağırma uygulamalarıyla, tablet ve 
 • Tablete senkronize etme: Tabletiniz yakınınızda olmalı, aynı Xiaomi hesabına giriş yapmış ve aynı ağa bağlı olmalı veya Ana ekran+ özelliğini kullanmalıdır"</string>
     <string name="connect_settings_share_notification_send_tab_summary_v4">"• Bu cihaz kilitliyken bu cihazdan gelen bildirimler aynı hesaba giriş yapılmış telefonlarda, tabletlerde, bilgisayarlarda, TV'lerde veya saatlerde görüntülenebilir.
 • Telefonlarda aramaları, mesajları veya uygulama bildirimlerini, TV'lerde yemek siparişi ve taksi çağırma bildirimlerini ve tabletlerde ve bilgisayarlarda düşük pil bildirimlerini görüntüleyebilirsiniz"</string>
+    <string name="connect_settings_share_notification_send_tab_summary_v5">Bu cihaz kilitliyken aldığınız bildirimler; aynı hesapla oturum açılmış telefonlarda, tabletlerde, bilgisayarlarda, televizyonlarda veya bağlı saatlerde görüntülenebilir.</string>
     <string name="connect_settings_share_notification_send_tab_v2">Diğer cihazlarla senkronize et</string>
     <string name="connect_settings_share_pay">Tanıtım bilgisi</string>
     <string name="connect_settings_summary">Xiaomi hesabınızda oturum açmış yakındaki cihazları keşfedin ve bunları Xiaomi akıllı sese ekleyin. <a href="%1$s">Daha fazla bilgi edinin</a></string>
@@ -923,6 +927,8 @@ Televizyonlarda yemek siparişi ve araç çağırma uygulamalarıyla, tablet ve 
     <string name="connect_settings_summary_global">Xiaomi hesabınızda oturum açmış yakındaki cihazları keşfedin ve Mi akıllı sese ekleyin</string>
     <string name="connect_settings_summary_global_v2">"Xiaomi hesabınızda oturum açmış yakındaki cihazları otomatik olarak keşfedin ve birden fazla cihazda çeşitli görevleri gerçekleştirmek için bunları birbirine bağlayın.
 Kullanmadan önce wifi ve bluetooth'u açın"</string>
+    <string name="connect_settings_summary_hyper_mind">Bu özellik, alışkanlıklarınızı öğrenir ve bunları akıllı ev cihazlarınızı kontrol etmek için kullanır. Mi yapay zeka tarafından desteklenmektedir</string>
+    <string name="connect_settings_summary_hyper_mind_new">"Xiaomi HyperMind'ın yakındaki cihazları alışkanlıklarınıza göre kontrol etmesine izin verin"</string>
     <string name="connect_settings_summary_internet_free">Aynı hesapla diğer bağlı cihazlardan bu cihaza erişimi yönetin</string>
     <string name="connect_settings_summary_relay_app">Başka bir cihazda aynı uygulamadaki görevlere devam edin</string>
     <string name="connect_settings_summary_relay_app_v2">Başka bir cihazda aynı uygulamadaki görevlere devam edin</string>
@@ -940,7 +946,11 @@ Kullanmadan önce wifi ve bluetooth'u açın"</string>
     <string name="connect_settings_summary_share_notification_phone">Bu cihaz kilitliyken kullanımda olan yakındaki tabletlerde veya bilgisayarlarda bildirimleri gösterin</string>
     <string name="connect_settings_summary_share_notification_phone_v2">Telefonunuzdan gelen önemli bildirimleri televizyonunuzda, tabletinizde ve bilgisayarınızda gösterin</string>
     <string name="connect_settings_summary_share_pay">Önemli</string>
+    <string name="connect_settings_summary_unlock_device">Bu cihazın kilidini aynı hesapla oturum açılmış yakındaki cihazlar aracılığıyla açın</string>
+    <string name="connect_settings_summary_upay">İşlemi bir cihazda başlatıp ödemeyi başka bir cihazda tamamlayın</string>
     <string name="connect_settings_summary_v2_china">"Xiaomi hesabınızda oturum açmış yakındaki cihazları otomatik olarak keşfedin ve bunları birbirine bağlayarak birden fazla cihazda çeşitli görevleri gerçekleştirin. Kullanmadan önce wifi'i ve bluetooth'u açın. %1$s Daha fazla bilgi"</string>
+    <string name="connect_settings_unlock_device">Cihazlar arası kilit açma</string>
+    <string name="connect_settings_upay">Cihazlar arası ödemeler</string>
     <string name="connect_settings_user_agreement">Kullanıcı sözleşmesi</string>
     <string name="connect_settings_withdraw_consent">İzini geri al</string>
     <string name="connection_failed">Kamera bağlanılamadı</string>
@@ -955,7 +965,6 @@ Kullanmadan önce wifi ve bluetooth'u açın"</string>
     <string name="current_wifi_tv">Mevcut ağ</string>
     <string name="date_picker_lunar">Çin geleneksel takvimi</string>
     <string name="date_time_picker_dialog_title">Tarih ve saati ayarla</string>
-    <string name="date_to_now">Başlangıç ​​%1$s</string>
     <string name="debug_mode_idm_version">IDM sürümü</string>
     <string name="debug_mode_list_desc">Varsayılan olarak yalnızca cihaz adı görüntülenir</string>
     <string name="debug_mode_list_title">Cihaz listesi ayrıntılı verileri gösterir</string>
@@ -1004,6 +1013,7 @@ Kullanmadan önce wifi ve bluetooth'u açın"</string>
     <string name="dialog_close">Kapat</string>
     <string name="dialog_confirm_button">Tamam</string>
     <string name="dialog_confirm_remote_status">"%1$'ın durumunu kontrol et"</string>
+    <string name="dialog_confirm_remote_status_content">Kurulum tamamlanamadı. %1$s cihazınızın açık olduğundan ve ağa bağlı olduğundan emin olun</string>
     <string name="dialog_connect_fail">Bağlanılamadı</string>
     <string name="dialog_connect_retry">Tekrar denemek için dokunun</string>
     <string name="dialog_connect_verify_perssion">Önce televizyonunuzda yansıtmaya izin verin</string>
@@ -1012,9 +1022,14 @@ Kullanmadan önce wifi ve bluetooth'u açın"</string>
     <string name="dialog_connecting">Bağlanıyor</string>
     <string name="dialog_copy_it">Kopyala</string>
     <string name="dialog_enable_remote_notification">%1$s cihazınızda cihazlar arası bildirimlere izin verin</string>
+    <string name="dialog_enable_remote_notification_content">Kurulum tamamlanamadı. %1$s cihazınızda Ayarlar > Bağlantı Özellikleri > Cihazlar arası bildirimler kısmından bildirimlerin bu cihaza iletilmesine izin verdiğinizden emin olun</string>
     <string name="dialog_enable_remote_notification_content_v2">Bu ayar geçici olarak kullanılamıyor. Yerel bildirimleri almak için lütfen Ayarlar > Cihaz bağlantısı > Cihazlar arası bildirimler > Yerel bildirimleri senkronize et bölümünde %1$s seçeneğinin etkinleştirildiğinden emin olun</string>
     <string name="dialog_fine_location_permission_message_connectivity">Bağlantı sisteminin normal şekilde çalışabilmesi için hassas konum erişimine ihtiyaç duyar</string>
     <string name="dialog_incoming_call_instruction">"%1$s'nizde yanıtlayın"</string>
+    <string name="dialog_incoming_call_notification">%1$s üzerinde gelen arama</string>
+    <string name="dialog_incoming_message_notification">%1$s üzerinde yeni mesaj</string>
+    <string name="dialog_incoming_qq_notification">%1$s üzerinde yeni QQ mesajı</string>
+    <string name="dialog_incoming_wechat_notification">%1$s üzerinde yeni WeChat mesajı</string>
     <string name="dialog_know_it">Tamam</string>
     <string name="dialog_location_permission_message">Bu uygulamanın yakındaki harici monitörleri bulabilmesi için konumunuza erişmesi gerekiyor. Olası hataları önlemek için bu izni verirken her zaman izin veri seçin</string>
     <string name="dialog_location_permission_title">İzinler gerekli</string>
@@ -1035,8 +1050,8 @@ Kullanmadan önce wifi ve bluetooth'u açın"</string>
     <string name="dialog_nfc_cast_wifi_off">NCF kullanarak yayın yapabilmek için wifi açın. Şimdi açılsın mı?</string>
     <string name="dialog_no_device_message">&lt;Data>1. Telefonunuzu ve televizyonunuzu aynı wifi ağına bağlayın.&lt;br>&lt;br>2. Bazı TV modellerinde bu özellik yalnızca ekran yansıtma açık olduğunda mevcuttur. Daha fazla bilgi edinmek için &lt;a href=milink://com.milink.service/specification>\"Yardım\"ı&lt;/a>görüntüleyin&lt;/Data></string>
     <string name="dialog_no_device_message_china">&lt;Data>1. Telefonunuzu ve televizyonunuzu aynı wifi ağına bağlayın.&lt;br>&lt;br>2. Bazı TV modellerinde bu özellik yalnızca ekran yansıtma açık olduğunda mevcuttur. Daha fazla bilgi edinmek için &lt;a href=milink://com.milink.service/specification>\"Yardım\"ı&lt;/a>görüntüleyin&lt;/Data></string>
-    <string name="dialog_no_device_message_new">&lt;Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Connect your TV and phone to the same Wi-Fi network.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Some TVs need to have screen mirroring turned on to be discoverable. &lt;a href=milink://com.milink.service/specification>View help&lt;/a> for details.&lt;/Data></string>
-    <string name="dialog_no_device_message_new_china">&lt;Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Connect your TV and phone to the same WLAN network.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Some TVs need to have screen mirroring turned on to be discoverable. &lt;a href=milink://com.milink.service/specification>View help&lt;/a> for details.&lt;/Data></string>
+    <string name="dialog_no_device_message_new">&lt;Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Televizyonunuzu ve telefonunuzu aynı Wi-Fi ağına bağlayın.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Bazı televizyonların bulunabilmesi için ekran yansıtmanın açık olması gerekir. Ayrıntılar için &lt;a href=milink://com.milink.service/specification>yardım sayfasına&lt;/a> bakın.&lt;/Data></string>
+    <string name="dialog_no_device_message_new_china">&lt;Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Televizyonunuzu ve telefonunuzu aynı WLAN ağına bağlayın.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Bazı televizyonların bulunabilmesi için ekran yansıtmanın açık olması gerekir. Ayrıntılar için &lt;a href=milink://com.milink.service/specification>yardım sayfasına&lt;/a> bakın.&lt;/Data></string>
     <string name="dialog_ok">Tamam</string>
     <string name="dialog_only_suport_content">Fotoğraf, video veya müzik yayınlayın</string>
     <string name="dialog_open_remote_switch_content">Ayarlar uygulanamadı. %1$s cihazınızın bu cihazla aynı hesaba giriş yapmış ve aynı ağa bağlı olduğundan emin olun</string>
@@ -1045,8 +1060,16 @@ Kullanmadan önce wifi ve bluetooth'u açın"</string>
     <string name="dialog_please_make_sure_tv_ok_or_help">"Kablosuz döküm özelliğinin hedef cihazda açık olduğundan emin olun
 Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="dialog_recent_connected">Son kullanılanlar</string>
+    <string name="dialog_remote_app_uninstall">%2$s uygulaması %1$s cihazından kaldırıldı</string>
+    <string name="dialog_remote_app_uninstall_content">%2$s uygulamasını %1$s cihazınıza yükleyin ve tekrar deneyin</string>
+    <string name="dialog_remote_authorization">%1$s cihazında izinleri verin</string>
+    <string name="dialog_remote_authorization_content">Birbirine bağlılık uygulamasına %1$s cihazında bildirim izinleri verin</string>
+    <string name="dialog_reset_app_subscribe">%1$s cihazından bildirimlere izin verin</string>
+    <string name="dialog_reset_app_subscribe_content">%2$s, daha önce %1$s cihazınızdan kaldırılmıştı. Bu cihazda uygulama bildirimleri alınamıyor. Ayarlarınızı değiştirin ve tekrar deneyin</string>
     <string name="dialog_reset_app_subscribe_content_v2">Bazı uygulamalar daha önce %1$s cihazınızdan kaldırılmıştı ve bu nedenle bu cihazda bildirimlerini alamayacaksınız. Bildirim senkronizasyonunu yeniden kurun</string>
     <string name="dialog_reset_app_subscribe_multi">Bildirim ayarlarını değiştir</string>
+    <string name="dialog_reset_app_subscribe_multi_2_content">%2$s ve %3$s daha önce %1$s cihazınızdan kaldırılmıştı. Bu cihazda uygulama bildirimleri alınamıyor. Ayarlarınızı değiştirin ve tekrar deneyin</string>
+    <string name="dialog_reset_app_subscribe_multi_3_content">%2$s, %3$s ve %4$s daha önce %1$s cihazınızdan kaldırılmıştı. Bu cihazda uygulama bildirimleri alınamıyor. Ayarlarınızı değiştirin ve tekrar deneyin</string>
     <string name="dialog_retry">Tekrar dene</string>
     <string name="dialog_scan_message">"1. Telefonunuzu ve TV'yi aynı wifi ağına bağlayın
 
@@ -1074,9 +1097,18 @@ Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="dialog_show_help_v1">Yardımı görüntüle</string>
     <string name="disconnect">Yansıtmayı durdur</string>
     <string name="disconnect_access">Bağlantıyı kes</string>
+    <string name="dist_camera_glasses_card_caller_text">Bu gözlüğün kamerası kullanılıyor</string>
+    <string name="dist_camera_pad_card_called_end_text">Kamera bu tablet tarafından kullanılıyor</string>
+    <string name="dist_camera_pad_card_caller_text">Bu tabletin kamerası kullanılıyor</string>
+    <string name="dist_camera_pad_setting_page_sub_switch_title">Kullanılabilir cihazlar</string>
+    <string name="dist_camera_pad_setting_page_subtitle">Xiaomi hesabınızla oturum açılmış yakındaki telefon ve tabletlerde görüntülü görüşme veya canlı yayın yaparken, çekim açısını ayarlamak için tabletinizin kamerasını kullanın</string>
+    <string name="dist_camera_pad_setting_page_title">Cihazlar arası kamera</string>
     <string name="dist_camera_pad_switch_off_toast_button_text">Tamam</string>
     <string name="dist_camera_pad_switch_off_toast_subtitle">Tabletinizde Ayarlar > Bağlantı bölümünden cihazlar arası kamera özelliğini açın</string>
     <string name="dist_camera_pad_switch_off_toast_title">Cihazlar arası kamera özelliğini açın</string>
+    <string name="dist_camera_phone_card_called_end_text">Kamera bu telefon tarafından kullanılıyor</string>
+    <string name="dist_camera_phone_card_caller_text">Bu telefonun kamerası kullanılıyor</string>
+    <string name="dist_camera_phone_setting_page_subtitle">Xiaomi hesabınızla oturum açılmış yakındaki telefonlarda, tabletlerde ve bilgisayarlarda görüntülü görüşme veya canlı yayın yaparken çekim açısını ayarlamak için telefonunuzun kamerasını kullanın</string>
     <string name="dist_camera_phone_switch_off_toast_button_text">Tamam</string>
     <string name="dist_camera_phone_switch_off_toast_subtitle">Telefonunuzda Ayarlar > Cihazlar arası bağlantı bölümünden cihazlar arası kamera özelliğini açın</string>
     <string name="dist_camera_phone_switch_off_toast_title">Cihazlar arası kamera özelliğini açın.</string>
@@ -1094,7 +1126,7 @@ Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="dp_in_low_battery_message">"Pil seviyesi %s'nin altında. Lütfen kısa süre içinde şarj edin"</string>
     <string name="dp_in_no_signal_exit">"Ekran uzantısı Pro'yu kapatın"</string>
     <string name="dp_in_no_signal_subtitle">Cihazın bağlı olduğundan emin olun</string>
-    <string name="dp_in_no_signal_title">"Cihaz sinyali algılanamadı"</string>
+    <string name="dp_in_no_signal_title">Cihaz sinyali algılanamadı</string>
     <string name="dp_in_notification_subtitle">Bu modda tablet yalnızca ekran olarak çalışır</string>
     <string name="dp_in_notification_title">"Ekran uzantısı Pro'yu açın"</string>
     <string name="dual_wifi_warning_china">Çift wifi ağını kapatın ve tekrar deneyin</string>
@@ -1113,6 +1145,8 @@ Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="earthly_branches_you">20</string>
     <string name="earthly_branches_zi">11</string>
     <string name="edit_device_group">Cihaz grupları</string>
+    <string name="empty" />
+    <string name="enable_remote_notification_to_local">Bildirim alınamıyor. Bildirimlerin bu cihaza iletilmesine izin vermek için %1$s cihazınızda Ayarlar > Bağlantı özellikleri > Cihazlar arası bildirimler yolunu izleyin</string>
     <string name="enable_remote_notification_to_local_v2">Şu anda bildirim alamıyorsunuz. Bildirimlerin cihaza senkronize edilmesi için lütfen Ayarlar > Cihaz bağlantısı > Cihazlar arası bildirimler > Yerel bildirimleri senkronize et bölümünde %1$s seçeneğinin etkinleştirildiğinden emin olun</string>
     <string name="enable_screen_projection_summary">Ekran içeriklerini harici bir ekrana yansıtın</string>
     <string name="enable_screen_projection_summary_new">"Mobil cihaz ekranını yakındaki TV'lere ve diğer harici monitörlere yayınlayın"</string>
@@ -1155,6 +1189,7 @@ Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="find_device_popup_content_single_tablet">Birisi bu cihazı %1$s kullanarak arıyor</string>
     <string name="find_device_popup_content_tablet">%1$s, %2$s kullanarak bu cihazı arıyor</string>
     <string name="find_device_title">Cihazda ses çalınıyor</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -1231,9 +1266,25 @@ Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="global_privacy_positive">Kabul et</string>
     <string name="global_privacy_screencast">Kayıt veya yayın sırasında bu özelliği sağlayan hizmet, ses, şifreler, ödeme bilgileri, fotoğraflar ve mesajlar gibi hassas bilgiler dahil olmak üzere ekranınızda görüntülenen veya cihazınızdan oynatılan her türlü hassas bilgiyi yakalayabilir</string>
     <string name="global_privacy_tip">Temel hizmetleri size sunabilmek ve yansıtma işlemini optimize edebilmek için gerekli kişisel bilgilerinizi toplamamız gerekmektedir. <a href="%1$s">Gizlilik politikamızda</a> topladığımız bilgileri nasıl işlediğimizi öğrenebilirsiniz. İstediğiniz zaman ayarlar menüsünden Gizlilik politikasına verdiğiniz izni geri çekebilirsiniz</string>
+    <string name="google_application_id" />
+    <string name="guide_confirm_button_text">Başlat</string>
+    <string name="guide_exit_button_content_description">Çıkış</string>
     <string name="guide_mask_btn">Başla</string>
     <string name="guide_mask_desc">Kartı basılı tutun, ardından PIN kodunu girerek kontrol merkezi ve Xiaomi akıllı merkezinde en üstte tutun</string>
     <string name="guide_mask_title">Yepyeni Xiaomi akıllı merkez</string>
+    <string name="guide_next_button_text">Daha fazla bilgi edin</string>
+    <string name="guide_page_subtitle_1">Ses kartını bir hoparlöre veya televizyona sürükleyerek oynatmayı başka bir cihazda devam ettirin</string>
+    <string name="guide_page_subtitle_1_pad">Ses kartını bir hoparlöre veya televizyona sürükleyerek oynatmayı başka bir cihazda devam ettirin</string>
+    <string name="guide_page_subtitle_2">Cihazınızın ekranını yansıtmak için ekran görüntüsünü içeren kartı bir tablete, bilgisayara veya televizyona sürükleyin</string>
+    <string name="guide_page_subtitle_2_pad">Cihazınızın ekranını yansıtmak için ekran görüntüsünü içeren kartı bir televizyona sürükleyin</string>
+    <string name="guide_page_subtitle_3">Uygulamayı Mi akıllı sese sürükleyin ve mevcut işleminize devam etmek istediğiniz cihazı seçin</string>
+    <string name="guide_page_subtitle_earphones">Kulaklıklarınızın bağlantısını hızlıca başka bir cihaza aktarmak için kulaklık kartını telefonunuz, tabletiniz ve televizyon arasında sürükleyin</string>
+    <string name="guide_page_title_1">Ses oynatma</string>
+    <string name="guide_page_title_1_pad">Ses oynatma</string>
+    <string name="guide_page_title_2">Ekran yansıtma</string>
+    <string name="guide_page_title_2_pad">Ekran yansıtma</string>
+    <string name="guide_page_title_3">Uygulamalar</string>
+    <string name="guide_page_title_earphones">Hızlı geçiş</string>
     <string name="hang_up">Ekranı kapat</string>
     <string name="hang_up_alert_dialog_content">Cihazınızın ekranı kapalıyken yansıtmaya devam edin. Bu özellik pil tüketimini azaltır. Ekranı tekrar açmak için güç tuşuna basın</string>
     <string name="hang_up_alert_dialog_neg">İptal et</string>
@@ -1244,6 +1295,7 @@ Eğer bağlantı sorunu yaşıyorsanız yardım için görüntüleyin"</string>
     <string name="head_toast_success">Başarıyla bağlanıldı</string>
     <string name="headset_circulate_card_default_title">Kulaklıklar bağlı</string>
     <string name="headset_circulate_card_glasses_title">Gözlükler birbirine bağlıdır.</string>
+    <string name="headset_circulate_connect_success">Bağlı</string>
     <string name="headset_content_description">Bu cihaza bağlı kulaklıklar. Etkinleştirmek için iki kez basın. İki parmağınızla basın ve oynatmayı aktarmak için sürükleyin</string>
     <string name="headset_content_description_global">Bu cihaza bağlı kulaklıklar. Etkinleştirmek için iki kez basın</string>
     <string name="heavenly_stems_bing">3</string>
@@ -1304,11 +1356,11 @@ Not: Eski televizyonlar farklı ağlarda yayın yapmayı desteklemeyebilir
 %2$d. Ağ ortamının kararlı olduğundan emin olun. Değilse yönlendiricinizi yeniden başlatmayı deneyin veya %3$d GHz ağ bandına geçin
 %4$d. Xiaomi TV'ye yayın yaparken TV'deki kablosuz yayın özelliğini açın. Bağlanırken yayın sayfasında kalın
 %5$d. Şirketler ve okullar gibi bazı büyük halka açık ağlar aynı ağ üzerindeki cihazları keşfetme özelliğini desteklemez"</string>
-    <string name="help_page_text_13_desc_1_new">"%1$d. Xiaomi TV'ye yayın yapıyorsanız, TV'de "Miracast" özelliğini açın.
-%2$d. Xiaomi olmayan bir TV'ye yayın yapıyorsanız, "Miracast" (bazı cihazlarda "Kablosuz ekran", "Ekran yansıtma" veya "Çoklu ekran etkileşimi" olarak da adlandırılır) özelliğini desteklediğinden ve açık olduğundan emin olun."</string>
+    <string name="help_page_text_13_desc_1_new">"%1$d. Xiaomi TV'ye yayın yapıyorsanız, TV'de \"Miracast\" özelliğini açın.
+%2$d. Xiaomi olmayan bir TV'ye yayın yapıyorsanız, \"Miracast\" (bazı cihazlarda \"Kablosuz ekran\", \"Ekran yansıtma\" veya \"Çoklu ekran etkileşimi\" olarak da adlandırılır) özelliğini desteklediğinden ve açık olduğundan emin olun."</string>
     <string name="help_page_text_13_desc_1_new_china">"%1$d. Telefonunuzun ve televizyonunuzun aynı wifi ağına bağlı olduğundan emin olun veya televizyonu aynı mobil erişim noktasına bağlayın.
 %2$d. Ağınızın stabil olduğundan emin olun. Yönlendiriciyi yeniden başlatmayı veya 5 GHz'lik bir yönlendiriciye geçmeyi deneyin.
-%4$d. Xiaomi TV'ye yayın yapıyorsanız, TV'de "Kablosuz ekran" özelliğini açmayı ve ana sayfada kalmayı deneyin.
+%4$d. Xiaomi TV'ye yayın yapıyorsanız, TV'de \"Kablosuz ekran\" özelliğini açmayı ve ana sayfada kalmayı deneyin.
 %5$d. Büyük kamu ağları (ofisler, okullar vb.), çoklu yayın izolasyonu nedeniyle cihaz keşfini engelleyebilir."</string>
     <string name="help_page_text_13_desc_2">"Bazı TV'ler yayın sırasında ağ dışı bağlantı kullanıyor. Bu cihazların ağ bağlantısının kesilmesi normaldir. Yayın bittikten sonra genellikle %1$d-%2$d saniye içinde yeniden bağlanırlar"</string>
     <string name="help_page_text_13_summary_1">Harici bir cihaza bağlanılamıyor</string>
@@ -1371,17 +1423,64 @@ Miracast özelliğini açmanız gerekirse, [MENU] tuşuna basın ve Uygulamalar�
 4. Herhangi bir sorunla karşılaşırsanız, bu sorunu Hizmetler &amp; geri bildirim uygulamamızı kullanarak bildirebilirsiniz"</string>
     <string name="help_page_text_end">Cihazınızın markası listede yoksa, yansıtma işlevi hakkında daha fazla bilgi almak için üretici ile iletişime geçin</string>
     <string name="hint_deivce">Desteklenen cihazları ve özellikleri görüntüleyin</string>
+    <string name="hint_not_support_toast">Bu uygulama bu özelliği desteklemiyor</string>
+    <string name="hint_sub_title">Xiaomi Hesabınızda oturum açmış yakındaki cihazları otomatik olarak bulur ve farklı cihazlarda çeşitli görevleri gerçekleştirmek için bağlar.</string>
     <string name="hint_text">Xiaomi akıllı ses üzerinden İnsan × Araba × Ev cihazlarınızı yönetebilirsiniz</string>
+    <string name="hm_always">Hatırla</string>
+    <string name="hm_always_execute">Her zaman</string>
+    <string name="hm_conflict_title">Duraklatılan düzen: %1$s</string>
+    <string name="hm_conflict_toast">Akıllı ev sahnesi veya otomasyonuyla çakışma var. Önce uygulamada düzenleyin.</string>
+    <string name="hm_go_to_help">Yardımı görüntüle</string>
+    <string name="hm_go_to_login">Oturum aç</string>
+    <string name="hm_go_to_open_setting">Aç</string>
+    <string name="hm_habit_info_describe">Cihazlarınızı nasıl kullandığınızı öğrenerek ihtiyaçlarınıza uyum sağlamalarını sağlayın</string>
+    <string name="hm_habit_info_empty_describe">Xiaomi HyperMind'ın alışkanlıkları öğrenip geliştirmesi için cihazlarınızı kullanmaya devam edin</string>
+    <string name="hm_habit_info_list_empty">Alışkanlıklar öğreniliyor…</string>
+    <string name="hm_has_ignored">Bu alışkanlık başarıyla yok sayıldı</string>
+    <string name="hm_has_remembered">Bu alışkanlık başarıyla kaydedildi</string>
+    <string name="hm_help">Yardım</string>
+    <string name="hm_knew">Tamam</string>
+    <string name="hm_new_habit">Yeni alışkanlıklar</string>
+    <string name="hm_new_habit_empty_title">Burada alışkanlık yok</string>
+    <string name="hm_not_notify">Bir daha gösterme</string>
+    <string name="hm_pause_habit">Duraklat</string>
+    <string name="hm_please_login_mi_account">Başlamak için Xiaomi Hesabınızda oturum açın</string>
+    <string name="hm_remember">Hatırla</string>
+    <string name="hm_resume_habit">Devam et</string>
+    <string name="hm_setstate_error">Bu işlem tamamlanamadı</string>
+    <string name="hm_setup">Ayarlar</string>
+    <string name="hm_time_has_paused">Duraklat</string>
+    <string name="hm_time_just_remembered">Az önce öğrenildi</string>
+    <string name="hm_time_long_ago">Uzun zaman önce</string>
+    <string name="hm_time_not_executed">Henüz kullanılmadı</string>
+    <string name="hm_time_recent_week">Bu hafta</string>
+    <string name="hm_time_today">Bugün</string>
+    <string name="hm_time_today_executed">Bugün %s saatinde kullanıldı</string>
+    <string name="hm_time_today_remembered">Bugün %s saatinde kaydedildi</string>
+    <string name="hm_time_yesterday">Dün</string>
+    <string name="hm_time_yesterday_executed">Dün %s saatinde kullanıldı</string>
+    <string name="hm_time_yesterday_remembered">Dün %s saatinde kaydedildi</string>
+    <string name="hm_toast_log_in">Önce Xiaomi Hesabınızda oturum açın</string>
+    <string name="hm_xiaomi_hyper_mind">Xiaomi HyperMind</string>
     <string name="home_curtain_card_close_button">Kapat</string>
     <string name="home_curtain_card_open_button">Aç</string>
     <string name="home_curtain_card_pause_button">Duraklat</string>
     <string name="homemodule_camera__physical_mask">Kamera engellendi</string>
     <string name="homemodule_curtain_AllDevice_none">Perde yok</string>
     <string name="homemodule_light_AllDevice_none">Işık yok</string>
+    <string name="hyper_mind">HyperMind</string>
+    <string name="hyper_mind_close_warning">Dikkat</string>
+    <string name="hyper_mind_close_warning_checkbox">Bir daha gösterme</string>
+    <string name="hyper_mind_close_warning_content">Bu özelliği kapatırsanız HyperMind alışkanlıklarınızı artık öğrenemez veya kullanamaz. Verilerinizin toplanmasına verdiğiniz izni geri çekmek için buraya dokunun.</string>
+    <string name="hyper_mind_close_warning_ok">Tamam</string>
+    <string name="hyper_mind_xiaomi">Xiaomi</string>
     <string name="i_see">Tamam</string>
     <string name="icon_content_description">İletişim simgesi</string>
     <string name="image_transfer_failed">Resim aktarılamadı</string>
     <string name="install">Yükle</string>
+    <string name="inter_connect_setting_unavailable_dialog_message">Cihazlar arası kamerayı açmak için Ayarlar > Cihazlar arası bağlantı bölümüne gidin.</string>
+    <string name="inter_connect_setting_unavailable_dialog_positive_button">Anladım</string>
+    <string name="inter_connect_setting_unavailable_dialog_title">Cihazlar arası kamera</string>
     <string name="introduction_to_accessibility_message">"Bağlantılılık verileri cihazlar arasında kontrol etmenizi ve aktarmanızı sağlar.
 
 Bağlantılılık özelliğini kullanırken mikrofonun diğer uygulamalar tarafından kullanılmasını önlemek için erişilebilirlik özelliklerini açın.
@@ -1392,13 +1491,14 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="invisible_mode_dialog_pos">Kapat</string>
     <string name="invisible_mode_dialog_title">Gizlisin</string>
     <string name="is_accessed_by">%1$s cihazına erişiyor</string>
+    <string name="is_creating_camera_cooperation">Bağlanmak için cihazın kilidini açın</string>
     <string name="item_view_role_description">Sekme</string>
     <string name="jump_market_dialog_btn_cancel">İptal et</string>
     <string name="jump_market_dialog_btn_open">Aç</string>
     <string name="jump_market_dialog_message">"Bu özellik sistem çerçevesi tarafından desteklenmiyor. Bunu GetApps üzerinden güncelleyebilirsiniz. Şimdi GetApps'i açın?"</string>
     <string name="jump_market_dialog_title">Dikkat</string>
     <string name="keyguard_security_setting_privacy_policy">Gizlilik politikası</string>
-    <string name="km_synergy_error">Bağlantı zaman aşımına uğradı. Her iki cihazda da Bluetooth ve wifi ağının açık olduğundan ve bağlantı menzilinde olduklarından emin olun</string>
+   <string name="km_synergy_error">Bağlantı zaman aşımına uğradı. Her iki cihazda da Bluetooth ve wifi ağının açık olduğundan ve bağlantı menzilinde olduklarından emin olun</string>
     <string name="km_synergy_error_china">Bağlantı zaman aşımına uğradı. Her iki cihazda da Bluetooth ve wifi açık olduğundan ve bağlantı menzilinde olduklarından emin olun</string>
     <string name="launch_rational">Kamerayı açmak için kamera izni almanız gerekir</string>
     <string name="library_name">Kamera uzaktan kumandası</string>
@@ -1418,7 +1518,6 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="lunar_chinese_holiday_909">Çift dokuz festivali</string>
     <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="m3_loading_indicator_content_description">Yükleniyor</string>
-    <string name="material_clock_display_divider">:</string>
     <string name="material_clock_toggle_content_description">"ÖÖ veya ÖS'yi seçin"</string>
     <string name="material_hour_24h_suffix">%1$s saat</string>
     <string name="material_hour_selection">Saat seçin</string>
@@ -1441,6 +1540,7 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="message_update">"Cihazlar arasında çizim yapabilmek için Mi Canvas'ı güncelleyin"</string>
     <string name="midnight">Gece</string>
     <string name="mihome_camera_device_during_call_normal">Kamera kullanımda. Bir iki dakika bekleyin ve tekrar deneyin</string>
+    <string name="mihome_camera_device_during_calll">Kamera hâlihazırda bir görüşme için kullanılıyor</string>
     <string name="mihome_camera_device_not_available">Daha fazla cihaz bağlanamıyor</string>
     <string name="mihome_camera_device_offline">Bağlanılamadı. Kamera çevrimdışı</string>
     <string name="mihome_camera_device_sleep">Uyku modundan çıkın ve tekrar deneyin</string>
@@ -1478,6 +1578,10 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="mirror_phone_title_remote_V1">Öncelikle ana ekran+ özelliğini açın</string>
     <string name="mirror_remote_pad_content">"Ana ekran+'yı Ayarlar > Ara Bağlantı bölümünden açabilirsiniz"</string>
     <string name="mirror_remote_pad_title">Tablette ana ekranı+ açın</string>
+    <string name="mirror_remote_pc_content">Ayarlar > Cihazlar arası bağlantı bölümünden Ana ekran+ özelliğini açabilirsiniz.</string>
+    <string name="mirror_remote_pc_title">Bilgisayarda Ana ekran+ özelliğini açın</string>
+    <string name="mirror_remote_phone_content">Tabletinizde veya bilgisayarınızda Ayarlar > Cihazlar arası bağlantı bölümünden Ana ekran+ özelliğini açabilirsiniz.</string>
+    <string name="mirror_remote_phone_title">Ana ekran+ özelliğini açın</string>
     <string name="miuix_access_state_desc">Seçildi</string>
     <string name="miuix_accessibility_title">Başlık</string>
     <string name="miuix_alphabet_indexer_name">Dizin çubuğu</string>
@@ -1681,15 +1785,20 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="notification_channel_description">Başka bir cihazdan Xiaomi cihazınıza senkronize edilecek bildirim türlerini seçin</string>
     <string name="notification_channel_description_2">Bildirim tercihlerini yönetin</string>
     <string name="notification_channel_subtitle_ref_call">"iPhone'dan gelen arama"</string>
+    <string name="notification_channel_subtitle_ref_call_1">%1$s kişisinden arama</string>
     <string name="notification_channel_subtitle_ref_call_2">%1$s numaralı telefondan gelen arama</string>
     <string name="notification_channel_subtitle_ref_dingtalk_2">DingTalk bildirimi %1$s üzerinde</string>
+    <string name="notification_channel_subtitle_ref_lary_1">%1$s kişisinden Lark mesajı</string>
     <string name="notification_channel_subtitle_ref_lary_2">Lark bildirimi %1$s üzerinde</string>
     <string name="notification_channel_subtitle_ref_mqq">"iPhone'dan gelen QQ mesajı"</string>
+    <string name="notification_channel_subtitle_ref_mqq_1">%1$s kişisinden QQ mesajı</string>
     <string name="notification_channel_subtitle_ref_mqq_2">QQ bildirimi %1$s üzerinde</string>
     <string name="notification_channel_subtitle_ref_sms">"iPhone'dan gelen mesaj"</string>
+    <string name="notification_channel_subtitle_ref_sms_1">%1$s kişisinden mesaj</string>
     <string name="notification_channel_subtitle_ref_sms_2">"SMS %1$s'dir"</string>
     <string name="notification_channel_subtitle_ref_wework_2">"WeCom bildirimi %1$s'de"</string>
     <string name="notification_channel_subtitle_ref_xin">"iPhone'dan WeChat mesajı"</string>
+    <string name="notification_channel_subtitle_ref_xin_1">%1$s kişisinden WeChat mesajı</string>
     <string name="notification_channel_subtitle_ref_xin_2">"WeChat bildirimi %1$s'de"</string>
     <string name="notification_channel_title_name">Xiaomi cihazına senkronize edilen bildirimler</string>
     <string name="notification_channel_title_name_2">Diğer cihazlardan gelen bildirimler</string>
@@ -1699,6 +1808,7 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="notification_incoming_call_to_reply">"Gelen arama. %1$s'de yanıtla"</string>
     <string name="notification_permission_accept">İzin ver</string>
     <string name="notification_permission_client_content">Bu cihaza %1$s cihazınızda bildirim izinleri verin</string>
+    <string name="notification_permission_client_know">Tamam</string>
     <string name="notification_permission_client_title">"%1$s'ler üzerinde izin verin"</string>
     <string name="notification_permission_content">"Xiaomi ara bağlantı yüklü ve hesabınızda oturum açmış tüm iPhone'larda bu cihazın bildirimlerine izin ver"</string>
     <string name="notification_permission_content_v2">"Bu cihazın aramalarının, mesajlarının ve uygulama bildirimlerinin %1$s'inizde görüntülenmesine izin veriyor musunuz?"</string>
@@ -1711,6 +1821,7 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="notification_revice_phone">"%1$s'den gelen bildirimler"</string>
     <string name="notification_send_page_pad_disabled">Ayarlar > Cihazlar Arası Bağlantı > Cihazlar arası bildirimler bölümünden %1$s cihazlarınızda uygulama bildirimlerine izin verin.</string>
     <string name="notification_send_page_pad_offline">"%1$s'nin bu cihazla aynı Xiaomi hesabına giriş yaptığından ve aynı ağa bağlı olduğundan emin olun ve Ayarlar > Bağlantı > Cihazlar arası bildirimler bölümünden uygulama bildirimlerine izin verin"</string>
+    <string name="notification_send_page_pad_subtitle">Tabletinizin yakında ve bu cihazla aynı ağa bağlı olduğundan ya da Ana ekran+ özelliğini kullandığından emin olun. Ardından bu cihazın bildirimlerini %1$s ile senkronize edebilirsiniz.</string>
     <string name="notification_send_page_title">Bu cihazın bildirimlerini %1$s ile senkronize et</string>
     <string name="notification_show_more">Daha fazla özelliği görüntülemek için dokunun</string>
     <string name="notification_support_applist">Desteklenen uygulamalar</string>
@@ -2006,10 +2117,10 @@ Not: Erişilebilirlik özelliklerini açtığınızda rutin bir sistem uyarısı
     <string name="privacy_setting_show_policy">Gizlilik politikasını görüntüle</string>
     <string name="privacy_setting_show_user_agreement">Kullanıcı sözleşmesini görüntüle</string>
     <string name="privacy_text_1">"Yansıtmaya hoşgeldiniz! Yansıtma özelliği telefonunuzun ekranındaki öğeleri daha büyük bir harici ekranda görüntülemenize olanak sağlar.
-Kişisel bilgileriniz, ilgili yasalar, yönetmelikler ve gizlilik politikaları çerçevesinde korunur. Bazı özellikler üçüncü taraf hizmet sağlayıcısı olan HappyCast tarafından sağlanmaktadır. Bu özelliği kullanmadan önce \""<a href="%2$s">HappyCast yasal bildirisi</a> ve <a href="%1$s">HappyCast gizlilik politikasını</a>"\" okuyun ve kabul edin.
+Kişisel bilgileriniz, ilgili yasalar, yönetmelikler ve gizlilik politikaları çerçevesinde korunur. Bazı özellikler üçüncü taraf hizmet sağlayıcısı olan HappyCast tarafından sağlanmaktadır. Bu özelliği kullanmadan önce \"\""<a href="%2$s">HappyCast yasal bildirisi</a> ve <a href="%1$s">HappyCast gizlilik politikasını</a>"\"\" okuyun ve kabul edin.
 Bu uygulama düzgün çalışabilmek için internete bağlanmalı ve kişisel bilgilerinizi toplamak üzere şu izinlere sahip olmalıdır:"</string>
-    <string name="privacy_text_2">"\"Bu izinleri vermeyi veya kişisel bilgilerinizi paylaşmayı ve yüklemeyi reddederseniz bu uygulamayı kullanamazsınız. Bu durumda bu uygulamayı kaldırmayı, oturumu kapatmayı veya ayarlar menüsünde izinleri kaldırmayı seçebilirsiniz.
-Bu özelliği kullanmadan önce \""<a href="%1$s">Kullanıcı sözleşmesi</a> ve <a href="%2$s">Gizlilik politikası</a> anlaşmalarımızı okuyun ve kabul edin</string>
+    <string name="privacy_text_2">"\"\"Bu izinleri vermeyi veya kişisel bilgilerinizi paylaşmayı ve yüklemeyi reddederseniz bu uygulamayı kullanamazsınız. Bu durumda bu uygulamayı kaldırmayı, oturumu kapatmayı veya ayarlar menüsünde izinleri kaldırmayı seçebilirsiniz.
+Bu özelliği kullanmadan önce \"\""<a href="%1$s">Kullanıcı sözleşmesi</a> ve <a href="%2$s">Gizlilik politikası</a> anlaşmalarımızı okuyun ve kabul edin</string>
     <string name="privacy_text_pemission">"• Cihazınızdaki resimleri harici ekranlara yansıtmak için erişir ve kaydeder
 • Harici cihazlara ses yansıtmak için aramaları ve sesleri kaydeder
 • Cihazınızı tanımak için telefon numarasına, IMEI ve IMSI numaralarına erişir
@@ -2024,6 +2135,7 @@ Bu özelliği kullanmadan önce \""<a href="%1$s">Kullanıcı sözleşmesi</a> v
     <string name="progress_notification_name">Eklenti indiriliyor</string>
     <string name="prompt_camera_associate_failed">Bağlanılamadı</string>
     <string name="prompt_camera_disassociate">Bağlantı kesildi</string>
+    <string name="prompt_camera_guide">%s kamerası kullanılabilir</string>
     <string name="prompt_camera_ocuppied">Kamera meşgul</string>
     <string name="prompt_camera_prepare">Bağlanılıyor</string>
     <string name="prompt_camera_success">Bağlanıldı</string>
@@ -2104,6 +2216,7 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="service_name">Mi oynatma sesi</string>
     <string name="set_negative_button">Ayarlar</string>
     <string name="set_params">Parametrelerin ayarla</string>
+    <string name="settings_cross_access_control_tips">Etkinleştirildiğinde bu cihaza başka cihazlardan erişmek için kimlik doğrulaması gerekir</string>
     <string name="settings_cross_notify">Diğer cihazlardaki bildirimler</string>
     <string name="settings_cross_notify_app">Uygulama bildirimleri</string>
     <string name="settings_cross_notify_hidden">Bildirim içeriğini gizle</string>
@@ -2124,8 +2237,12 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="sever_switch_camera">Ön ve arka kameralar arasında geçiş yap</string>
     <string name="sever_switch_camera_front">Ön kamera</string>
     <string name="sever_switch_camera_rear">Arka kamera</string>
+    <string name="share_compute_powing_title_pad">Telefonla işlem gücü paylaşılıyor…</string>
+    <string name="share_compute_powing_title_phone">Tablet ile işlem gücü paylaşılıyor…</string>
     <string name="share_desktop_with_car">Ana ekranı arabayla paylaş</string>
     <string name="share_desktop_with_car_ing">Ekran arabayla paylaşılıyor</string>
+    <string name="share_desktop_with_car_ing_v1">Bu araçta Ana ekran+ kullanılıyor</string>
+    <string name="share_desktop_with_car_v1">Araçta Ana ekran+ özelliğini açın</string>
     <string name="show_result_on_tv">Sonuçları televizyonda görüntüle</string>
     <string name="side_sheet_accessibility_pane_title">Yan sayfa</string>
     <string name="small_window">Pencereyi küçült</string>
@@ -2206,6 +2323,7 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="status_bar_in_casting">Yayınlanıyor</string>
     <string name="status_bar_in_casting_long">Daha fazla döküm özelliğini görüntülemek için dokunun</string>
     <string name="status_bar_loading">Bağlanıyor</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
     <string name="status_bar_pad_camera_icon_name">Tablet</string>
     <string name="status_bar_pc_camera_icon_name">Bilgisayar</string>
     <string name="status_bar_phone_camera_icon_name">Telefon</string>
@@ -2320,6 +2438,7 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="trust_device_manager">Güvenilen cihazları yönetin</string>
     <string name="trust_device_none">Burada güvenilen cihaz yok</string>
     <string name="trust_device_title">Güvenilen cihazlar</string>
+    <string name="try_multipurpose_equipment">Cihazlarınızı ihtiyaçlarınıza uyarlamak için kullanmaya devam edin</string>
     <string name="tuesday">Salı</string>
     <string name="tuesday_short">Sal</string>
     <string name="tuesday_shortest">Sal</string>
@@ -2379,6 +2498,7 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="upgrade_ver_can_upgrade_to1">Güncelle: sürüm %1$d</string>
     <string name="upgrade_ver_latest">Mevcut sürüm güncel</string>
     <string name="upgrade_ver_latest1">Mevcut sürüm güncel (%1$d)</string>
+    <string name="upgrade_ver_latest1_mis">Mevcut sürüm (%1$d) güncel. Bu cihazı elektrikli aracınıza yeniden bağlayın.</string>
     <string name="upgrade_ver_latest1s">Mevcut sürüm güncel (%1$s)</string>
     <string name="using_camera_of_device_description">"%1$s'in kamerası kullanılıyor"</string>
     <string name="v7_preference_off">Kapalı</string>
@@ -2410,13 +2530,15 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="watch_notification_sync_title">Bildir</string>
     <string name="watch_page_description">"Xiaomi ada uygulamasından gelen aramaları, kısa mesajları, bildirimleri ve gerçek zamanlı bilgileri Apple Watch'unuzda alın. Apple Watch'unuzdaki fitness verileri, görüntülenmesi ve paylaşılması için Xiaomi Health uygulamasına da senkronize edilebilir
 * Tam bağlantı işlevlerini kullanmak için ilgili izinleri etkinleştirin"</string>
-    <string name="watch_setting_title">Apple Watch bağla</string>
+    <string name="watch_page_description_global">"Bu cihazdan gelen aramaları, mesajları ve bildirimleri Apple Watch üzerinde alın.
+* Tüm bağlantı özelliklerini kullanabilmek için gerekli izinleri açın"</string>
     <string name="watch_status_enabled">Etkinleştirilmiş</string>
     <string name="watch_status_not_enabled">Etkinleştirilmedi</string>
     <string name="wednesday">Çarşamba</string>
     <string name="wednesday_short">Çrş</string>
     <string name="wednesday_shortest">Çrş</string>
     <string name="wifi_connect_btn_text">Yapılandır</string>
+    <string name="wifi_disabled_dialog_message">Cihazlar arası kamerayı kullanmak için cihazınızda WLAN ağını açın.</string>
     <string name="wifi_disabled_dialog_message_china">Cihazlar arası kamera kullanımını sağlamak için wifi ağını açın</string>
     <string name="wifi_disabled_dialog_message_gl">Cihazlar arası kamera özelliğini kullanabilmek için wifi ağını açın</string>
     <string name="wifi_disabled_dialog_positive_button">Tamam</string>
@@ -2442,7 +2564,7 @@ Oyunları yayınlamadan önce oyun hızlandırıcıyı açtığınızdan emin ol
     <string name="window_card_pin_device_offline_subtitle_pad">"İki cihazın da birbirine yakın olduğundan ve Bluetooth'un açık olduğundan emin olun"</string>
     <string name="window_card_pin_device_offline_subtitle_pad_car">Bu cihazın aracın mobil internet erişim noktasına bağlı olduğundan emin olun</string>
     <string name="window_card_pin_device_offline_subtitle_pc">"İki cihazın da birbirine yakın olduğundan ve Bluetooth'un açık olduğundan emin olun"</string>
-    <string name="window_card_pin_device_offline_subtitle_pc_from_pad">Her iki cihazın birbirine yakın olduğundan, aynı Xiaomi hesabı ile oturum açıldığından ve Bluetooth'larının açık olduğundan emin olun"</string>
+    <string name="window_card_pin_device_offline_subtitle_pc_from_pad">"Her iki cihazın birbirine yakın olduğundan, aynı Xiaomi hesabı ile oturum açıldığından ve Bluetooth'larının açık olduğundan emin olun\""</string>
     <string name="window_card_pin_device_offline_subtitle_phone">"İki cihazın da birbirine yakın olduğundan, aynı Xiaomi hesabına giriş yapıldığından ve Bluetooth'un açık olduğundan emin olun"</string>
     <string name="window_card_pin_device_offline_subtitle_remote_pc">"%1$d. Her iki cihazın birbirine yakın olduğundan, aynı Xiaomi hesabı ile oturum açtığınızdan ve Bluetooth'larının açık olduğundan emin olun.
 %2$d. Alternatif olarak bilgisayarınızda Xiaomi PC yönetici üzerinden uzaktan kumanda özelliğinin etkinleştirilmiş olduğundan emin olun"</string>

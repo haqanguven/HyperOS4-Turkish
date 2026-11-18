@@ -30,7 +30,16 @@
     <string name="actionbar_button_up_description">Geri</string>
     <string name="afternoon">Öğleden sonra</string>
     <string name="ai_assist_auto_replying">Yapay zeka şu an yanıtlıyor</string>
+    <string name="ai_assist_content_generated_by_ai">Yapay zeka tarafından oluşturuldu</string>
+    <string name="ai_assist_dialing">Aranıyor</string>
     <string name="ai_assist_enable_auto_reply">Yapay zeka ile yanıtla</string>
+    <string name="ai_assist_mode_ai_answer">Yapay zeka ile cevapla</string>
+    <string name="ai_assist_mode_ai_answer_desc">Teslimat hizmetlerinden ve pazarlamacılardan gelen aramaları yapay zekanın yanıtlamasına izin verin</string>
+    <string name="ai_assist_mode_call_subtitle">Altyazılar</string>
+    <string name="ai_assist_mode_call_subtitle_desc">Sesli görüşme içeriğini metne dökün</string>
+    <string name="ai_assist_mode_typing_reply">Yazarak yanıtla</string>
+    <string name="ai_assist_mode_typing_reply_desc">Yanıtınızı yazın. Yapay zeka bunu karşı tarafa iletsin</string>
+<string name="ai_assist_more_common_words">Daha fazla ifade</string>
     <string name="ai_assist_number_keyboard">Sayısal tuş takımı</string>
     <string name="ai_assist_reply_input_hint">Metin girin</string>
     <string name="ai_assist_send_reply">Yanıtı gönder</string>
@@ -413,10 +422,6 @@
     <string name="lunar_chinese_holiday_909">Çift dokuz festivali</string>
     <string name="manageConferenceLabel">Konferans araması yönetme</string>
     <string name="manager_conference_done">Bitti</string>
-    <string name="manual_pick_guide_title2">Otomatik yanıtlama</string>
-    <string name="manual_pick_guide_title2_subtitle">Telepazarlama aramaları içinDİR</string>
-    <string name="manual_pick_guide_title4">Metinden sese dönüştürme</string>
-    <string name="manual_pick_guide_title4_subtitle">Önemli bir aramayı asla kaçırmayın</string>
     <string name="menu_new_display_open">Yeni pencerede aç</string>
     <string name="menu_pc_open">Bilgisayar programı ile aç</string>
     <string name="midnight">Gece</string>
