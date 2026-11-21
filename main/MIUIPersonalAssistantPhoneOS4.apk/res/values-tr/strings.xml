@@ -1022,6 +1022,8 @@ yükleme bağlantılarını bitirmesi gerekir"</string>
     <string name="pa_picker_search_popular_title">Popüler</string>
     <string name="pa_picker_search_recommendation_title">Önerilen</string>
     <string name="pa_picker_search_result_empty">Sonuç bulunamadı</string>
+    <string name="pa_picker_search_result_empty_summary">Başka bir şey aramayı dene</string>
+    <string name="pa_picker_search_result_empty">Sonuç bulunamadı</string>
     <string name="pa_picker_search_result_type_application">Uygulama</string>
     <string name="pa_picker_search_result_type_recommend">Önerilen</string>
     <string name="pa_picker_search_result_type_service_direct">Servis direkt</string>
