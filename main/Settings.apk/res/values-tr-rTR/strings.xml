@@ -5546,7 +5546,9 @@ Daha fazla bilgi edinmek için Airtel ile iletişime geçin"</string>
     <string name="font_preview_text_content">"Örnek metin:
 
 Xiaomi dünyadaki herkesin yenilikçi teknoloji aracılığıyla daha iyi bir yaşam sürmesini sağlamak için dürüst fiyatlarla harika ürünler üretmeye devam ediyor"</string>
-    <string name="font_scale_percentage">%%%1$d</string>
+    <string name="font_preview_text_content_new">"Örnek metin:
+Xiaomi dünyadaki herkesin yenilikçi teknoloji aracılığıyla daha iyi bir yaşam sürmesini sağlamak için dürüst fiyatlarla harika ürünler geliştirmeye durmaksızın devam ediyor"</string>
+    <string name="font_scale_percentage">%% %1$d</string>
     <string name="font_setting_weight_toast">Mevcut yazı tipi desteklemiyor</string>
     <string name="font_settings_jump">Erişilebilirlik > Ekran boyutu</string>
     <string name="font_settings_recommend_title">Metin boyutu yeterince büyük değil mi?</string>
@@ -5569,7 +5571,7 @@ Xiaomi dünyadaki herkesin yenilikçi teknoloji aracılığıyla daha iyi bir ya
     <string name="font_size_summary2">Basit mod</string>
     <string name="font_weight_adjustment_purpose">Sistem metninin kalın olarak gösterilip gösterilmeyeceği</string>
     <string name="fonts_management_installed_app">Uygulamalarda kullanılacak yazı tiplerini yükleyin ve yönetin</string>
-    <string name="fonts_manager">Yazı tiplerini yönetin</string>
+    <string name="fonts_manager">Yazı tiplerini yönet</string>
     <string name="footer_description_full_screen_intent">Bu uygulamanın cihaz kilitlendiğinde tam ekranı kaplayan bildirimler göstermesine izin verin. Uygulamalar bunları alarmları, gelen aramaları veya diğer acil bildirimleri vurgulamak için kullanabilir</string>
     <string name="footer_learn_more_content_description">%1$s hakkında ek bilgi</string>
     <string name="footer_time_zone_offset_change_next_change">Sonraki değişiklik</string>
@@ -6309,6 +6311,7 @@ Xiaomi bulutu açın ve oradan öğeleri geri yükleyin"</string>
     <string name="immediately_destroy_activities">Etkinlikleri saklama</string>
     <string name="immediately_destroy_activities_summary">Kullanıcı ayrıldıktan sonra her işlemi bitirir</string>
     <string name="immersive_audio_sources">Sürükleyici ses</string>
+    <string name="import_manager_font_summary">Uygulamalar için yazı tiplerini içe aktarın ve yönetin</string>
     <string name="importance_default">Varsayılan</string>
     <string name="importance_high">Yüksek</string>
     <string name="importance_low">Düşük</string>
