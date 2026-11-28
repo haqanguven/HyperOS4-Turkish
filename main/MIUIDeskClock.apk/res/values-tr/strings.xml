@@ -110,6 +110,9 @@
     <string name="bottomsheet_drag_handle_content_description">Sürükleme kolu</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya geç</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="call_notification_answer_action">Cevapla</string>
     <string name="call_notification_answer_video_action">Video</string>
     <string name="call_notification_decline_action">Reddet</string>
@@ -253,6 +256,7 @@
     <string name="expand_button_title">Gelişmiş</string>
     <string name="expired_timers_dismissed">Zamanlayıcı başarıyla kapatıldı</string>
     <string name="exposed_dropdown_menu_content_description">Açılır menüyü göster</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>

@@ -341,12 +341,14 @@
     <string name="date_interval_tab">Aralık</string>
     <string name="date_interval_text_to">%1$s tarihine</string>
     <string name="date_jump_title">Tarihe atla</string>
+    <string name="date_of_birth">"%s'ın doğum günü"</string>
     <string name="date_pattern_mm_dd">d/M</string>
     <string name="date_picker_lunar">Çin geleneceksel takvim</string>
     <string name="date_time_picker_dialog_title">Tarih ve saati ayarla</string>
     <string name="date_today">" (Bugün)"</string>
     <string name="date_view">Tarih</string>
     <string name="day_view_new_event_hint">Yeni etkinlik</string>
+    <string name="days_left">Geriye kalan</string>
     <string name="default_reminder_labels_day">%d gün önce</string>
     <string name="default_reminder_labels_days">%d gün önce</string>
     <string name="default_reminder_labels_hour">%d saat önce</string>
@@ -427,8 +429,12 @@
     <string name="edit_event_no_reminder_value">Hatırlatma</string>
     <string name="edit_event_reminder_3_days_before">Ve %d gün öncesinden hatırlat</string>
     <string name="edit_event_reminder_summary">Aynı gün %1$s saatinde</string>
-    <string name="edit_event_reminder_summary_3_days_before">"%2$d gün önceden ve o gün %1$s'de"</string>
-    <string name="edit_event_reminder_text">%1$s tarihinde %2$s saatinde</string>
+    <string name="edit_event_reminder_summary_3_days_before">"%2$d gün önceden ve o gün %1$s'lik ücretle"</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">"%2$d gün önceden ve o sabah %1$s'de"</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">"%2$d gün önceden ve o öğleden sonra %1$s'de"</string>
+    <string name="edit_event_reminder_summary_am">"O sabah %1$s'de"</string>
+    <string name="edit_event_reminder_summary_pm">"O öğleden sonra %1$s'de"</string>
+    <string name="edit_event_reminder_text">"%1$s'lerde %2$d'lerde"</string>
     <string name="edit_event_reminder_time">Hatırlatıcı zamanı</string>
     <string name="edit_event_reminder_with_another_day_text">%1$s, %2$s tarihinde, %3$s saatinde</string>
     <string name="edit_event_show_all">Tümünü göster</string>
@@ -503,6 +509,7 @@
     <string name="flight_event_delete_successfully">Uçuş güzergahı başarıyla silindi</string>
     <string name="flight_seat_no">Koltuk: %1$s</string>
     <string name="flight_state">Uçuş durumu</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>

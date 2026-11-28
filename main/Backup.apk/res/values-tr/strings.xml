@@ -342,6 +342,7 @@ Başlamadan önce USB sürücüsünün yeterli depolama alanına sahip olduğund
     <string name="flash_drive_restore_btn">USB sürücüsünden geri yükle</string>
     <string name="flash_drive_search_backup_files">"USB yedeklemesi aranıyor
 Yedekleme dosyalarını değiştirmeyin veya yeniden adlandırmayın"</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N-e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>

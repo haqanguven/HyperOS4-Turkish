@@ -48,6 +48,7 @@
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
     <string name="character_counter_content_description">Karakterler %1$d/%2$d girildi</string>
     <string name="character_counter_overflowed_content_description">"Karakter sınırı %2$d içinde %1$d'yi aştı"</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">1</string>
     <string name="chinese_day_10">10</string>
     <string name="chinese_day_11">11</string>
@@ -442,6 +443,9 @@ Ayrıntıları görüntülemek için iki kez dokunun"</string>
     <string name="pa_accessibility_picker_widget_detail_widget_add_to_minus_desktop">Araç seçildi. Bu öğeyi uygulama kasasına eklemek için sürükleyin</string>
     <string name="pa_accessibility_picker_widget_group_all" formatted="false">Araç mağazası. %s için tüm araçları görüntülemek için seçin. %s için tüm araçları görüntülemek için iki kez dokunun</string>
     <string name="pa_accessibility_picker_widget_group_item" formatted="false">Araç mağazası. %s seçildi. Araç açıklamasını açmak için iki kez dokunun. Öğe %s aracı içeriyor</string>
+    <string name="pa_accessibility_picker_widget_item_add_to_desktop">%s</string>
+    <string name="pa_accessibility_picker_widget_item_add_to_minus_desktop">%s</string>
+    <string name="pa_accessibility_picker_widget_item_add_to_third">%s</string>
     <string name="pa_accessibility_picker_widget_maml_detail_edit_add_to_minus_desktop">Düzenlemek için iki defa dokunun</string>
     <string name="pa_accessibility_stack_collapsed_state">Yığın grubu - Durağan durum</string>
     <string name="pa_accessibility_stack_desc">Araç grubu gruptaki araçları değiştirmek için yukarı ve aşağı kaydırın</string>
@@ -1023,7 +1027,7 @@ yükleme bağlantılarını bitirmesi gerekir"</string>
     <string name="pa_picker_search_recommendation_title">Önerilen</string>
     <string name="pa_picker_search_result_empty">Sonuç bulunamadı</string>
     <string name="pa_picker_search_result_empty_summary">Başka bir şey aramayı dene</string>
-    <string name="pa_picker_search_result_empty">Sonuç bulunamadı</string>
+    <string name="pa_picker_search_result_empty_title">Sonuç bulunamadı</string>
     <string name="pa_picker_search_result_type_application">Uygulama</string>
     <string name="pa_picker_search_result_type_recommend">Önerilen</string>
     <string name="pa_picker_search_result_type_service_direct">Servis direkt</string>
@@ -1044,6 +1048,7 @@ Başlamak için araçlar ekleyin"</string>
     <string name="pa_picker_toast_count_limit_forbidden_for_type">Bu türden daha fazla araç eklenemez</string>
     <string name="pa_picker_toast_count_limit_warning">Başarıyla eklendi. Ana ekranınıza çok fazla araç yerleştirmenin cihazınızı yavaşlatabileceğini unutmayın</string>
     <string name="pa_picker_toast_screen_cell_locked">Ana ekran düzeniniz kilitli. Araç eklenemiyor</string>
+    <string name="pa_picker_widget_select_normal_description">%1$s</string>
     <string name="pa_picker_widget_select_uninstall_description">%1$s yüklü değil</string>
     <string name="pa_picker_widget_select_upgrade_description">%1$s güncelleme mevcut</string>
     <string name="pa_preset_toast">Bu sergi makinesinin önizlemesidir. Gerçek bilgi değildir</string>
@@ -1437,6 +1442,7 @@ Başlamak için araçlar ekleyin"</string>
     <string name="pa_travel_manual_accessibility_flight_schedule">%1$s - %2$s</string>
     <string name="pa_travel_manual_accessibility_flight_sheet_title">Kalkış ve varış noktası</string>
     <string name="pa_travel_manual_airport_sheet_title">Kalkış -> Varış noktası</string>
+    <string name="pa_travel_manual_date_format" formatted="false">%s/%s/%s</string>
     <string name="pa_travel_manual_dialog_verify">Doğrulanıyor</string>
     <string name="pa_travel_manual_group_name_optional">İsteğe bağlı</string>
     <string name="pa_travel_manual_group_name_required">Gerekli</string>
@@ -1459,6 +1465,7 @@ Başlamak için araçlar ekleyin"</string>
     <string name="pa_travel_manual_record_label_flight_no">Uçuş</string>
     <string name="pa_travel_manual_record_label_seat">Koltuk</string>
     <string name="pa_travel_manual_record_label_train_no">Tren</string>
+    <string name="pa_travel_manual_time_format" formatted="false">%s:%s</string>
     <string name="pa_travel_manual_toast_acquire_travel_info_failed">Veri alınamadı. Bilgileri tekrar girin</string>
     <string name="pa_travel_manual_toast_check_dept_date">%1$d günden daha uzun bir süre sonra yapılacak seyahatler için bilgiler kalkıştan %2$d gün önce otomatik olarak görüntülenecektir</string>
     <string name="pa_travel_manual_toast_check_required_arr_airport">Önce varış hava limanını girin</string>
@@ -1483,6 +1490,7 @@ Başlamak için araçlar ekleyin"</string>
     <string name="pa_travel_maritime_rescue">Deniz kurtarma</string>
     <string name="pa_travel_near_accessibility_all_trip">Tümünü görüntüle</string>
     <string name="pa_travel_near_travel_info_bottom" formatted="false">Kalkış: %s | %s</string>
+    <string name="pa_travel_near_travel_info_top" formatted="false">%s | %s</string>
     <string name="pa_travel_near_travel_tip">Sonraki %d saat</string>
     <string name="pa_travel_notification_action_boarding_pass">Biniş kartı</string>
     <string name="pa_travel_notification_action_car_order">Taksi rezervasyonu</string>
@@ -2066,6 +2074,8 @@ Başlamak için araçlar ekleyin"</string>
     <string name="solar_term_white_dews">Çiğ</string>
     <string name="solar_term_winter_begins">Kış başlıyor</string>
     <string name="solar_term_winter_solstice">Kış gün dönümü</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Pazar</string>
     <string name="sunday_short">Paz</string>
     <string name="sunday_shortest">Paz</string>

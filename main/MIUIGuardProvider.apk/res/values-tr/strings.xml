@@ -8,7 +8,10 @@
     <string name="Tencent">Tencent</string>
     <string name="abc_action_bar_home_description">Ana ekrana git</string>
     <string name="abc_action_bar_up_description">Yukarı git</string>
+    <string name="abc_action_menu_overflow_description">Daha fazla seçenek</string>
     <string name="abc_action_mode_done">Bitti</string>
+    <string name="abc_activity_chooser_view_see_all">Tümünü gör</string>
+    <string name="abc_activitychooserview_choose_application">Bir uygulama seçin</string>
     <string name="abc_capital_off">Kapat</string>
     <string name="abc_capital_on">Aç</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
@@ -23,9 +26,12 @@
     <string name="abc_prepend_shortcut_label">Menü+</string>
     <string name="abc_search_hint">Ara</string>
     <string name="abc_searchview_description_clear">Sorguyu temizle</string>
+    <string name="abc_searchview_description_query">Arama sorgusu</string>
     <string name="abc_searchview_description_search">Ara</string>
     <string name="abc_searchview_description_submit">Sorguyu gönder</string>
     <string name="abc_searchview_description_voice">Sesli arama</string>
+    <string name="abc_shareactionprovider_share_with">Paylaş</string>
+    <string name="abc_shareactionprovider_share_with_application">%s ile paylaş</string>
     <string name="abc_toolbar_collapse_description">Daralt</string>
     <string name="actionbar_button_up_description">Geri</string>
     <string name="ai_guard_alert_info">Müşteri hizmetleri temsilcisi, kamu güvenliği veya hükümet görevlisi ya da tanıdığı olduğunu iddia eden biri sizden kişisel bilgilerinizi vermenizi, para transfer etmenizi veya bir uygulama indirmenizi isterse <font color="#FF0000">öncelikle güvendiğiniz kişilerin veya polisin yardımıyla kimliğini doğrulayın</font></string>
@@ -70,6 +76,7 @@
     <string name="miuix_appcompat_show_dialog_description">Açılır pencere</string>
     <string name="miuix_show_password">Şifreyi göster</string>
     <string name="more">Daha fazla</string>
+    <string name="search_menu_title">Ara</string>
     <string name="tencent_dialog_cloudscan">Çevrimiçi virüs tanımlarını kullanarak uygulama adlarını ve ayrıntılarını yükleyin ve tarayın</string>
     <string name="tencent_dialog_dbupdate">Virüs tanımlarını otomatik olarak güncelle</string>
     <string name="tencent_dialog_header">Bu özellik cihazınızın kimliğini şifreler ve Tencent sunucularına yükler (%s)</string>

@@ -100,6 +100,9 @@
     <string name="button_text_next_step_timer">Sonraki adım (%d)</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya değiştir</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya değiştir</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="camera_key_action_app_title">Uygulama aç</string>
     <string name="camera_key_action_category_title">Kamera kullanılamıyor</string>
     <string name="camera_key_action_none_title">Eylem yok</string>
