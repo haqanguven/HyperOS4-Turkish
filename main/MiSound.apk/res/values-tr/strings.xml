@@ -44,6 +44,9 @@
     <string name="bose_effect_title">Ses efektleri</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya değiştir</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya değiştir</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="can_you_here">Sesi duyuyor musun?</string>
     <string name="chinese_day_1">/1</string>
     <string name="chinese_day_10">/10</string>
@@ -130,6 +133,7 @@
     <string name="customization_pause_tip">Test şimdi durdurulsun mu? Devam etmek için kulaklık bağlayın</string>
     <string name="customization_quit">Çıkış</string>
     <string name="date_picker_lunar">Çince geleneksel takvim</string>
+    <string name="date_time_picker_dialog_title">Tarih ve saati ayarla</string>
     <string name="distance_perception">Mesafe algısı</string>
     <string name="distance_perception_summary">Sürükleyici ses açıkken ekrandan uzaklığınıza göre ses seviyesini ve ses alanını dinamik olarak ayarlayın</string>
     <string name="dolby_atoms">Dolby Atmos</string>

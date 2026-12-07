@@ -275,9 +275,17 @@
         <item quantity="other">En fazla %d görsel seçin</item>
         <item quantity="one">En fazla %d görsel seçin</item>
     </plurals>
+    <plurals name="rear_ai_companion_build_limit_message">
+        <item quantity="other">Her seferinde en fazla %1$d karakter oluşturabilirsiniz</item>
+        <item quantity="one">Her seferinde en fazla %1$d karakter oluşturabilirsiniz</item>
+    </plurals>
     <plurals name="rear_ai_companion_generate_too_frequent_toast">
         <item quantity="other">Çok fazla deneme. %1$d dakika sonra tekrar deneyin</item>
         <item quantity="one">Çok fazla deneme. %1$d dakika sonra tekrar deneyin</item>
+    </plurals>
+    <plurals name="rear_ai_companion_monthly_free_quota">
+        <item quantity="other">Bu ay ücretsiz olarak %1$d kez oluşturma yapabilirsiniz</item>
+        <item quantity="one">Bu ay ücretsiz olarak %1$d kez oluşturma yapabilirsiniz</item>
     </plurals>
     <plurals name="rear_screen_ai_app_added_count">
         <item quantity="other">%d uygulama</item>
@@ -299,6 +307,10 @@
         <item quantity="other">Hâlâ %d kez oluşturabilirsiniz</item>
         <item quantity="one">Hâlâ %d kez oluşturabilirsiniz</item>
     </plurals>
+    <plurals name="rear_screen_free_usage_remaining_first_sale">
+        <item quantity="other">%1$d/%2$d tarihine kadar hâlâ %3$d kez ücretsiz oluşturma yapabilirsiniz.</item>
+        <item quantity="one">%1$d/%2$d tarihine kadar hâlâ %3$d kez ücretsiz oluşturma yapabilirsiniz.</item>
+    </plurals
     <plurals name="rear_screen_generate_cost_super_ai_credits">
         <item quantity="other">Bu %d adet Xiaomi Hyper XiaoAi puanına mal olacak</item>
         <item quantity="one">Bu %d adet Xiaomi Hyper XiaoAi puanına mal olacak</item>

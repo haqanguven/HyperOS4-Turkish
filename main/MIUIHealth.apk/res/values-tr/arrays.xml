@@ -1320,6 +1320,65 @@
         <item>Cumartesi</item>
         <item>Pazar</item>
     </string-array>
+    <string-array name="trail_highlight_hit_speed_break">
+        <item>Yeni maksimum vuruş salınım hızı rekoru</item>
+        <item>Kişisel vuruş salınım hızı rekorunu kırdığınız için tebrikler</item>
+        <item>Muhteşem bir başarı! Vuruş salınım hızınız şimdiye kadarki en yüksek seviyede</item>
+    </string-array>
+    <string-array name="trail_highlight_hit_speed_range">
+        <item>İlk vuruşlarınız büyük bir potansiyel gösteriyor</item>
+        <item>Salınım hızınız neredeyse koşan bir tavşan kadar hızlı</item>
+        <item>Salınım hızınız depar atan bir Tibet antilobu kadar hızlı</item>
+        <item>Salınım hızınız dörtnala koşan bir yarış atı kadar hızlı</item>
+        <item>Salınım hızınız tam hızla koşan bir Amerikan antilobu kadar hızlı</item>
+        <item>Salınım hızınız neredeyse çita seviyesinde</item>
+        <item>Salınım hızınız çita seviyesine ulaştı</item>
+        <item>Salınım hızınız çita seviyesini bile aştı</item>
+        <item>Salınım hızınız dalışa geçen bir şahin kadar hızlı</item>
+        <item>Salınım hızınız gökdoğan seviyesine ulaştı</item>
+        <item>En büyük başarı: dünya standartlarında vuruş salınım hızı</item>
+    </string-array>
+    <string-array name="trail_highlight_rally_break">
+        <item>Yeni art arda vuruş rekoru</item>
+        <item>Kişisel art arda vuruş rekorunuzu kırdığınız için tebrikler</item>
+        <item>Muhteşem bir başarı! Art arda vuruş rekorunuz şimdiye kadarki en yüksek seviyede</item>
+    </string-array>
+    <string-array name="trail_highlight_rally_range">
+        <item>Güçlü başlangıç! Profesyonel seviyede hızlı puan kazandıran bir ralli</item>
+        <item>İstikrarlı tempo! Amatör bir müsabaka için ortalamanın üzerinde</item>
+        <item>Dayanıklılığınızı gösteriyorsunuz! Bu ATP düzeyinde bir ralli gibiydi</item>
+        <item>Olağanüstü! Klasik bir Federer-Nadal çekişmesi gibiydi</item>
+        <item>Seyircileri büyüleyen bir performans! Grand Slam finalindeki belirleyici bir ralli gibiydi</item>
+        <item>Muhteşem! Djokovic seviyesinde uzun ralli dayanıklılığı</item>
+        <item>Olağanüstü dayanıklılık! Nadal'ın dayanıklılığıyla yarışacak seviyede</item>
+        <item>Efsanevi mücadele! Nadir görülen, maraton uzunluğunda bir dayanıklılık savaşı</item>
+        <item>Rekor artık çok yakın! Profesyonel tarihin en uzun karşılaşmasının hemen ardındasınız</item>
+        <item>Bir efsane geri dönüyor! Kayıtlara geçen en uzun profesyonel karşılaşma rekorunu egale ettiniz</item>
+        <item>Tarihe geçtiniz! Profesyonel bir müsabakada en uzun ralli rekorunu kırdınız</item>
+    </string-array>
+    <string-array name="trail_highlight_serve_speed_break">
+        <item>Yeni maksimum servis salınım hızı rekoru</item>
+        <item>Kişisel servis salınım hızı rekorunuzu kırdığınız için tebrikler</item>
+        <item>Muhteşem bir başarı! Servis salınım hızınız şimdiye kadarki en yüksek seviyede</item>
+    </string-array>
+    <string-array name="trail_highlight_serve_speed_range">
+        <item>İlk vuruşlarınız büyük bir potansiyel gösteriyor</item>
+        <item>Salınım hızınız neredeyse koşan bir tavşan kadar hızlı</item>
+        <item>Salınım hızınız depar atan bir Tibet antilobu kadar hızlı</item>
+        <item>Salınım hızınız dörtnala koşan bir yarış atı kadar hızlı</item>
+        <item>Salınım hızınız tam hızla koşan bir Amerikan antilobu kadar hızlı</item>
+        <item>Salınım hızınız neredeyse çita seviyesinde</item>
+        <item>Salınım hızınız çita seviyesine ulaştı</item>
+        <item>Salınım hızınız çita seviyesini bile aştı!</item>
+        <item>Salınım hızınız dalışa geçen bir şahin kadar hızlı!</item>
+        <item>Salınım hızınız gökdoğan seviyesine ulaştı!</item>
+        <item>Salınım hızınız şahin seviyesini aştı</item>
+        <item>Salınım hızınız dalışa geçen bir kartal kadar hızlı</item>
+        <item>En büyük başarı: dünya standartlarında servis salınım hızı</item>
+    </string-array>
+    <string-array name="userinfo_Height_unit">
+        <item>cm</item>
+    </string-array>
     <string-array name="userinfo_blood_types_combination">
         <item>A</item>
         <item>B</item>

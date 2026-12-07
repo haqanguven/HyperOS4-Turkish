@@ -265,18 +265,45 @@ Lütfen bu özelliklerin yalnızca desteklenen reklam ağlarında ve sürümleri
     <string name="app_name">Uygulama bulucu</string>
     <string name="app_store">Uygulama mağazası</string>
     <string name="appfinder_accessibility_btn_close">Kapat</string>
-    <string name="appfinder_content_branch_privacy_tip"><font color="#0D84FF"><font color="#0D84FF">&lt;font color=\"#0D84FF\">&lt;Data>&lt;font color=#0D84</font></font>FF>&lt;/color>&lt;a href=%1$&lt;/font>s>Kullanıcı sözleşmesi&lt;/a>&lt;/font> ve &lt;font color=#0D84FF>&lt;/color>&lt;a href=%2$s>Gizlilik politikası&lt;/a>&lt;/font> sözleşmelerimizi kabul etmediğiniz sürece size kişiselleştirilmiş hizmetleri sağlayamayacağız. Kişiselleştirilmiş hizmetleri kullanabilmek için kabul et seçeneğini veya temel sistem özelliklerini kullanmaya devam etmek için reddet seçeneğini seçin&lt;/Data></string>
-    <string name="appfinder_drawer_empty_result">Sonuç bulunamamadı</string>
+    <string name="appfinder_content_branch_privacy_tip"><Data>"&lt;font color=#0D84FF>&lt;/color>&lt;a href=%1$s>Xiaomi işletim sistemi kullanıcı sözleşmesini &lt;/a>&lt;/font> ve &lt;font color=#0D84FF>&lt;/color>&lt;a href=%2$s>Xiaomi gizlilik politikasını&lt;/a>&lt;/font> kabul etmediğiniz sürece size kişiselleştirilmiş hizmetler sunamayacağız. Kişiselleştirilmiş hizmetleri kullanabilmek için kabul etmeyi seçin</Data></string>
+    <string name="appfinder_drawer_empty_result">"Sonuç bulunamadı"</string>
+    <string name="appfinder_drawer_privacy_details_btn_done">Tamam</string>
+    <string name="appfinder_drawer_privacy_details_choices_off">Bu özellik kapatıldığında reklam kimliğinizin bağlantısı kesilir ve herhangi bir profil oluşturma verisi toplanmaz</string>
+    <string name="appfinder_drawer_privacy_details_choices_title">Seçimleriniz ve kontrolleriniz</string>
+    <string name="appfinder_drawer_privacy_details_choices_toggle">Bu özelliği dilediğiniz zaman ayarlar bölümünden açıp kapatabilirsiniz</string>
+    <string name="appfinder_drawer_privacy_details_read_full_policy">&lt;a href=%1$s>Gizlilik politikasının tamamını okuyun&lt;/a></string>
+    <string name="appfinder_drawer_privacy_details_title">Veri ve gizlilik ayrıntıları</string>
+    <string name="appfinder_drawer_privacy_details_usage_basic">Arama sorguları ve yüklü uygulamalar; reklam profili oluşturulmaksızın, uygulamaları başlatmak ve temel sonuçları sunmak amacıyla değerlendirilir</string>
+    <string name="appfinder_drawer_privacy_details_usage_basic_title">Temel deneyim</string>
+    <string name="appfinder_drawer_privacy_details_usage_personalized">Etkileşimler, arama etkinliği ve cihaz tanımlayıcıları gibi veriler; size özel öneriler, kısayollar ve ilgili teklifler sunmak amacıyla arama ve ilişkilendirme ortaklarıyla paylaşılır</string>
+    <string name="appfinder_drawer_privacy_details_usage_personalized_title">Kişiselleştirilmiş deneyim</string>
+    <string name="appfinder_drawer_privacy_details_usage_title">Bilgileriniz nasıl kullanılıyor?</string>
     <string name="appfinder_drawer_privacy_dialog_btn_agree">Kabul et</string>
-    <string name="appfinder_drawer_privacy_dialog_subtitle">Tüm uygulamaları düzenleyin ve ihtiyacınız olanları anında bulun</string>
-    <string name="appfinder_drawer_privacy_dialog_tip">&lt;Data>\"Bu özellik Branch Metrics Inc. tarafından sağlanmaktadır. Devam etmeden <font color="#0D84FF">önce B<font color="#0D84FF">&lt;font color=\"#0D84FF\">ranch &lt;font color=#0D84F</font></font>"=#0D84FF>&lt;/color>&lt;a href=%1$&lt;/font>\"s>Kullanıcı sözleşmesi&lt;/a>&lt;/font> ve &lt;font color=#0D84FF>&lt;/color>&lt;a href=%2$s>Gizlilik politikası&lt;/a>&lt;/font> sözleşmelerini okuyun ve kabul edin ve Branch'ın ürünlerini ve kişiselleştirilmiş hizmetlerini geliştirmesi için oluşturduğunuz verileri kullanmasına izin verin\"&lt;/Data>\""</string>
-    <string name="appfinder_drawer_privacy_dialog_title">Uygulama çekmecesi kullanarak başlat</string>
+    <string name="appfinder_drawer_privacy_dialog_subtitle">Tüm uygulamalarınızı düzenleyin ve ihtiyaç duyduklarınızı anında bulun</string>
+    <string name="appfinder_drawer_privacy_dialog_tip"><Data>"Bu özellik Branch Metrics Inc. tarafından sunulmaktadır. Devam etmeden önce Branch'in &lt;font color=#0D84FF>&lt;/color>&lt;a href=%1$s>Kullanıcı Sözleşmesi&lt;/a>&lt;/font> ve &lt;font color=#0D84FF>&lt;/color>&lt;a href=%2$s>Gizlilik Politikası&lt;/a>&lt;/font> metinlerini okuyup kabul etmeniz ve Branch'in, ürünlerini ve kişiselleştirme hizmetlerini geliştirmek amacıyla oluşturduğunuz verileri kullanmasına izin vermeniz gerekmektedir"</Data></string>
+    <string name="appfinder_drawer_privacy_dialog_title">Uygulama çekmecesini kullanmaya başlayın</string>
+    <string name="appfinder_drawer_privacy_v2_btn_agree_start">Kabul et</string>
+    <string name="appfinder_drawer_privacy_v2_btn_agree_start_desc">Kişiselleştirilmiş arama ve hizmetleri etkinleştirin</string>
+    <string name="appfinder_drawer_privacy_v2_btn_basic">Temel deneyimle devam et</string>
+    <string name="appfinder_drawer_privacy_v2_provider">Bu özellik Branch Metrics Inc. tarafından sunulmaktadır</string>
+    <string name="appfinder_drawer_privacy_v2_subtitle">Uygulamaları daha hızlı bulun ve tercihlerinize göre uyarlanmış içerikleri keşfedin</string>
+    <string name="appfinder_drawer_privacy_v2_terms">"Devam ederek Branch'in &lt;a href=%1$s>Hizmet Şartları&lt;/a>nı ve &lt;a href=%2$s>Gizlilik Politikası&lt;/a>nı kabul etmiş olursunuz."</string>
+    <string name="appfinder_drawer_privacy_v2_title">Uygulama bulucuya hoş geldiniz</string>
     <string name="appfinder_drawer_result_loading">Yükleniyor</string>
-    <string name="appfinder_drawer_search_result_store_app">Uygulama marketleri</string>
-    <string name="appfinder_enjoy_drawer">Başlat</string>
-    <string name="appfinder_reject_drawer">Reddet</string>
-    <string name="appfinder_search_bar_hint_content">Uygulama ve içerik ara</string>
+    <string name="appfinder_drawer_search_result_store_app">Uygulama mağazaları</string>
+    <string name="appfinder_drawer_settings_data_privacy_details">Veri ve gizlilik ayrıntıları</string>
+    <string name="appfinder_drawer_settings_personalized_desc">Etkinliğinize dayalı akıllı arama, özel kısayollar ve ilgi çekici reklamlar. Bu özellik kapatılsa bile standart içerikler ve genel reklamlar gösterilmeye devam eder</string>
+    <string name="appfinder_drawer_settings_personalized_title">Kişiselleştirilmiş deneyim</string>
+    <string name="appfinder_drawer_settings_privacy_policy">Gizlilik Politikası</string>
+    <string name="appfinder_drawer_settings_subtitle">Uygulama bulucu</string>
+    <string name="appfinder_drawer_settings_terms_of_service">Hizmet şartları</string>
+    <string name="appfinder_drawer_settings_title">Ayarlar</string>
+    <string name="appfinder_enjoy_drawer">Başla</string>
+    <string name="appfinder_reject_drawer">Kabul etmiyorum</string>
+    <string name="appfinder_search_bar_hint_content">Uygulama ve içerik arayın</string>
     <string name="appfinder_title_drawer_tip">Kişiselleştirilmiş hizmetler</string>
+    <string name="bigo_online_number">%d</string>
+    <string name="bigo_online_number_long">%d+</string>
     <string name="bluetooth">Bluetooth</string>
     <string name="booking_price_tips">Fiyat (%1$s, %2$s)</string>
     <string name="bottomsheet_action_collapse">Alt sayfayı daralt</string>

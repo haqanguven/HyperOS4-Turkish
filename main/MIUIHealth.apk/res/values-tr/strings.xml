@@ -323,6 +323,11 @@ Güncelleyebilmek için cihaz pilinin %%%1$d üzerinde olduğundan emin olun"</s
     <string name="cal_mh_target_achieve_tips">Aferin</string>
     <string name="cal_target_achieve_tips">Aferin</string>
     <string name="cal_target_achieve_title">Kalori hedefine ulaşıldı</string>
+    <string name="calendar_date_picker_a11y_next_month">Sonraki aya geç</string>
+    <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="calendar_permission_desc">Bu özellik takvim izinleri gerektirir. Lütfen telefonunuzun sistem ayarlarında Mi Fitness sayfası altından takvim izinlerini etkinleştirin</string>
     <string name="call_notification_answer_action">Cevap</string>
     <string name="call_notification_answer_video_action">Video</string>
@@ -3225,7 +3230,10 @@ Yukarıdaki durumda. <b>Lütfen ayak tabanlarınızı ve ellerinizi mendille sil
     <string name="fatigue_level">Yorgunluk düzeyi</string>
     <string name="feedback_app_problem">Uygulama</string>
     <string name="feedback_banner_title">Karşılaştığınız hataları her seferinde bildirin; böylece sorunları daha hızlı çözebiliriz</string>
-    <string name="feedback_bug_hint">"Karşılaştığınız sorunu açıklayın:\n1. Sorunla hangi uygulamada veya sayfada karşılaştınız?\n2. Hangi sorunla, hangi adımda karşılaştınız?\n3. Eklemek istediğiniz başka ayrıntılar var mı?"</string>
+    <string name="feedback_bug_hint">"Karşılaştığınız sorunu açıklayın:
+1. Sorunla hangi uygulamada veya sayfada karşılaştınız?
+2. Hangi sorunla, hangi adımda karşılaştınız?
+3. Eklemek istediğiniz başka ayrıntılar var mı?"</string>
     <string name="feedback_bug_tab">Sorunlar</string>
     <string name="feedback_comment_cancel">Şimdi değil</string>
     <string name="feedback_comment_complaint">Hayır</string>
@@ -3564,6 +3572,7 @@ Yukarıdaki durumda. <b>Lütfen ayak tabanlarınızı ve ellerinizi mendille sil
     <string name="fitness_wrestling">Güreş</string>
     <string name="fitness_yoga">Yoga</string>
     <string name="fitness_zumba">Zumba</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -3581,6 +3590,41 @@ Yukarıdaki durumda. <b>Lütfen ayak tabanlarınızı ve ellerinizi mendille sil
     <string name="fmt_date_short_month_day">d MMM</string>
     <string name="fmt_date_short_year_month">MMM yyyy</string>
     <string name="fmt_date_short_year_month_day">d MMM, yyyy</string>
+    <string name="fmt_date_time">D T</string>
+    <string name="fmt_date_time_timezone">D T z</string>
+    <string name="fmt_date_timezone">D z</string>
+    <string name="fmt_date_year">yyyy</string>
+    <string name="fmt_time">T</string>
+    <string name="fmt_time_12hour">"h 'o''clock'"</string>
+    <string name="fmt_time_12hour_minute">h:mm</string>
+    <string name="fmt_time_12hour_minute_pm">h:mm a</string>
+    <string name="fmt_time_12hour_minute_second">h:mm:ms</string>
+    <string name="fmt_time_12hour_minute_second_millis">h:mm:ss.S</string>
+    <string name="fmt_time_12hour_minute_second_millis_pm">h:mm:ss.S a</string>
+    <string name="fmt_time_12hour_minute_second_pm">h:mm:ss a</string>
+    <string name="fmt_time_12hour_pm">ha</string>
+    <string name="fmt_time_24hour">"H 'o''clock'"</string>
+    <string name="fmt_time_24hour_minute">H:mm</string>
+    <string name="fmt_time_24hour_minute_second">H:mm:ss</string>
+    <string name="fmt_time_24hour_minute_second_millis">H:mm:ss.S</string>
+    <string name="fmt_time_millis">"S'ms'"</string>
+    <string name="fmt_time_minute">"m'min'"</string>
+    <string name="fmt_time_minute_second">"m'min' s's'"</string>
+    <string name="fmt_time_minute_second_millis">"m'min' s.S's'"</string>
+    <string name="fmt_time_second">"s's'"</string>
+    <string name="fmt_time_second_millis">"s.S's'"</string>
+    <string name="fmt_time_timezone">T z</string>
+    <string name="fmt_timezone">z</string>
+    <string name="fmt_weekday">W</string>
+    <string name="fmt_weekday_date">W, D</string>
+    <string name="fmt_weekday_date_time">W, D T</string>
+    <string name="fmt_weekday_date_time_timezone">W, D T z</string>
+    <string name="fmt_weekday_date_timezone">W, D z</string>
+    <string name="fmt_weekday_long">EEEE</string>
+    <string name="fmt_weekday_short">E</string>
+    <string name="fmt_weekday_time">W T</string>
+    <string name="fmt_weekday_time_timezone">W T z</string>
+    <string name="fmt_weekday_timezone">W z</string>
     <string name="food_delete_this_record">Kaydı sil</string>
     <string name="food_detail_donut_element_alcohol">Alkol</string>
     <string name="food_detail_donut_element_calory">Kalori</string>
@@ -3621,7 +3665,7 @@ Yukarıdaki durumda. <b>Lütfen ayak tabanlarınızı ve ellerinizi mendille sil
     <string name="food_weight_estimate_of_mantou">Bir buharda pişmiş çörek (≈80 g)</string>
     <string name="food_weight_estimate_of_nut">Bir tabak kuruyemiş (≈50 g)</string>
     <string name="food_weight_estimate_of_orange">Bir portakal (≈220 g)</string>
-	<string name="food_weight_estimate_of_peanut">Bir tabak yer fıstığı (≈15 g)</string>
+    <string name="food_weight_estimate_of_peanut">Bir tabak yer fıstığı (≈15 g)</string>
     <string name="food_weight_estimate_of_potato">Bir adet patates (≈130 g)</string>
     <string name="food_weight_estimate_of_powdered_soup">Bir kase erişte çorbası (≈550 g)</string>
     <string name="food_weight_estimate_of_quanmai">Bir dilim tam buğday ekmeği (≈30 g)</string>
@@ -3938,10 +3982,13 @@ Yukarıdaki durumda. <b>Lütfen ayak tabanlarınızı ve ellerinizi mendille sil
     <string name="health_blood_pressure_understand_first_title">Kan basıncı</string>
     <string name="health_blood_pressure_understand_orgin">Kaynak: 2020 uluslararası hipertansiyon derneği küresel hipertansiyon uygulama kılavuzları</string>
     <string name="health_blood_pressure_understand_second_desc">Değer 140 mmHg sistolik ve 90 mmHg diyastolik veya daha fazla olduğunda kan basıncının yüksek olduğu düşünülür. Teşhisi doğrulamak için genellikle 1 ila 4 hafta aralıklarla 2-3 klinik ziyareti gereklidir</string>
-    <string name="health_blood_pressure_understand_third_desc">"Ofis kan basıncı ölçümlerine göre 130/85 mmHg'den düşük kan basıncı değerleri normal aralıkta kabul edilir
-Yüksek-normal kan basıncı, okumaların sürekli olarak 130–139 sistolik ve 85–89 mmHg diyastolik değerden düşük olduğu zamandır
-1. derece hipertansiyon, kan basıncının sürekli olarak 140–159 sistolik ve 90–99 mmHg diyastolik arasında değiştiği zamandır
-2. derece hipertansiyon, kan basıncının sürekli olarak 160/100 mmHg veya daha yüksek aralıkta olduğu zamandır"</string>
+    <string name="health_blood_pressure_understand_third_desc">"Çin'de hâlihazırda, 18 yaş ve üzeri yetişkinler için kan basıncı seviyelerini sınıflandırmada "normal", "yüksek normal" ve "hipertansiyon" terimleri kullanılmaktadır.
+Normal: Sistolik <120 mmHg; diyastolik <80 mmHg.
+Yüksek normal: Sistolik 120-139 mmHg ve/veya diyastolik 80-89 mmHg.
+Hipertansiyon: Sistolik ≥ 140 mmHg ve/veya diyastolik ≥ 90 mmHg.
+Yukarıdaki tanım ve sınıflandırma, 2018 tarihli "Çin Hipertansiyon Yönetimi Kılavuzu"ndan alınmıştır.
+
+Hipotansiyon (düşük kan basıncı) için henüz net bir tanım bulunmamaktadır. Genel olarak, sistolik kan basıncı ≤ 90 mmHg ve diyastolik kan basıncı ≤ 60 mmHg olan yetişkinlerde düşük kan basıncı olduğu kabul edilir."</string>
     <string name="health_blood_pressure_understand_third_title">Kan basıncı kategorisi</string>
     <string name="health_blood_pressure_unit_short">mmHg</string>
     <string name="health_bmi_fat">"VKE'niz yüksek. Sağlıklı bir yaşam tarzı sürdürmek için haftada birkaç kez egzersiz yapın ve koşu ve ip atlama gibi daha fazla aerobik egzersizi dahil edin. Dengeli bir diyet yapın, diyet lifi ve yüksek kaliteli protein alımınızı artırın ve yüksek kalorili gıdaların alımını azaltın"</string>
@@ -4048,10 +4095,7 @@ Yüksek-normal kan basıncı, okumaların sürekli olarak 130–139 sistolik ve 
     <string name="health_calorie_detail_today">Toplam</string>
     <string name="health_calorie_detail_total">Toplam</string>
     <string name="health_calorie_with_unit">Kalori (kal)</string>
-    <string name="health_calories_active_detail">"Aktif kalori, fiziksel aktivite tarafından tüketilen enerjiyi ifade eder. Bu, hem egzersiz aktiviteleri (koşu veya bisiklet gibi) hem de günlük hareketler (yürüme veya temizlik gibi) tarafından yakılan kalorilerden oluşur.
-
-Egzersiz dışı aktiviteler için aktif kalori takibi:
-Yalnızca Xiaomi Watch S1 Pro ve Xiaomi Smart Band 7 Pro, yürüyüş, ev işleri ve ofis aktiviteleri gibi tüm aktiviteler için kalori takibini destekler. Diğer giyilebilir cihazlar, yalnızca adım verileri oluşturan etkinliklere katıldığınızda etkinliğinizi izler"</string>
+    <string name="health_calories_active_detail">Aktif kaloriler fiziksel aktivite yoluyla harcanan enerjiyi ifade eder. Bu hem egzersiz faaliyetleri hem de günlük hareketler sırasında yakılan kalorileri kapsar</string>
     <string name="health_calories_active_title">Aktif kalori</string>
     <string name="health_calories_resting_detail">Dinlenme kalorileri, vücudunuz tamamen dinlendiğinde yakılan kalori miktarıdır. Yaşınıza, boyunuza, kilonuza ve cinsiyetinize göre hesaplanan günlük dinlenme metabolizma hızınıza (RMR) göre tahmin edilir</string>
     <string name="health_calories_resting_title">Dinlenme kalorileri</string>
@@ -4064,7 +4108,8 @@ Yalnızca Xiaomi Watch S1 Pro ve Xiaomi Smart Band 7 Pro, yürüyüş, ev işler
     <string name="health_care_data_not_shared_temporarily">Bu kişi henüz hiç veri paylaşmadı</string>
     <string name="health_care_data_not_shared_time">Bu kişi, bu zaman dilimine ait verileri sizinle paylaşmadı</string>
     <string name="health_ce_ecg_analysis_agree_desc">Etkinleştirdikten sonra giyilebilir cihazınızdaki EKG uygulamasına erişebilirsiniz</string>
-    <string name="health_ce_ecg_analysis_tip_desc">"Kullanım amacı:\nEKG uygulaması, kullanıcının tek derivasyonlu EKG kaydını alır ve EKG dalga biçimine göre sinüs ritmini veya atriyal fibrilasyonu sınıflandırır. Kullanıcılar EKG kayıtlarını, ritim sınıflandırmalarını ve eşlik eden belirtileri yetkili bir sağlık uzmanıyla paylaşabilir. EKG uygulaması 18 yaş ve üzeri kişiler tarafından kullanılmak üzere tasarlanmıştır."</string>
+    <string name="health_ce_ecg_analysis_tip_desc">"Kullanım amacı:
+EKG uygulaması, kullanıcının tek derivasyonlu EKG kaydını alır ve EKG dalga biçimine göre sinüs ritmini veya atriyal fibrilasyonu sınıflandırır. Kullanıcılar EKG kayıtlarını, ritim sınıflandırmalarını ve eşlik eden belirtileri yetkili bir sağlık uzmanıyla paylaşabilir. EKG uygulaması 18 yaş ve üzeri kişiler tarafından kullanılmak üzere tasarlanmıştır"</string>
     <string name="health_ce_ecg_disable_ecg">Hizmet dışı</string>
     <string name="health_ce_ecg_pdf_tip">Yukarıdaki bilgiler tanı amacıyla karar vermek için kullanılır</string>
     <string name="health_ce_ecg_pdf_tip_2">Kesin tanı koyabilmek için bu kaydın EKG ritimlerini yorumlama konusunda uzman bir hekim tarafından incelenmesi önemle tavsiye edilir</string>
@@ -4377,12 +4422,16 @@ Düzensiz kalp atışı verisinin tıbbi amaçlı olmadığını veya herhangi b
     <string name="health_gait_double_support_range_desc">Çift destek süresi yüzdesi aralığı</string>
     <string name="health_gait_fall_risky_high">Düşme riski: Yüksek</string>
     <string name="health_gait_fall_risky_low">Düşme riski: Düşük</string>
-    <string name="health_gait_interpret_asymmetry_abnormal">"Bugünkü yürüyüş verileri sağ ve sol taraflar arasında bazı farklılıklar olduğunu gösteriyor. Genel olarak sağlıklı kişilerde bu durum çoğunlukla bir tarafın yorulması, yaralanma sonrası iyileşmenin tamamlanmaması veya yükün sürekli tek tarafta taşınmasıyla ilişkilidir. Dengesizlik zamanla diz, ayak bileği veya bel bölgesinde kronik zorlanmaya yol açabilir. Çantanızı sürekli tek tarafta taşıyıp taşımadığınızı veya bir tarafınıza daha fazla yük verip vermediğinizi değerlendirin. Tek ayak üzerinde denge veya kuvvet egzersizleri iki taraf arasındaki koordinasyonu geliştirmeye yardımcı olabilir"</string>
+    <string name="health_gait_interpret_asymmetry_abnormal">"Bugünkü yürüyüş verileri sağ ve sol taraflar arasında bazı farklılıklar olduğunu gösteriyor.
+Genel olarak sağlıklı kişilerde bu durum çoğunlukla bir tarafın yorulması, yaralanma sonrası iyileşmenin tamamlanmaması veya yükün sürekli tek tarafta taşınmasıyla ilişkilidir. Dengesizlik zamanla diz, ayak bileği veya bel bölgesinde kronik zorlanmaya yol açabilir. Çantanızı sürekli tek tarafta taşıyıp taşımadığınızı veya bir tarafınıza daha fazla yük verip vermediğinizi değerlendirin. Tek ayak üzerinde denge veya kuvvet egzersizleri iki taraf arasındaki koordinasyonu geliştirmeye yardımcı olabilir"</string>
     <string name="health_gait_interpret_asymmetry_normal">Bugün yürürken sağ ve sol taraflar arasındaki fark azdı. Bu, iki bacağınızın dengeli biçimde çalıştığını ve koordinasyonun iyi olduğunu gösterir</string>
-    <string name="health_gait_interpret_double_support_abnormal">"Bugün yürürken iki ayağınız da yerde daha uzun süre kaldı; bu, vücudunuzun daha temkinli bir yürüyüş biçimi benimsediğini düşündürüyor. Bunun nedeni birikmiş yorgunluk veya dikkat dağınıklığı olabilir. Bu durum sürerse alt uzuvlardaki eklemlere ve yumuşak dokulara fazladan yük bindirebilir.Yeterince dinlenin, art arda günlerde yoğun efordan veya uzun süre hareketsiz kalmaktan kaçının ve yürürken dikkatinizin dağılmasını önleyin"</string>
+    <string name="health_gait_interpret_double_support_abnormal">"Bugün yürürken iki ayağınız da yerde daha uzun süre kaldı; bu, vücudunuzun daha temkinli bir yürüyüş biçimi benimsediğini düşündürüyor.
+Bunun nedeni birikmiş yorgunluk veya dikkat dağınıklığı olabilir. Bu durum sürerse alt uzuvlardaki eklemlere ve yumuşak dokulara fazladan yük bindirebilir.Yeterince dinlenin, art arda günlerde yoğun efordan veya uzun süre hareketsiz kalmaktan kaçının ve yürürken dikkatinizin dağılmasını önleyin"</string>
     <string name="health_gait_interpret_double_support_normal">Bugün yürürken iki ayağınızın da yerde olduğu süre normaldi. Bu, genel olarak dengeli bir yürüyüş düzenine işaret ediyor</string>
-    <string name="health_gait_interpret_speed_abnormal">"Bugün yürüme hızınız normalden düşüktü; bu, genel yürüme verimliliğinizin azaldığını gösteriyor. Uzun süre hareketsiz kaldıktan, kondisyon düştükten veya zihinsel yorgunluk yaşandıktan sonra bu durum görülebilir. Yürüme verimliliğinin sürekli düşük olması günlük işler sırasında daha çabuk yorulmanıza neden olabilir ve son zamanlarda yeterince fiziksel aktivite yapmadığınızı gösterebilir.Günlük hareketliliğinizi artırmayı deneyin. Orta yoğunlukta egzersiz, daha rahat ve dengeli bir yürüyüş düzenine dönmenize yardımcı olabilir"</string>
-    <string name="health_gait_interpret_speed_cv_abnormal">"Yürüme ritminiz şu anda oldukça değişken; adımlarınızın zamanlaması tutarlı değil. Yorgun, dikkati dağılmış veya kendinizi iyi hissetmediğiniz zamanlarda bu durum görülebilir. Sık sık tekrarlanması yürüme dengenizin azaldığını gösterebilir.Yeterince dinlenmeye ve yürürken dikkatinizin dağılmasını önlemeye çalışın. Her gün orta yoğunlukta egzersiz yapmak daha dengeli bir yürüme ritmine kavuşmanıza yardımcı olabilir"</string>
+    <string name="health_gait_interpret_speed_abnormal">"Bugün yürüme hızınız normalden düşüktü; bu, genel yürüme verimliliğinizin azaldığını gösteriyor.
+Uzun süre hareketsiz kaldıktan, kondisyon düştükten veya zihinsel yorgunluk yaşandıktan sonra bu durum görülebilir. Yürüme verimliliğinin sürekli düşük olması günlük işler sırasında daha çabuk yorulmanıza neden olabilir ve son zamanlarda yeterince fiziksel aktivite yapmadığınızı gösterebilir.Günlük hareketliliğinizi artırmayı deneyin. Orta yoğunlukta egzersiz, daha rahat ve dengeli bir yürüyüş düzenine dönmenize yardımcı olabilir"</string>
+    <string name="health_gait_interpret_speed_cv_abnormal">"Yürüme ritminiz şu anda oldukça değişken; adımlarınızın zamanlaması tutarlı değil.
+Yorgun, dikkati dağılmış veya kendinizi iyi hissetmediğiniz zamanlarda bu durum görülebilir. Sık sık tekrarlanması yürüme dengenizin azaldığını gösterebilir.Yeterince dinlenmeye ve yürürken dikkatinizin dağılmasını önlemeye çalışın. Her gün orta yoğunlukta egzersiz yapmak daha dengeli bir yürüme ritmine kavuşmanıza yardımcı olabilir"</string>
     <string name="health_gait_interpret_speed_cv_normal">Bugün adımlarınız arasında çok az farklılık vardı. Bu, yürüme dengenizin iyi olduğunu gösterir.</string>
     <string name="health_gait_interpret_speed_normal">Bugünkü yürüme hızınız normal aralıkta. Bu, alt vücut gücünüzün, kalp ve solunum dayanıklılığınızın ve genel yürüme verimliliğinizin iyi olduğunu gösterir</string>
     <string name="health_gait_interpret_title">Yorum ve öneriler</string>
@@ -4531,7 +4580,9 @@ Düşük nabız verisinin tıbbi amaçlara yönelik olmadığını ve herhangi b
     <string name="health_medication_time">İlaç saati</string>
     <string name="health_medication_time_error_remind">İlaç saati uyku saatinden sonra olamaz</string>
     <string name="health_mh_avg_time">Ortalama</string>
-    <string name="health_mh_explain_desc">"Hareket orta ve şiddetli etkinlikte geçirdiğiniz zamanı gösterir. 18-64 yaşındaki yetişkinler için orta derecede haftada 5 kez, günde en az 30 dakika etkinlik hedefleyin. Alternatif olarak haftada bir kez 75 dakika yoğun etkinlik deneyin
+    <string name="health_mh_explain_desc">"Hareket orta ve şiddetli etkinlikte geçirdiğiniz zamanı gösterir. 18-64 yaşındaki yetişkinler için orta derecede haftada 5 kez, günde en az 30 dakika etkinlik hedefleyin.
+	
+Alternatif olarak haftada bir kez 75 dakika yoğun etkinlik deneyin
 
 Temponuz 100 SPM'yi aştığında veya nabzınız maksimum nabzınızın %65'ini aştığında hareket ilerlemenizi göreceksiniz"</string>
     <string name="health_mh_now_time">Tamamlandı</string>
@@ -4635,7 +4686,8 @@ Yukarıdaki bilgiler sadece referansınız için olup klinik teşhis ya da tedav
     <string name="health_n60_uninterpreted_data">Yorumlanmayan</string>
     <string name="health_n60_wear_device_to_measure_ecg">"EKG'yi ölçmek için cihazı takın"</string>
     <string name="health_n60e_disable_ecg">Hizmeti durdur</string>
-    <string name="health_n60e_disable_ecg_connect_desc">"Hizmetleri durdurursanız saatinizdeki EKG hizmetlerini artık kullanamazsınız. Kayıtlı ölçüm verileriniz silinmez ancak bu hizmetleri yeniden açarsanız kullanıcı sözleşmesini kabul etmeniz gerekir</string>
+    <string name="health_n60e_disable_ecg_connect_desc">"Hizmetleri durdurursanız saatinizdeki EKG hizmetlerini artık kullanamazsınız.
+Kayıtlı ölçüm verileriniz silinmez ancak bu hizmetleri yeniden açarsanız kullanıcı sözleşmesini kabul etmeniz gerekir</string>
     <string name="health_n60e_disable_ecg_dialog_title">EKG hizmetlerini durdur</string>
     <string name="health_n60e_disable_ecg_disconnect_desc">Hizmetleri durdurmayı denemeden önce giyilebilir cihazınızın Mi Fitness uygulamasına bağlı olduğundan emin olun</string>
     <string name="health_n60e_full_version_desc">V1.1.0</string>
@@ -4724,6 +4776,7 @@ Yukarıdaki bilgiler sadece referansınız için olup klinik teşhis ya da tedav
     <string name="health_rhythm_up_remote_check_name_remind_text">Adı boşluk içeremez</string>
     <string name="health_rhythm_up_remote_need_help">Randevu alın:</string>
     <string name="health_rhythm_up_remote_need_help_remind">Başlat</string>
+    <string name="health_rhythm_up_remote_phone">010-69006178</string>
     <string name="health_rhythm_up_remote_phone_title">Yardım hattı:</string>
     <string name="health_rhythm_up_remote_suc_btn_remind">Tamam</string>
     <string name="health_rhythm_up_remote_suc_des">Not: Hastanenin uyku tıbbı bölümünden randevu almalısınız. Bu özellik PUIH tarafından sağlanmaktadır. Kullanmadan önce Gizlilik Politikasını okuduğunuzdan emin olun</string>
@@ -5666,6 +5719,13 @@ Bu özellik tıbbi amaçlar için tasarlanmamıştır ve herhangi bir hastalığ
     <string name="health_today_health_summary_normal">Bu bilgiler yalnızca bilgilendirme amaçlıdır; herhangi bir hastalık veya rahatsızlığın tanısı, tedavisi, iyileştirilmesi ya da önlenmesi amacı taşımaz. Kendinizi iyi hissetmiyorsanız tıbbi yardım alın.</string>
     <string name="health_today_health_summary_title_abnormal">Bazı ölçümleriniz normal aralıkta değil.</string>
     <string name="health_today_health_summary_title_normal">Her şey yolunda görünüyor</string>
+    <string name="health_today_status_card_title">Bugünkü sağlık durumu</string>
+    <string name="health_today_status_date_format">%1$d/%2$d %3$02d:%4$02d</string>
+    <string name="health_today_status_level_full">İdeal</string>
+    <string name="health_today_status_level_normal">Ortalama</string>
+    <string name="health_today_status_level_poor">Ortalamanın Altında</string>
+    <string name="health_today_status_no_data">Veri almak için uyurken cihazınızı takın</string>
+    <string name="health_today_status_title">Bugünkü durum</string>
     <string name="health_total_sleep_duration">Süre</string>
     <string name="health_tracking_progress_labe_up_refresh">Yükleniyor</string>
     <string name="health_training_frequency_suggestion">Önerilen antrenmanlar</string>
@@ -5728,7 +5788,11 @@ Sağlıktan en üst düzeyde faydalanmak için 7 günlük Canlılık puanının 
 Egzersiz yoğunluğunuzu fiziksel sağlığınıza göre ayarladığınızdan emin olun ve düzenli egzersiz yapmayı alışkanlık haline getirmeye çalışın"</string>
     <string name="health_vitality_understand_set_goal_title">Neden 30, 60 ve 100 puan şeklinde üç hedef belirlenmiş?</string>
     <string name="health_vo2max_composite_grade">Seviye</string>
-    <string name="health_vo2max_content">VO₂ maksimum, maksimum eforla artımlı egzersiz sırasında ölçülen maksimum oksijen alım hasantimini temsil eder. Aerobik dayanıklılığın ve kapasitenin göstergesidir. Genellikle, yüksek VO₂ maksimum değeri iyi durumda olmayan kişilerden daha yüksek yoğunlukta egzersiz yapabileceğiniz anlamına gelir</string>
+    <string name="health_vo2max_content">VO₂ maksimum, maksimum eforla artımlı egzersiz sırasında ölçülen maksimum oksijen alım hasantimini temsil eder.
+	
+Aerobik dayanıklılığın ve kapasitenin göstergesidir.
+
+Genellikle, yüksek VO₂ maksimum değeri iyi durumda olmayan kişilerden daha yüksek yoğunlukta egzersiz yapabileceğiniz anlamına gelir</string>
     <string name="health_vo2max_grade">Seviye</string>
     <string name="health_vo2max_level_excellent">Mükemmel</string>
     <string name="health_vo2max_level_good">Normal</string>
@@ -5800,7 +5864,12 @@ Egzersiz yoğunluğunuzu fiziksel sağlığınıza göre ayarladığınızdan em
     <string name="health_weight_heat_joule_unit">kJ</string>
     <string name="health_weight_heat_male">Erkek</string>
     <string name="health_weight_heat_metabolism_basal">BMR</string>
-    <string name="health_weight_heat_metabolism_basal_tips">"Bazal metabolizma hızı (BMH), vücudun dinlenme hâlindeyken yaşamını sürdürmek için harcadığı en düşük enerji miktarıdır. Genellikle Mifflin-St Jeor formülü kullanılır:Erkeklerde BMH = 10 × kilo (kg) + 6,25 × boy (cm) − 5 × yaş + 5;Kadınlarda BMH = 10 × kilo (kg) + 6,25 × boy (cm) − 5 × yaş − 161;Uygulamada toplam günlük enerji harcamasını tahmin etmek için hareket katsayıları da hesaba katılmalıdır (ör. hareketsiz yaşam için 1,2, orta yoğunlukta egzersiz için 1,55)"</string>
+    <string name="health_weight_heat_metabolism_basal_tips">"Bazal metabolizma hızı (BMH), vücudun dinlenme hâlindeyken yaşamını sürdürmek için harcadığı en düşük enerji miktarıdır.
+	
+Genellikle Mifflin-St Jeor formülü kullanılır:Erkeklerde BMH = 10 × kilo (kg) + 6,25 × boy (cm) − 5 × yaş + 5;
+Kadınlarda BMH = 10 × kilo (kg) + 6,25 × boy (cm) − 5 × yaş − 161;Uygulamada toplam günlük enerji harcamasını tahmin etmek için hareket katsayıları da hesaba katılmalıdır
+
+(Örneğin: hareketsiz yaşam için 1,2, orta yoğunlukta egzersiz için 1,55)"</string>
     <string name="health_weight_heat_month_label_breakfast">Aylık ortalama alım (kahvaltı)</string>
     <string name="health_weight_heat_month_label_carbohydrate">Aylık ortalama karbonhidrat alımı</string>
     <string name="health_weight_heat_month_label_dietaryFiber">Aylık ortalama lif alımı</string>
@@ -6252,7 +6321,14 @@ Herhangi bir kişisel bilgi vermek istemiyorsanız Temel modu kullanmayı seçeb
     <string name="lpa_es_rom_unsupport_dialog_content">Telefonunuzun ROM sürümü şu anda eSIM etkinleştirmesini desteklemiyor. Telefonunuzu en son sürüme güncelleyip tekrar deneyin. eSIM i etkinleştirmek için operatörünüzle iletişime geçebilir veya operatör uygulamasını kullanabilirsiniz</string>
     <string name="lpa_es_simcard_first">SIM 1 (%1$s)</string>
     <string name="lpa_es_simcard_second">SIM 2 (%1$s)</string>
-    <string name="lpa_es_simcard_tips">"1. Daha önce çift numaralı eSIM ayarladıysanız yenisini etkinleştirmeden önce operatörünüzle iletişime geçip mevcut hizmeti iptal edin.2. Etkinleştirme sırasında wifi ve Bluetooth bağlantınızı koruyun ve Mi Fitness uygulamasını ön planda açık tutun.3. Etkinleştirme sırasında telefonunuzda mesaj doğrulaması yapmanız gerekebilir. SIM kartınızın açık olduğundan emin olun.4. Çift numara telefonunuzdaki ana SIM kartın telefon numarası olur.5. Bazı operatörler eSIM hizmetlerini etkinleştirmek için hesap bakiyesi şartı koyar. Bakiyenizin 20 CNY üzerinde olmasını öneririz.6. Desteklenen bölgeler ve özellikler operatöre göre değişebilir.7. Bu hizmet telefon SIM kartınızın IMSI bilgisine ve saatinizin cihaz tanımlayıcılarına (IMEI, SN, EID) erişir.8. SIM kartınız aşağıdaki koşullardan birini karşılıyorsa eSIM hizmetlerini etkinleştiremeyebilirsiniz (ayrıntılar için operatörünüze danışın): VoLTE etkin değil; ana SIM kart askıya alınmış; Çin ana karasına ait ikinci nesil kimlik kartı dışında bir kimlik kullanılıyor; askerî veya silahlı polis kimlik kartı kullanılıyor ya da grup IPVN veya kısa numara kullanıcısısınız"</string>
+    <string name="lpa_es_simcard_tips">"1. Daha önce çift numaralı eSIM ayarladıysanız yenisini etkinleştirmeden önce operatörünüzle iletişime geçip mevcut hizmeti iptal edin.
+2. Etkinleştirme sırasında wifi ve Bluetooth bağlantınızı koruyun ve Mi Fitness uygulamasını ön planda açık tutun.
+3. Etkinleştirme sırasında telefonunuzda mesaj doğrulaması yapmanız gerekebilir. SIM kartınızın açık olduğundan emin olun.
+4. Çift numara telefonunuzdaki ana SIM kartın telefon numarası olur.
+5. Bazı operatörler eSIM hizmetlerini etkinleştirmek için hesap bakiyesi şartı koyar. Bakiyenizin 20 CNY üzerinde olmasını öneririz.
+6. Desteklenen bölgeler ve özellikler operatöre göre değişebilir.
+7. Bu hizmet telefon SIM kartınızın IMSI bilgisine ve saatinizin cihaz tanımlayıcılarına (IMEI, SN, EID) erişir.
+8. SIM kartınız aşağıdaki koşullardan birini karşılıyorsa eSIM hizmetlerini etkinleştiremeyebilirsiniz (ayrıntılar için operatörünüze danışın): VoLTE etkin değil; ana SIM kart askıya alınmış; Çin ana karasına ait ikinci nesil kimlik kartı dışında bir kimlik kullanılıyor; askerî veya silahlı polis kimlik kartı kullanılıyor ya da grup IPVN veya kısa numara kullanıcısısınız"</string>
     <string name="lpa_es_unsupport_dialog_positive">Anladım</string>
     <string name="lpa_es_unsupport_dialog_title">"Bu eSIM etkinleştirilemiyor"</string>
     <string name="lpa_management">"eSIM'i yönet"</string>
@@ -6278,10 +6354,22 @@ Herhangi bir kişisel bilgi vermek istemiyorsanız Temel modu kullanmayı seçeb
     <string name="lpa_profile_btn_enable">Etkinleştir</string>
     <string name="lpa_profile_status_activated">Etkinleştirildi</string>
     <string name="lpa_profile_status_deactivated">Devre dışı bırakıldı</string>
+    <string name="lunar_chinese_holiday_101">春节</string>
+    <string name="lunar_chinese_holiday_115">元宵</string>
+    <string name="lunar_chinese_holiday_1208">腊八</string>
+    <string name="lunar_chinese_holiday_202">龙抬头</string>
+    <string name="lunar_chinese_holiday_505">端午节</string>
+    <string name="lunar_chinese_holiday_707">七夕</string>
+    <string name="lunar_chinese_holiday_715">中元节</string>
+    <string name="lunar_chinese_holiday_815">中秋</string>
+    <string name="lunar_chinese_holiday_909">重阳</string>
     <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="main_bind_account">Hesap ekle</string>
     <string name="main_bind_ignore">Şimdi değil</string>
     <string name="main_cancel">İptal et</string>
+    <string name="main_chatbot_close_desc">Kapat</string>
+    <string name="main_chatbot_logo_desc">Yapay zeka asistanı</string>
+    <string name="main_chatbot_tip">Bana şunu sor: Dün gece nasıl uyudun?</string>
     <string name="main_check_out_route_and_rankings">Giriş yapın ve rota sıralamalarını görüntüleyin</string>
     <string name="main_common_open">Tamam</string>
     <string name="main_go_now">Aç</string>
@@ -7075,7 +7163,8 @@ Devam ederseniz bu kartı giyilebilir cihazınızdan silmiş olacaksınız"</str
     <string name="nfc_entrance_card_name_unit">Birim</string>
     <string name="nfc_entrance_card_name_unit_tsm">Birim</string>
     <string name="nfc_entrance_card_name_xiaomi">Xiaomi çalışan rozeti</string>
-    <string name="nfc_entrance_card_read_desc">Kımıldama</string>
+    <string name="nfc_entrance_card_read_desc">"Bu işlem sırasında kartınızı sabit tutun.
+Cihazınız kartı okuyamazsa kartın konumunu değiştirmeyi deneyin"</string>
     <string name="nfc_entrance_card_read_success">Kartınızı eklemeye başlayın</string>
     <string name="nfc_entrance_card_read_title">Telefonunuzun arkasını anahtar kartınıza koyun</string>
     <string name="nfc_entrance_card_rename">Etiket</string>
@@ -7236,6 +7325,7 @@ Senkronizasyon için gereken süre senkronize edilen verilerin miktarına ve kar
     <string name="nfc_reading_tag_time_out">Zaman aşımına uğradı. Tekrar deneyin</string>
     <string name="nfc_real_name_remind">Dikkat</string>
     <string name="nfc_recharge_account_not_match_desc">Görünüşe göre kullandığınız Xiaomi Hesabı bu kartı etkinleştiren hesap değil. Bu durum hatalara ve başarısız işlemlere neden olabilir. Bu karttaki bakiyeyi kullanmanızı, kartı çıkarmanızı ve mevcut Xiaomi Hesabınızla benzer başka bir kartı etkinleştirmenizi öneririz. Yine de yükleme yapılsın mı?</string>
+    <string name="nfc_recharge_amount">+%1$.2f</string>
     <string name="nfc_recharge_confirm">Yükleme</string>
     <string name="nfc_refund_success_back">Tutar hesabınıza iade edilecektir</string>
     <string name="nfc_regular_ticket_default_name">Diğer süreli bilet</string>
@@ -7321,6 +7411,7 @@ Bu adım cihazınızla ödeme yapmak için gereklidir"</string>
     <string name="nfc_syncese_title_global">Yardım</string>
     <string name="nfc_tansfer_out_desc">Görünüşe göre kullandığınız Xiaomi hesabı bu kartı etkinleştiren hesap değil. Bu kartı kaldırırsanız orijinal hesaba geri dönecektir. Şimdi kaldırılsın mı?</string>
     <string name="nfc_tansfer_out_title">Hesaplar uyuşmuyor</string>
+    <string name="nfc_text_separator">|</string>
     <string name="nfc_thirdparty_wechat_uninstall">"Öncelikle WeChat'i yükleyin"</string>
     <string name="nfc_to_auth">Yetkilendir</string>
     <string name="nfc_to_edit">Değiştir</string>
@@ -7457,6 +7548,7 @@ Bu adım cihazınızla ödeme yapmak için gereklidir"</string>
     <string name="notify_common_save_fail">Kaydedilemedi</string>
     <string name="notify_common_save_success">Başarıyla kaydedildi</string>
     <string name="notify_common_saving">Kaydediliyor</string>
+    <string name="notify_customization_application_title">Uygulama bildirimlerini özelleştirin</string>
     <string name="notify_device_notification">Uygulama bildirimleri</string>
     <string name="notify_device_notification_auto_screen">Ekranı uyandır</string>
     <string name="notify_device_notification_close_info">Giyilebilir cihazınızda bildirim alın</string>
@@ -7468,6 +7560,7 @@ Bu adım cihazınızla ödeme yapmak için gereklidir"</string>
     <string name="notify_guide_function_open">Önerilen özellikleri açın</string>
     <string name="notify_guide_system_set">Daha fazla seçenek</string>
     <string name="notify_incoming_call">Ara</string>
+    <string name="notify_management_application_title">Telefon uygulaması bildirimlerini buradan yönetin</string>
     <string name="notify_message_remind_finish">Bitti</string>
     <string name="notify_message_remind_has_open">Açık</string>
     <string name="notify_message_remind_ignore">Yok say</string>
@@ -7482,11 +7575,9 @@ Bu adım cihazınızla ödeme yapmak için gereklidir"</string>
     <string name="notify_notice_permission_alert_spanner_2">Bu izni Ayarlar kısmında verebilirsiniz</string>
     <string name="notify_notice_permission_alert_spanner_3">Ayarlar</string>
     <string name="notify_notification_alert_allow_background_activity_remind_content_other_v2">İzin verilmediği takdirde Xiaomi Sports sağlık uygulaması yanlışlıkla sistem tarafından silinebilir ve cihaz WeChat gibi bildirim mesajlarını, kısa mesajları ve gelen aramaları zamanında alamayabilir</string>
-    <string name="notify_notification_alert_allow_background_activity_remind_content_v2">"Uygulamanın en iyi performansını sağlamak ve cihazın WeChat, metin mesajları ve gelen aramalar gibi bildirim mesajlarını alma becerisini etkilemekten kaçınmak için uygulamayı arka planda çalışacak şekilde ayarlamanız önerilir. Spesifik işlemler aşağıdaki gibidir:
-Telefonunuzun \"Ayarlar\"ını açın ve Arka planda güç tüketimi yönetimi arayın (veya \"Arka planda güç tüketimi arayın), Arka planda güç tüketimi yönetimi > Xiaomi Sports sağlık > Arka planda güç tüketimine izin ver bölümüne gidin ve anahtarı açın"</string>
+    <string name="notify_notification_alert_allow_background_activity_remind_content_v2">En iyi performans için ve aramalar ile bildirimleri alabildiğinizden emin olmak adına bu uygulamanın arka planda çalışmasına izin verin. Bu izni telefonunuzun ayarlar kısmından verebilirsiniz</string>
     <string name="notify_notification_alert_allow_background_activity_remind_title">Lütfen uygulamanın her zaman arka planda çalışmasına izin verin</string>
-    <string name="notify_notification_alert_allow_background_behavior_remind_content_v2">"Uygulamanın en iyi performansını sağlamak ve cihazın WeChat, metin mesajları ve gelen aramalar gibi bildirim mesajlarını alma becerisini etkilemekten kaçınmak için uygulamayı arka planda çalışacak şekilde ayarlamanız önerilir. Spesifik işlemler aşağıdaki gibidir:
-Telefonun \"Ayarlar\"ını açın ve \"Uygulama güç tüketimi Yönetimi\"ni arayın, Uygulama güç tüketimi yönetimi > Xiaomi Sports sağlık > Tam arka plan davranışına izin ver bölümüne gidin ve anahtarı açın"</string>
+    <string name="notify_notification_alert_allow_background_behavior_remind_content_v2">En iyi performans için ve aramalar ile bildirimleri alabildiğinizden emin olmak adına, bu uygulamanın arka planda çalışmasına izin verin. Bu izni telefonunuzun Ayarlar kısmından verebilirsiniz</string>
     <string name="notify_notification_alert_allow_background_setting_button_text">Tamam</string>
     <string name="notify_notification_close_alert">Giyilebilir cihazınızda bildirimleri görüntüleyemeyeceksiniz. Yine de kapatılsın mı?</string>
     <string name="notify_notification_item_last_close_alert">Lütfen en az bir uygulama bildiriminin açık olduğundan emin olun</string>
@@ -8324,6 +8415,28 @@ Diğer kişinin kabul etmesi bekleniyor"</string>
     <string name="sleep_snore_detection_running_state_description">Mikrofon açık. Arka planda çalışmaya devam edecek</string>
     <string name="sleep_stage_reference_desc">Referans değer: %s</string>
     <string name="smart_sport_music">Müziği tempoya göre eşleştir</string>
+    <string name="solar_chinese_holiday_1001">国庆节</string>
+    <string name="solar_chinese_holiday_101">元旦</string>
+    <string name="solar_chinese_holiday_1031">万圣夜</string>
+    <string name="solar_chinese_holiday_110">警察节</string>
+    <string name="solar_chinese_holiday_1213">公祭日</string>
+    <string name="solar_chinese_holiday_1224">平安夜</string>
+    <string name="solar_chinese_holiday_1225">圣诞节</string>
+    <string name="solar_chinese_holiday_214">情人节</string>
+    <string name="solar_chinese_holiday_308">妇女节</string>
+    <string name="solar_chinese_holiday_312">植树节</string>
+    <string name="solar_chinese_holiday_315">消费者日</string>
+    <string name="solar_chinese_holiday_401">愚人节</string>
+    <string name="solar_chinese_holiday_501">劳动节</string>
+    <string name="solar_chinese_holiday_504">青年节</string>
+    <string name="solar_chinese_holiday_512">护士节</string>
+    <string name="solar_chinese_holiday_601">儿童节</string>
+    <string name="solar_chinese_holiday_701">建党节</string>
+    <string name="solar_chinese_holiday_707">七七事变</string>
+    <string name="solar_chinese_holiday_801">建军节</string>
+    <string name="solar_chinese_holiday_903">抗战胜利</string>
+    <string name="solar_chinese_holiday_910">教师节</string>
+    <string name="solar_chinese_holiday_918">九一八</string>
     <string name="solar_term_autumn_begins">Sonbahar başlıyor</string>
     <string name="solar_term_autumn_equinox">Sonbahar ekinoksu</string>
     <string name="solar_term_clear_and_bright">Açık ve parlak</string>
@@ -8613,14 +8726,9 @@ Orta seviyesindeki bisikletçi: 101–150W
 En iyi seviyesindeki bisikletçi: 201–250W"</string>
     <string name="sport_ftp_test">FTP testi</string>
     <string name="sport_ftp_test_des">Fiziksel büyüme eğrinizi takip etmenize yardımcı olacak fiziksel bir test yapın</string>
-    <string name="sport_ftp_test_introduce_des">"1. FTP testi 3 ila 20 dakika sürer ve 20 aşamaya ayrılır.
-2. Her dakika bir test aşamasıdır.
-3. İlk aşamanın hedef gücü 50 W'tır ve her dakika 10 W artar.
-4. Isınma 2 dakika sürer. Bu aşamada durduğunuzda test sonucu elde edemezsiniz.
-5. 2 dakika sonra, testi durdurduğunuzda test sonuçları elde edersiniz.
-6. Sürüş gücünün sürüş testi sırasında 15 saniye boyunca hedef güçten düşük olduğu tespit edilirse, test durur ve bir test sonucu oluşturulur.
-
-Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi kaydedin"</string>
+    <string name="sport_ftp_test_introduce_des">"1. Test 4-15 dakika sürecektir. Elinizden geldiğince yapabildiğiniz kadarını gerçekleştirin.
+2. Sakatlanmaları önlemek için, başlamadan önce koltuk yüksekliğini kendinize uygun ve rahat edeceğiniz şekilde ayarladığınızdan emin olun.
+3. Rahatlayın ve eğlenin! Buradaki tek rekabet kendinizle olanınızdır"</string>
     <string name="sport_get_fitness_authorization">Adım sayınızı görüntüleyebilmesi için bu uygulamanın etkinlik bilgisine erişmesine izin verin</string>
     <string name="sport_get_location_authorization">Egzersizlerinizi takip edebilmesi için bu uygulamanın konumunuza erişmesine izin verin78o</string>
     <string name="sport_go_experience">Başlat</string>
@@ -8756,7 +8864,8 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="sport_jd_control_edit_empty">Ad boş olamaz</string>
     <string name="sport_jd_control_edit_hint">Giriş</string>
     <string name="sport_jd_control_homeowner">(Ev sahibi)</string>
-    <string name="sport_jd_control_play_tips">Lütfen Xiaomi bilekliği veta saatini sağ bileğinize takın</string>
+    <string name="sport_jd_control_play_tips">Xiaomi bilekliğinizi veya saatinizi sağ bileğinize takın.
+Oyun oynarken telefonunuzu kullanmanıza gerek yoktur</string>
     <string name="sport_jd_control_qr_code_title">Arkadaşlarınızı birlikte dans etmek için QR kodunu taramaya davet edin</string>
     <string name="sport_jd_launch_connect_play">Oyunu başlat</string>
     <string name="sport_jd_launch_connect_title">Ana makineye başarıyla bağlanıldı</string>
@@ -9027,6 +9136,10 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="sport_setting_privacy_detail">Gizlilik politikası</string>
     <string name="sport_setting_privacy_revoke">İznin geri çekilmesi</string>
     <string name="sport_setting_user_agreement">Kullanıcı sözleşmesi</string>
+    <string name="sport_share_style_selection">Stil seçimi</string>
+    <string name="sport_share_tab_report">Rapor</string>
+    <string name="sport_share_tab_trace_video">İz videosu</string>
+    <string name="sport_share_tab_watermark_poster">Filigranlı poster</string>
     <string name="sport_smart_jumping_rope_not_connected">Akıllı atlama ipi bağlı değil</string>
     <string name="sport_smart_run_route_plan">Koşu rotalarının akıllı planlanması</string>
     <string name="sport_speed">Hız göstergesi</string>
@@ -9239,6 +9352,18 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_aerobic_effect">Aerobik</string>
     <string name="trail_aerobic_endurance">Kolay</string>
     <string name="trail_aerobic_power">Maraton</string>
+    <string name="trail_ai_report_ai_disclaimer">Yapay zeka tarafından oluşturulmuştur. Yalnızca referans amaçlıdır</string>
+    <string name="trail_ai_report_loading">Yapay zeka yorumu oluşturuluyor</string>
+    <string name="trail_ai_report_manual_timeout">İstek zaman aşımına uğradı. Tekrar denemek için dokunun</string>
+    <string name="trail_ai_report_no_network">Ağ bağlantısı yok. Tekrar çevrimiçi olduğunuzda yeniden denenecektir</string>
+    <string name="trail_ai_report_section_insights">Veri analizleri</string>
+    <string name="trail_ai_report_section_recommendations">Kişiselleştirilmiş öneriler</string>
+    <string name="trail_ai_report_title">Yapay zeka yorumu</string>
+    <string name="trail_ai_report_trial">Deneme sürümü</string>
+    <string name="trail_ai_report_trial_notice_confirm">Tamam</string>
+    <string name="trail_ai_report_trial_notice_content">Mi Fitness yapay zeka özellikleri şu anda deneme sürecindedir. İlgili içerik yapay zeka tarafından oluşturulmuştur ve yalnızca referans amaçlıdır</string>
+    <string name="trail_ai_report_trial_notice_title">Yapay Zeka Özelliği Deneme Bildirimi</string>
+    <string name="trail_ai_report_view_detail">Ayrıntılı analizleri görüntüle</string>
     <string name="trail_anaerobic_effect">Anaerobik</string>
     <string name="trail_anaerobic_endurance">Anaerobik</string>
     <string name="trail_anaerobic_power">Aralık</string>
@@ -9299,12 +9424,14 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_height_flat_duration">Düz</string>
     <string name="trail_height_rise_duration">Yokuş yukarı</string>
     <string name="trail_high_intensity_description">Nefes almadam konuşulamadı</string>
+    <string name="trail_hit_count_best">Maksimum vuruş sayısı</string>
     <string name="trail_indoor_cycling_avg">Ortalama</string>
     <string name="trail_intensity_high">Şiddetli</string>
     <string name="trail_intensity_low">Hafif</string>
     <string name="trail_intensity_medium">Orta</string>
     <string name="trail_just_dance_finish_song">Tamamlanan şarkı sayısı</string>
     <string name="trail_just_dance_song_score">Ortalama puan</string>
+    <string name="trail_label_bpm">BPM</string>
     <string name="trail_label_calorie">kalori</string>
     <string name="trail_label_km">kilometre</string>
     <string name="trail_label_meter">metre</string>
@@ -9549,6 +9676,10 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_sport_hang_in_air_duration">Asılı zaman</string>
     <string name="trail_sport_height_of_climb">Yükseklik</string>
     <string name="trail_sport_height_title">Yükseklik</string>
+    <string name="trail_sport_highlight_max_hit_speed">Maksimum vuruş hızı</string>
+    <string name="trail_sport_highlight_max_rally_count">Maksimum ardışık vuruş sayısı</string>
+    <string name="trail_sport_highlight_max_serve_speed">Maksimum servis vuruş hızı</string>
+    <string name="trail_sport_highlight_title">Öne Çıkanlar</string>
     <string name="trail_sport_hr">Kalp atış hızı</string>
     <string name="trail_sport_hr_title_and_unint">Kalp atış hızı (BPM)</string>
     <string name="trail_sport_hr_title_and_unint_example">Kalp atış hızı (Örnek)</string>
@@ -9603,6 +9734,14 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_sport_peak_training_effect">Yoğun antrenman etkisi</string>
     <string name="trail_sport_perfect_punch_count">Mükemmel yumruklar</string>
     <string name="trail_sport_perfect_punch_distribute_count">Mükemmel</string>
+    <string name="trail_sport_performance_agility">Çeviklik</string>
+    <string name="trail_sport_performance_best">Tüm zamanların en iyisi</string>
+    <string name="trail_sport_performance_current">Mevcut performans</string>
+    <string name="trail_sport_performance_endurance">Dayanıklılık</string>
+    <string name="trail_sport_performance_rally">Ralli yeteneği</string>
+    <string name="trail_sport_performance_stability">Denge</string>
+    <string name="trail_sport_performance_strength">Güç</string>
+    <string name="trail_sport_performance_title">Antrenman performansı</string>
     <string name="trail_sport_play">Oynat</string>
     <string name="trail_sport_power">Güç</string>
     <string name="trail_sport_power_title">Güç(W)</string>
@@ -9667,10 +9806,15 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_sport_segment_btn_txt">Daha fazla göster</string>
     <string name="trail_sport_segment_btn_txt_passage">Gizle</string>
     <string name="trail_sport_segment_detail_desc">"1 km'den az | %1$s"</string>
+    <string name="trail_sport_segment_hit_count">İsabetler</string>
     <string name="trail_sport_segment_swim_detail_desc">"100 m'den az | %1$s"</string>
     <string name="trail_sport_segment_title">Aralıklar</string>
     <string name="trail_sport_segment_title_swimming">Tur uzunluğu ayrıntıları</string>
     <string name="trail_sport_serve_ball_count">Servisler</string>
+    <string name="trail_sport_serve_trajectory_legend_hit">Vuruş anı</string>
+    <string name="trail_sport_serve_trajectory_legend_swing">Salınım yörüngesi</string>
+    <string name="trail_sport_serve_trajectory_no_data">Servis yörüngesi oluşturulmadı</string>
+    <string name="trail_sport_serve_trajectory_title">Servis yörüngesi</string>
     <string name="trail_sport_share_edit_tab_title_background">Arka plan</string>
     <string name="trail_sport_share_edit_tab_title_data">Veri</string>
     <string name="trail_sport_share_edit_tab_title_data_chart_type">Grafik (Birini seçin)</string>
@@ -9692,6 +9836,14 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_sport_speed_unit">kilometre/saat</string>
     <string name="trail_sport_step_frequency">Ritim</string>
     <string name="trail_sport_step_length">Adım mesafesi</string>
+    <string name="trail_sport_stroke_backhand_pct">Backhand %%%1$d</string>
+    <string name="trail_sport_stroke_by_action_title">Vuruş türüne göre dağılım</string>
+    <string name="trail_sport_stroke_by_hand_title">Tutuş türüne göre dağılım</string>
+    <string name="trail_sport_stroke_distribute_title">Vuruş dağılımı</string>
+    <string name="trail_sport_stroke_forehand_pct">Forehand %%%1$d</string>
+    <string name="trail_sport_stroke_other_pct">Diğer %%%1$d</string>
+    <string name="trail_sport_stroke_slice_pct">Slice %%%1$d</string>
+    <string name="trail_sport_stroke_topspin_pct">Topspin %%%1$d</string>
     <string name="trail_sport_summary">Özet</string>
     <string name="trail_sport_summary_avg_hrm">BPM</string>
     <string name="trail_sport_summary_avg_pace">Tempo</string>
@@ -9763,6 +9915,7 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_sport_summary_vitality_title">Canlılık puanı</string>
     <string name="trail_sport_swim">Havuzda yüzme</string>
     <string name="trail_sport_swim_turn_count">Uzunluk</string>
+    <string name="trail_sport_swing_speed_title">Savurma hızı (km/sa)</string>
     <string name="trail_sport_swing_times">Kulaçlar</string>
     <string name="trail_sport_swolf">SWOLF</string>
     <string name="trail_sport_target">Hedef tamamlama</string>
@@ -9785,12 +9938,15 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_sport_target_times">Hedef</string>
     <string name="trail_sport_target_times_actual">Tamamlandı</string>
     <string name="trail_sport_target_value_desc">%1$s</string>
-    <string name="trail_sport_tennis_backhand_swing_count">Ters vuruşlar</string>
-    <string name="trail_sport_tennis_forehand_swing_count">Sağ vuruşlar</string>
+    <string name="trail_sport_tennis_avg_swing_speed">Ortalama vuruş hızı</string>
+    <string name="trail_sport_tennis_backhand_swing_count">Backhand vuruşları</string>
+    <string name="trail_sport_tennis_forehand_swing_count">Forehand vuruşları</string>
+    <string name="trail_sport_tennis_max_swing_speed">Maksimum vuruş hızı</string>
     <string name="trail_sport_tennis_smash_ball_count">Şutlar</string>
     <string name="trail_sport_tennis_swing_count">Vuruşlar</string>
     <string name="trail_sport_title_detail">Ayrıntılar</string>
     <string name="trail_sport_title_gps">Rota</string>
+    <string name="trail_sport_total_hit_count">Toplam isabet</string>
     <string name="trail_sport_total_punch_count">Toplam yumruk</string>
     <string name="trail_sport_trace_has_been_save_to_album">Rota videosu galeriye kaydedildi</string>
     <string name="trail_sport_trace_pic_added_failed">Resim eklenemedi</string>
@@ -9883,6 +10039,7 @@ Fiziksel büyüme eğrinizi takip etmenize yardımcı olması için her testi ka
     <string name="trail_video_share_add_pic_title_with_count">Resim ekle (%d/3 seçildi)</string>
     <string name="trail_visited_countries_or_regions">Ziyaret edilen bölgeler</string>
     <string name="trail_vo2_max">VO₂ maksimum</string>
+    <string name="trail_weight_best">Maksimum antrenman hacmi</string>
     <string name="train_plan_report_data_title">Spor raporu</string>
     <string name="training_load">Antrenman yükü</string>
     <string name="training_plan_ability_3k">3 kilometrelik atılım</string>
@@ -10357,7 +10514,7 @@ Bilgilerinizi paylaşmak istemiyorsanız bu özelliği kapatabilirsiniz"</string
     <string name="xms_thirdapp_permission_notify_name">Bildirim gönderebilir</string>
     <string name="xms_thirdapp_permission_request_info">%s uygulama şunları yapabilir:</string>
     <string name="xms_thirdapp_revoke_auth">İzinleri, Profil > Cihaz izinleri menüsünden değiştirebilirsiniz</string>
-    <string name="year">yıl</string>
+    <string name="year" />
     <string name="yeelight_name">Yeelight yatak başı lambası</string>
     <string name="yesterday">Dün</string>
     <string name="yrn_page_load_fail">Sayfa yüklenemedi. Tekrar deneyin</string>

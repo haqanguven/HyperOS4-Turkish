@@ -291,9 +291,6 @@
     <string name="e2ee_set_recovery_method_lockscreen">Ekran kilidi</string>
     <string name="e2ee_set_recovery_method_tip">Siz cihazınızın ekran kilidi aracılığıyla veya bir doğrulama kodu göndererek bulut verilerinize erişebilirsiniz. Bir güvenlik geçiş anahtarı ayarlayarak ek bir kurtarma yöntemi ekleyebilirsiniz</string>
     <string name="e2ee_set_recovery_method_title">Kullanılabilir kurtarma yöntemleri</string>
-    <string name="e2ee_tip_forget_securityKey_button">Doğrulamayı atla</string>
-    <string name="e2ee_tip_forget_securityKey_subtitle">Güvenlik şifrenizi unutursanız Xiaomi bulut verilerinize erişemezsiniz</string>
-    <string name="e2ee_tip_forget_securityKey_title">Güvenlik şifrenizi mi unuttunuz?</string>
     <string name="e2ee_tip_loading">Yükleniyor</string>
     <string name="e2ee_tip_lockscreen_open_button">Aç</string>
     <string name="e2ee_tip_lockscreen_open_subtitle">Gelişmiş veri korumasını kullanabilmek için bu cihaz için ekran kilidini açın</string>

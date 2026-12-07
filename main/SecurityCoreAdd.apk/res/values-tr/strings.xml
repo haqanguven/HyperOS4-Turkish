@@ -131,6 +131,7 @@
     <string name="change_brightness">Parlaklığı ayarla</string>
     <string name="character_counter_content_description">Girilen karakter: %1$d / %2$d</string>
     <string name="character_counter_overflowed_content_description">Karakter sınırı aşıldı %1$d / %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_protocol_msg_detail">Onarım modunu açıp ürünü onarıma göndermeden önce lütfen verilerin yedeklendiğinden emin olun. Ürünün başka bir yere gönderilmesinden kaynaklanabilecek olası veri kayıplarından satış sonrası servis sorumlu değildir</string>
     <string name="check_protocol_msg_title">Kullanıcı verisi sorumluluk reddi</string>
     <string name="chinese_day_1">/1</string>

@@ -910,6 +910,10 @@
         <item quantity="other">%d fena değil</item>
         <item quantity="one">%d fena değil</item>
     </plurals>
+    <plurals name="health_summary_card_changed">
+        <item quantity="other">%d öğe değişti</item>
+        <item quantity="one">%d öğe değişti</item>
+    </plurals>
     <plurals name="health_summary_card_empty_desc_app">
         <item quantity="other">Sağlık özetinizi oluşturmak için uygulamada %d gün daha veri kaydetmeye devam edin</item>
         <item quantity="one">Sağlık özetinizi oluşturmak için uygulamada %d gün daha veri kaydetmeye devam edin</item>
@@ -993,6 +997,10 @@
     <plurals name="health_today_health_summary_des_abnormal">
         <item quantity="other">Bu özette sağlığınız açısından takip etmeniz gereken %d ölçüm var. Kendinizi iyi hissetmiyorsanız tıbbi yardım alın.</item>
         <item quantity="one">Bu özette sağlığınız açısından takip etmeniz gereken %d ölçüm var. Kendinizi iyi hissetmiyorsanız tıbbi yardım alın.</item>
+    </plurals>
+    <plurals name="health_today_status_score_unit">
+        <item quantity="other">puan</item>
+        <item quantity="one">puan</item>
     </plurals>
     <plurals name="health_unit_calorie_space">
         <item quantity="other">" kalori"</item>
@@ -1408,6 +1416,10 @@ Yaklaşık %1$d dakika sürer"</item>
         <item quantity="other">%1$s tekrar</item>
         <item quantity="one">%1$s tekrar</item>
     </plurals>
+    <plurals name="trail_label_hits">
+        <item quantity="other">kez</item>
+        <item quantity="one">kez</item>
+    </plurals>
     <plurals name="trail_label_step">
         <item quantity="other">adım</item>
         <item quantity="one">adım</item>
@@ -1508,13 +1520,25 @@ Yaklaşık %1$d dakika sürer"</item>
         <item quantity="other">Yumruk</item>
         <item quantity="one">Yumruk</item>
     </plurals>
+    <plurals name="trail_sport_segment_index_desc">
+        <item quantity="other">Bölüm %1$d</item>
+        <item quantity="one">Bölüm %1$d</item>
+    </plurals>
     <plurals name="trail_sport_swim_time_unit">
         <item quantity="other">s</item>
         <item quantity="one">s</item>
     </plurals>
+    <plurals name="trail_sport_tennis_hit_count_desc">
+        <item quantity="other">%1$d ipucu</item>
+        <item quantity="one">%1$d ipucu</item>
+    </plurals>
     <plurals name="trail_sport_times">
         <item quantity="other">%d egzersiz</item>
         <item quantity="one">%d egzersiz</item>
+    </plurals>
+    <plurals name="trail_sport_total_hit_count_unit">
+        <item quantity="other">toplam isabet</item>
+        <item quantity="one">toplam isabet</item>
     </plurals>
     <plurals name="trail_sport_unit_speed_plurals">
         <item quantity="other">%s kilometre/saat</item>
@@ -1523,6 +1547,10 @@ Yaklaşık %1$d dakika sürer"</item>
     <plurals name="trail_unit_score_desc_new">
         <item quantity="other">%1$s</item>
         <item quantity="one">%1$s</item>
+    </plurals>
+    <plurals name="trail_unit_time_rope_skipping">
+        <item quantity="other"></item>
+        <item quantity="one"></item>
     </plurals>
     <plurals name="training_plan_ability_course_duration_view">
         <item quantity="other">"%d'nin anlamı"</item>
