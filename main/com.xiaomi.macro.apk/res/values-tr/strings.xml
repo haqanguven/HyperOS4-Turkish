@@ -34,6 +34,7 @@
     <string name="brvah_loading">Yükleniyor</string>
     <string name="cancel">İptal et</string>
     <string name="character_counter_content_description">"Karakter sınırı %2$d'nin %1$d'sini aştı"</string>
+    <string name="character_counter_pattern">%1$d / %2$d</string>
     <string name="four_guide_introduce">Ayarlanan makro işlevini tetiklemek için ekrandaki [Macro] düğmesine tıklayın</string>
     <string name="gamebox_macro">Kombolar</string>
     <string name="gb_game_macro_action_count">Tekrarla</string>
@@ -47,7 +48,6 @@
     <string name="gb_game_macro_action_speed_desc">Hızını ayarla action</string>
     <string name="gb_game_macro_action_track">Hareketleri görselleştir</string>
     <string name="gb_game_macro_action_track_desc">Dokunma ve kaydırmaları görselleştir</string>
-    <string name="gb_game_macro_action_unit_times">%sX</string>
     <string name="gb_game_macro_apply">Uygula</string>
     <string name="gb_game_macro_button_alpha">Düğme şeffaflığı</string>
     <string name="gb_game_macro_button_big">Büyük</string>

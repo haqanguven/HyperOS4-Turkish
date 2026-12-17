@@ -70,7 +70,6 @@
     <string name="call_notification_incoming_text">Gelen arama</string>
     <string name="call_notification_ongoing_text">Devam eden arama</string>
     <string name="call_notification_screening_text">Gelen bir aramayı tara</string>
-    <string name="check_contact">Ekle</string>
     <string name="checked">Seçildi</string>
     <string name="chinese_day_1">/1</string>
     <string name="chinese_day_10">/10</string>
@@ -683,7 +682,6 @@ Ayrıca başkalarının Xiaomi cihazlarını anonim olarak bulmalarına yardımc
     <string name="micloud_manual_reactivate">Yeniden etkinleştir</string>
     <string name="micloud_manual_request_permission_cancel">İptal et</string>
     <string name="micloud_manual_request_permission_confirm">Ayarlar</string>
-    <string name="micloud_manual_request_permission_content">Hizmetlerimizi kullanabilmek için Xiaomi buluta ayarlarda şu izinleri verin: %s</string>
     <string name="micloud_manual_request_permission_content_on_provision">Önce güvenlik için gerekli izinleri verin</string>
     <string name="micloud_manual_request_permission_title">İzinler gerekli</string>
     <string name="micloud_manual_sync_all">Tüm öğeleri senkronize et</string>
@@ -958,6 +956,7 @@ Ayrıca başkalarının Xiaomi cihazlarını anonim olarak bulmalarına yardımc
     <string name="onetrack_value_storage_dialog_version_old">Eski sürüm</string>
     <string name="onetrack_value_storage_full">Alan dolu</string>
     <string name="open_service_title">Aç</string>
+    <string name="other_device_link">Doğrulama cihazını değiştir</string>
     <string name="other_lockscreen_forget_pin">Bu cihazın ekran kilidini bilmiyorum</string>
     <string name="other_lockscreen_forget_pin_dialog_another_message">Gelişmiş veri koruması açık. Oturum açmak için güvenlik şifresini mi kullanıyorsunuz?</string>
     <string name="other_lockscreen_forget_pin_dialog_message">Başka bir cihazın ekran kilidini veya güvenlik şifrenizi kullanın</string>
@@ -970,6 +969,10 @@ Ayrıca başkalarının Xiaomi cihazlarını anonim olarak bulmalarına yardımc
     <string name="other_lockscreen_title">"%s'nin ekran kilidini girin"</string>
     <string name="other_lockscreen_title_2fa">Doğrulamayı tamamlamak için %s ekran kilidini girin</string>
     <string name="other_lockscreen_update_password_error_hint">Ekran kilidinizi yakın zamanda mı değiştirdiniz? Doğrulama için eski ekran kilidini girmeyi deneyin</string>
+    <string name="other_lockscreen_verify_sub_title">Bu cihazın ekran kilidi parolasını girin</string>
+    <string name="other_lockscreen_verify_sub_title_pattern">Bu cihazın ekran kilidi desenini çizin</string>
+    <string name="other_lockscreen_verify_title">%s cihazının ekran kilidi parolasını doğrulayın</string>
+    <string name="other_lockscreen_verify_title_pattern">%s cihazının ekran kilidi desenini doğrulayın</string>
     <string name="passkeeper_install_keybag_forget">Şifremi unuttum</string>
     <string name="passkeeper_install_keybag_forget_tip">Şifrenizi unuttuysanız şifreler aktarılamaz</string>
     <string name="passkeeper_install_keybag_subtitle">Şifre, şifrelerinizi bulutla senkronize ederken belirlediğiniz şifredi.</string>
@@ -989,9 +992,7 @@ Ayrıca başkalarının Xiaomi cihazlarını anonim olarak bulmalarına yardımc
     <string name="permission_status_loading">Cihaz durumuna erişiliyor</string>
     <string name="phone_guarantee_service_description" formatted="false">Ekran hasarına ve kazalara karşı koruma etkinleştirmeden sonra %d gün içinde satın alınabilir. Uzatılmış garanti etkinleştirildikten sonra %d gün içinde satın alınabilir</string>
     <string name="phone_guarantee_service_name">Cihaz garantisi</string>
-    <string name="picker_list_empty">Burada kişi yok</string>
     <string name="picker_search_empty">Kişi bulunamadı</string>
-    <string name="picker_search_hint">Ara</string>
     <string name="pm">ÖS</string>
     <string name="power_off_locate_summary">"Güç düğmesine uzun basarak konum bilgilerini bildirin.
 Ağ bağlantısı zayıf olduğunda konum bilgisi bildirilmeyebilir"</string>
@@ -1075,6 +1076,7 @@ Ağ bağlantısı zayıf olduğunda konum bilgisi bildirilmeyebilir"</string>
     <string name="request_permissions_dialog_negative_button_mes">Şimdi değil</string>
     <string name="request_permissions_dialog_positive_button_mes">Tamam</string>
     <string name="request_permissions_labels">Görünüşe göre Xiaomi bulutun şu tür bilgilere erişmesine izin vermediniz: %1$s. Tüm öğelerin buluta normal şekilde senkronize edilebildiğinden emin olmak için Xiaomi buluta şu izinleri verin: %2$s</string>
+    <string name="resend_code_link">Yeniden gönder</string>
     <string name="retain_data_high_quality_photo_waring_message">Yüksek kaliteli resimler çıkış yaptıktan sonra galerinizden silinecek. İlgili orijinal dosyalar yine de bulutta saklanacaktır. Ayrıca çıkış yapmadan önce orijinal dosyaları da indirebilirsiniz</string>
     <string name="retain_data_high_quality_photo_waring_title">Yüksek kaliteli resimler kullanılamayacak</string>
     <string name="revoke_block_by_find_device">İznin geri alınması cihazı buluda kapatacaktır. Devam ettikten sonra şifrenizi doğrulamanız gerekecek</string>
@@ -1242,7 +1244,6 @@ Ağ bağlantısı zayıf olduğunda konum bilgisi bildirilmeyebilir"</string>
     <string name="soundrecorder_sync_only_in_wifi_china">Senkronizasyon için yalnızca wifi ağını kullan</string>
     <string name="soundrecorder_sync_only_in_wifi_summary">Kaydedici kayıtları indirmek veya karşıya yüklemek için mobil veriyi kullanmaz</string>
     <string name="soundrecorder_sync_only_in_wifi_summary_china">Kaydedici kayıtları indirmek veya karşıya yüklemek için mobil veriyi kullanmaz</string>
-    <string name="starred_contact">Favoriler</string>
     <string name="start_transfer_gallery_data">Veri aktarımı</string>
     <string name="storage_manage_cloud_data_title">Buluttaki öğeleri görüntüle</string>
     <string name="storage_manage_list_title">Bulut verisi</string>
@@ -1338,6 +1339,7 @@ Ağ bağlantısı zayıf olduğunda konum bilgisi bildirilmeyebilir"</string>
     <string name="verify_code_dialog_title_default">Cihaz doğrulama kodu</string>
     <string name="verify_code_error_textView">Şifre yanlış. Tekrar deneyin</string>
     <string name="verify_code_error_view">Kod yanlış. Tekrar deneyin</string>
+    <string name="verify_code_no_receivable_device">Kodu alabilecek hiçbir cihaz bulunmuyor. Lütfen başka bir doğrulama yöntemi kullanın</string>
     <string name="verify_code_send_desc_1">Devam etmek için %1$s adresine gönderilen doğrulama kodunu girin</string>
     <string name="verify_code_send_desc_2">Devam etmek için %1$s ve %2$s adreslerine gönderilen doğrulama kodunu girin</string>
     <string name="verify_code_send_desc_3">Devam etmek için %1$s, %2$s ve %3$s adreslerine gönderilen doğrulama kodunu girin</string>
@@ -1362,6 +1364,8 @@ Ağ bağlantısı zayıf olduğunda konum bilgisi bildirilmeyebilir"</string>
     <string name="verify_dialog_open_lockscreen">Başka bir cihazda gelişmiş veri korumasını açtınız. Xiaomi bulutta depolanan verilerinize erişebilmek için bu cihazda bir ekran kilidi ayarlayın</string>
     <string name="verify_dialog_point">Bu doğrulama kodunu kimseyle paylaşmayın</string>
     <string name="verify_dialog_point_choose_method">Başka bir doğrulama yöntemi seçin</string>
+    <string name="verify_dialog_point_device_code">Doğrulama kodu başka bir cihazda alındı</string>
+    <string name="verify_dialog_point_device_lock_password">Başka bir cihazın ekran kilidi parolası</string>
     <string name="verify_dialog_point_device_password">Başka bir cihazın ekran kilidini girin</string>
     <string name="verify_dialog_point_other_subtitle">Doğrulamak için farklı bir yöntem kullanın</string>
     <string name="verify_dialog_point_other_title">Doğrulama yöntemini değiştir</string>

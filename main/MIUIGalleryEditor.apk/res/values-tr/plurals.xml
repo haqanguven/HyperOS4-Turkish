@@ -8,6 +8,12 @@
         <item quantity="other">%d desteklenmeyen öğe filtrelendi</item>
         <item quantity="one">%d desteklenmeyen öğe filtrelendi</item>
     </plurals>
+    <plurals name="legendary_render_notice_v2">
+        <item quantity="other">"İşlem yaklaşık %1$d saniye sürecektir. Arka planda beklemeniz işlemi etkilemeyecektir.
+Durumu son görevler kısmından kontrol edebilirsiniz"</item>
+        <item quantity="one">"İşlem yaklaşık %1$d saniye sürecektir. Arka planda beklemeniz işlemi etkilemeyecektir.
+Durumu son görevler kısmından kontrol edebilirsiniz"</item>
+    </plurals>
     <plurals name="live_photo_remover_over_limit_2">
         <item quantity="other">Aynı anda en fazla %d görevi işleyebilirsiniz. Daha fazla görev eklemeden önce bunların tamamlanmasını bekleyin</item>
         <item quantity="one">Aynı anda en fazla %d görevi işleyebilirsiniz. Daha fazla görev eklemeden önce bunların tamamlanmasını bekleyin</item>
@@ -31,6 +37,30 @@
     <plurals name="mark_text_max_node">
         <item quantity="other">En fazla %d metin kutusu ekleyebilirsiniz</item>
         <item quantity="one">En fazla %d metin kutusu ekleyebilirsiniz</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_cancel_dialog_notice">
+        <item quantity="other">Ücretsiz olarak %d kez kullandınız. Yine de durdurulsun mu?</item>
+        <item quantity="one">Ücretsiz olarak %d kez kullandınız. Yine de durdurulsun mu?</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_cancel_dialog_notice_2">
+        <item quantity="other">%d puan kullandınız. Yine de durdurulsun mu?</item>
+        <item quantity="one">%d puan kullandınız. Yine de durdurulsun mu?</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_first_sale_hint_v2">
+        <item quantity="other">%1$s tarihine kadar ücretsiz olarak %2$d fotoğraf daha oluşturabilirsiniz</item>
+        <item quantity="one">%1$s tarihine kadar ücretsiz olarak %2$d fotoğraf daha oluşturabilirsiniz</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_point_cost_hint">
+        <item quantity="other">Bu %d puana mal olacak</item>
+        <item quantity="one">Bu %d puana mal olacak</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_remaining_count">
+        <item quantity="other">%d öğe</item>
+        <item quantity="one">%d öğe</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_total_count">
+        <item quantity="other">%d öğe</item>
+        <item quantity="one">%d öğe</item>
     </plurals>
     <plurals name="photo_crop_talkback_px">
         <item quantity="other">%d piksel</item>
@@ -60,6 +90,10 @@
         <item quantity="other">Efekt oluşturma işlemi %d saniye sürebilir. Uygulamadan çıkmak ilerlemeyi etkilemez. Hazır olduğunda bir bildirim alacaksınız</item>
         <item quantity="one">Efekt oluşturma işlemi %d saniye sürebilir. Uygulamadan çıkmak ilerlemeyi etkilemez. Hazır olduğunda bir bildirim alacaksınız</item>
     </plurals>
+    <plurals name="photo_editor_video_generation_loading_page_msg_v2">
+        <item quantity="other">Bu işlem yaklaşık %d saniye sürer. Arka planda devam etmek için bekleye dokunun. İşlem tamamlandığında bir bildirim alacaksınız</item>
+        <item quantity="one">Bu işlem yaklaşık %d saniye sürer. Arka planda devam etmek için bekleye dokunun. İşlem tamamlandığında bir bildirim alacaksınız</item>
+    </plurals>
     <plurals name="video_ai_auto_limit1">
         <item quantity="other">"Aynı anda %d'den fazla klip işlenemiyor"</item>
         <item quantity="one">"Aynı anda %d'den fazla klip işlenemiyor"</item>
@@ -71,14 +105,6 @@
     <plurals name="video_editor_tip_track_limit">
         <item quantity="other">En fazla %d parça ekleyebilirsiniz</item>
         <item quantity="one">En fazla %d parça ekleyebilirsiniz</item>
-    </plurals>
-    <plurals name="video_talkback_minutes">
-        <item quantity="other">%d dakika</item>
-        <item quantity="one">%d dakika</item>
-    </plurals>
-    <plurals name="video_talkback_seconds">
-        <item quantity="other">%d saniye</item>
-        <item quantity="one">%d saniye</item>
     </plurals>
     <plurals name="video_tuning_audio_limit">
         <item quantity="other">Tek seferde en fazla %1$d dakika işleyebilirsiniz veya videoyu kırpıp tekrar deneyebilirsiniz</item>

@@ -5772,6 +5772,8 @@ Otomatik yedeklemeyi açtığınızda cihaz ve uygulama verileri periyodik olara
     <string name="gesture_button_skip">Geç</string>
     <string name="gesture_double_power_tap_camera_purpose">Çift basma kısayolunu Kamera uygulamasını açacak şekilde ayarlar</string>
     <string name="gesture_double_power_tap_wallet_purpose">Çift basma kısayolunu Cüzdan uygulamasını açacak şekilde ayarlar</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Yalnızca ana ekran klasik veya uygulama çekmeceli olarak ayarlandığında çalışır</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Çift tıkla kilitle</string>
     <string name="gesture_double_tap_power_actions_purpose">Kullanıcının güç düğmesine çift basıldığında gerçekleştirilecek eylemi yapılandırmasına olanak tanır</string>
     <string name="gesture_double_tap_power_input_summary_purpose">Kullanıcının güç düğmesine hızlıca iki kez bastığında bir uygulamayı açmasına olanak tanır. Mevcut seçenekler kamera veya cüzdandır</string>
     <string name="gesture_double_tap_screen_purpose">Cihazın saatini, bildirimlerini ve diğer bilgilerini kontrol etmek için cihaz ekranına çift dokunma hareketini etkinleştirir</string>

@@ -1,37 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <plurals name="a_hour_ago">
-        <item quantity="other">1 saat önce</item>
-    </plurals>
-    <plurals name="abbrev_a_hour_ago">
-        <item quantity="other">%d saat önce</item>
-    </plurals>
-    <plurals name="abbrev_half_hour_ago">
-        <item quantity="other">Yarım saat önce</item>
-    </plurals>
-    <plurals name="abbrev_in_a_hour">
-        <item quantity="other">%d saat içerisinde</item>
-    </plurals>
-    <plurals name="abbrev_in_half_hour">
-        <item quantity="other">Yarım saat içerisinde</item>
-    </plurals>
-    <plurals name="abbrev_in_less_than_one_minute">
-        <item quantity="other">Hemen</item>
-    </plurals>
-    <plurals name="abbrev_in_num_minutes">
-        <item quantity="other">%d dakika içerisinde</item>
-        <item quantity="one">%d dakika içerisinde</item>
-    </plurals>
-    <plurals name="abbrev_less_than_one_minute_ago">
-        <item quantity="other">Şimdi</item>
-    </plurals>
-    <plurals name="abbrev_num_minutes_ago">
-        <item quantity="other">%d dakika önce</item>
-        <item quantity="one">%d dakika önce</item>
-    </plurals>
     <plurals name="backup_action_long_time_not_backup_content">
         <item quantity="other">Öğeleri %s haftadır yedeklememişsiniz gibi görünüyor. Önemli bir şeyi kaybetmemek için yedekler oluşturun</item>
-        <item quantity="one">Öğeleri %s haftadır yedeklememişsiniz gibi görünüyor. Önemli bir şeyi kaybetmemek için yedekler oluşturun\"</item>
+        <item quantity="one">Öğeleri %s haftadır yedeklememişsiniz gibi görünüyor. Önemli bir şeyi kaybetmemek için yedekler oluşturun</item>
     </plurals>
     <plurals name="backup_frequence_days">
         <item quantity="other">Every %d gün</item>
@@ -42,8 +13,8 @@
         <item quantity="one">%1$d/%2$d öğe</item>
     </plurals>
     <plurals name="backup_unselected_items_dialog_message">
-        <item quantity="other">"Yedekleme %1$'ler de dahil olmak üzere %2$d öğe için kapalı. Yedeklemek için yedeklenen öğeler bölümünden seçim yapın"</item>
-        <item quantity="one">"Yedekleme %1$'ler de dahil olmak üzere %2$d öğe için kapalı. Yedeklemek için yedeklenen öğeler bölümünden seçim yapın"</item>
+        <item quantity="other">%1$s dahil olmak üzere %2$d öğe için yedekleme kapalı. Yedekleme yapmak için yedeklenen öğeler bölümünden seçim yapın</item>
+        <item quantity="one">%1$s dahil olmak üzere %2$d öğe için yedekleme kapalı. Yedekleme yapmak için yedeklenen öğeler bölümünden seçim yapın</item>
     </plurals>
     <plurals name="backup_unselected_items_dialog_title">
         <item quantity="other">%d uygulamanın yedeklenmediği</item>
@@ -61,9 +32,6 @@
         <item quantity="other">Son yedeklemeden bu yana %d gün</item>
         <item quantity="one">Son yedeklemeden bu yana %d gün</item>
     </plurals>
-    <plurals name="half_hour_ago">
-        <item quantity="other">Yarım saat önce</item>
-    </plurals>
     <plurals name="in_a_hour">
         <item quantity="other">1 saat içerisinde</item>
     </plurals>
@@ -77,9 +45,6 @@
         <item quantity="other">%d dakika içerisinde</item>
         <item quantity="one">1 dakika içerisinde</item>
     </plurals>
-    <plurals name="less_than_one_minute_ago">
-        <item quantity="other">Şimdi</item>
-    </plurals>
     <plurals name="miuix_appcompat_items_selected">
         <item quantity="other">%d öğe seçildi</item>
         <item quantity="one">%d öğe seçildi</item>
@@ -87,10 +52,6 @@
     <plurals name="miuix_indexer_selected">
         <item quantity="other">%1$d öğe seçildi</item>
         <item quantity="one">%1$d öğe seçildi</item>
-    </plurals>
-    <plurals name="num_minutes_ago">
-        <item quantity="other">%d dakika önce</item>
-        <item quantity="one">1 dakika önce</item>
     </plurals>
     <plurals name="restore_notification_partial_result_1">
         <item quantity="other">%d öğe geri yüklendi</item>
@@ -107,17 +68,5 @@
     <plurals name="restore_progress_partial_hint_2">
         <item quantity="other">%d öğe geri yüklenemedi</item>
         <item quantity="one">%d öğe geri yüklenemedi</item>
-    </plurals>
-    <plurals name="session_starting_app_count_backup_text">
-        <item quantity="other">%d uygulama yedeklendi</item>
-        <item quantity="one">%d uygulama yedeklendi</item>
-    </plurals>
-    <plurals name="session_starting_app_count_restore_text">
-        <item quantity="other">%d uygulama geri yüklendi</item>
-        <item quantity="one">%d uygulama geri yüklendi</item>
-    </plurals>
-    <plurals name="session_time_remain">
-        <item quantity="other">Yaklaşık %s dakika kaldı</item>
-        <item quantity="one">Yaklaşık %s dakika kaldı</item>
     </plurals>
 </resources>

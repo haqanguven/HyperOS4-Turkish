@@ -27,19 +27,24 @@
     <string name="accessibility_tab_statedesc_unselect">Seçilmemiş</string>
     <string name="actionbar_button_up_description">Geri</string>
     <string name="afternoon">Öğleden sonra</string>
-    <string name="ai_dialog_negative_button_text">İzin verme\"</string>
+    <string name="ai_dialog_negative_button_text">İzin verme</string>
     <string name="ai_dialog_postive_button_text">İzin ver</string>
     <string name="ai_dialog_text">"Yapay zeka bildirim özeti bildirimlerden gelen önemli bilgilerin akıllı özetlerini sağlar. Xiaomi'nin bu özelliği sağlamak için bildirim içeriğine erişmesi ve onu işlemesi gerekir. Ancak Xiaomi bu bilgileri saklamaz"</string>
     <string name="ai_dialog_title">Bildirim erişimine izin ver</string>
+    <string name="ai_dialog_title_cancel">İptal et</string>
+    <string name="ai_dialog_title_on">Aç</string>
+    <string name="ai_dialog_title_open_nas">Bildirim özeti açılsın mı?</string>
     <string name="ai_enhanced_summary">Daha önemli içeriği görüntülemek için bildirimlerin ve metin mesajlarının akıllı özeti</string>
     <string name="ai_enhanced_summary_pad">Bildirimlerin en önemli bilgilerinin özetlerini alın</string>
     <string name="ai_enhanced_title">Yapay zeka bildirim özeti</string>
-    <string name="ai_notification_illustrate_text">"Bildirimlerdeki ve metin mesajlarındaki uzun içeriği akıllı bir şekilde özetler vede önizleme sahnesinde önemli bilgileri hızlı bir şekilde elde etmenize yardımcı olmak için özet içeriği önizleme listesinde görüntüler.\u000d
+    <string name="ai_notification_illustrate_text">"Bildirimlerdeki ve metin mesajlarındaki uzun içeriği akıllı bir şekilde özetler vede önizleme sahnesinde önemli bilgileri hızlı bir şekilde elde etmenize yardımcı olmak için özet içeriği önizleme listesinde görüntüler.
 Özet içeriği Xiaomi tarafından işlenecek ancak Xiaomi bu verileri saklamayacaktır"</string>
-    <string name="ai_notification_illustrate_text_pad">"Kolay referans için önizleme listesinde görüntülenen bildirimlerin akıllı özetlerini alın.\u000d
+    <string name="ai_notification_illustrate_text_pad">"Kolay referans için önizleme listesinde görüntülenen bildirimlerin akıllı özetlerini alın.
 İçindeki özel bilgiler de dahil olmak üzere özet içeriği Xiaomi tarafından işlenecektir. Ancak bu verileri saklamayacağız"</string>
     <string name="ai_notification_summary">Yapay zeka bildirim özeti bildirimlerden gelen önemli bilgilerin akıllı özetlerini sağlar. Bu özellik güç tüketimini biraz artıracaktır</string>
+    <string name="ai_notification_summary_new">Bildirimlerdeki temel bilgileri özetleyin. Bu özellik güç tüketimini bir miktar artıracaktır</string>
     <string name="ai_notification_title">Yapay zeka bildirim özeti</string>
+    <string name="ai_notification_title_new">Bildirim özeti</string>
     <string name="ai_public_link">Kayıt numarası: <a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm">Beijing-XiaoMiDuanCeWenBen-202412100047</a></string>
     <string name="ai_public_name">Model adı: Xiaomi cihaz üstü metni</string>
     <string name="ai_public_title">Kamu duyurusu</string>
@@ -158,7 +163,6 @@
     <string name="earthly_branches_yin">13</string>
     <string name="earthly_branches_you">20</string>
     <string name="earthly_branches_zi">11</string>
-    <string name="empty" />
     <string name="enable_float_notification">Yüzen bildirimlere izin verildi</string>
     <string name="enable_focus_notification">Uygulama bildirimleri</string>
     <string name="enable_lockscreen_notification">Kilit ekranı bildirimleri izinli</string>

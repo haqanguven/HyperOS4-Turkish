@@ -114,6 +114,9 @@
     <string name="byteShort">B</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya geç</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="cancel">İptal et</string>
     <string name="cancel_description">İptal edildi</string>
     <string name="category">Kategori</string>
@@ -292,9 +295,11 @@
     <string name="extract_file">Dosya açılıyor</string>
     <string name="feature_page_message">"Bu uygulama sürümü kullanılamıyor. Kaldırın ve GetApps'ten yeni sürümü kurun"</string>
     <string name="feature_page_uninstall">Kaldır</string>
+    <string name="fileSizeSuffix">%1$s %2$s</string>
     <string name="file_exist_hint">Bu dosya zaten mevcut</string>
     <string name="file_picker">Bir konum seçin</string>
     <string name="file_size">Boyut:</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N-e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -367,6 +372,7 @@
     <string name="info_flow_only_load_wifi">Sadece wifi üzerinden öner</string>
     <string name="info_flow_setting">İçerik ayarları</string>
     <string name="info_flow_show">İçerik önerileri</string>
+    <string name="info_minigame_show">Mini oyun önerileri</string>
     <string name="info_rank_show">En iyi liste önerileri</string>
     <string name="input_valid_address">Bir dosya konumu girin</string>
     <string name="install">Yükle</string>
@@ -395,6 +401,11 @@
     <string name="menu_title_resume_all">Tümünü başlat</string>
     <string name="menu_title_settings">Ayarlar</string>
     <string name="midnight">Gece</string>
+    <string name="minigame_downloading_title">İndirme beklenirken oynayın</string>
+    <string name="minigame_home_section_title">İndirmeden oynayın</string>
+    <string name="minigame_more">Daha fazla</string>
+    <string name="minigame_play_button">Oyna</string>
+    <string name="minigame_play_count_wan">%1$s oyuncu</string>
     <string name="missing_title">&lt;Bilinmeyen></string>
     <string name="miuix_access_state_desc">Seçildi</string>
     <string name="miuix_accessibility_title">Başlık</string>
@@ -534,6 +545,7 @@
     <string name="paused_waiting_to_retry">Yeniden denemek için bekleniyor</string>
     <string name="permission">İzinler</string>
     <string name="petabyteShort">PB</string>
+    <string name="play_while_download">Şimdi oyna</string>
     <string name="pm">ÖS</string>
     <string name="pref_download_revert_default">Varsayılan</string>
     <string name="pref_download_settings_title">İndirme boyutu limiti</string>
@@ -643,6 +655,7 @@
     <string name="storage_sd_card">SD kart</string>
     <string name="storage_usb">USB depolama</string>
     <string name="subfile_list">Dosyalar</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Pazar</string>
     <string name="sunday_short">Paz</string>
     <string name="sunday_shortest">Paz</string>

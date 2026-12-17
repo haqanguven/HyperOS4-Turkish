@@ -40,6 +40,7 @@
     <string name="account_bind_secure_email_title">E-posta adresi ekle</string>
     <string name="account_bind_secure_phone_title">Telefon numarası ekle</string>
     <string name="account_bind_settings">Hesaplar</string>
+    <string name="account_change_password">Şifre değiştir</string>
     <string name="account_crop_user_avatar">Fotoğrafı kırp</string>
     <string name="account_empty_user_name">Xiaomi hesabı kullanıcı adınızı girin</string>
     <string name="account_error_all_space_user_name">İsmin tamamı boşluk karakterinden oluşamaz</string>
@@ -65,6 +66,8 @@ Hesap kimliğiniz: %s"</string>
     <string name="account_user_avatar_from_album">Fotoğraf seç</string>
     <string name="account_user_avatar_from_camera">Fotoğraf çek</string>
     <string name="account_user_base_info">Kişisel bilgiler</string>
+    <string name="account_user_detail_email">E-posta adresi</string>
+    <string name="account_user_detail_phone">Telefon numarası</string>
     <string name="account_user_email">E-posta</string>
     <string name="account_user_gender">Cinsiyet</string>
     <string name="account_user_id">Xiaomi hesap kimliği</string>
@@ -112,9 +115,17 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="button_unbind">Bağlantıyı kes</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya geç</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
+    <string name="camera_permission_dialog_message_for_avatar">Profil fotoğrafınızı değiştirebilmek için kamera erişimine izin verin</string>
+    <string name="camera_permission_dialog_message_for_h5face">Yüzünüzün tanınabilmesi için kamera erişimine izin verin</string>
+    <string name="camera_permission_dialog_title">Gerekli izinler</string>
+    <string name="camera_permission_go_settings">Ayarlar</string>
     <string name="cancel">İptal et</string>
     <string name="change_password">Şifreyi değiştir</string>
     <string name="check_apk_update">Güncellemeleri kontrol et</string>
+    <string name="check_create_restore_credential">Xiaomi hesabı bilgilerinizi Google şifre yöneticisine kaydedin mi?</string>
     <string name="child_account_system_ad_disable_hint">Bu özellik çocuk hesaplarında kullanılamaz</string>
     <string name="chinese_day_1">"/1"</string>
     <string name="chinese_day_10">"/10"</string>
@@ -212,7 +223,12 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="confirm_bundled_phone_dialog_confirm">Onayla</string>
     <string name="confirm_bundled_phone_dialog_confirm_timer">Onayla (%d saniye)</string>
     <string name="confirm_bundled_phone_dialog_title">Bağlı telefon numarasını doğrula</string>
-    <string name="confirm_new_pwd">Yeni şifreyi onayla</string>
+    <string name="confirm_invalid_other_device_login_btn_negative">Oturumu kapat</string>
+    <string name="confirm_invalid_other_device_login_btn_positive">Şimdi değil</string>
+    <string name="confirm_invalid_other_device_login_desc_cn">Parolanız ele geçirilmişse, bu Xiaomi Hesabını kullanan diğer tüm cihazlardan ve web sitelerinden oturumu kapatabilirsiniz</string>
+    <string name="confirm_invalid_other_device_login_desc_global">Parolanız ele geçirilmişse, bu Xiaomi Hesabını kullanan diğer tüm cihazlardan ve web sitelerinden oturumu kapatabilirsiniz. Oturumu kapattıktan sonra, Xiaomi Hesabı > Hesap güvenliği > Parola anahtarı (Passkey) kısmından tüm parola anahtarlarınızı doğrulayın</string>
+    <string name="confirm_invalid_other_device_login_title">Diğer cihazlardaki oturumlar kapatılsın mı?</string>
+    <string name="confirm_new_pwd">Yeni parolayı onayla</string>
     <string name="confirm_unbind">Bu hesabın bağlantısı kesilsin mi?</string>
     <string name="confirm_unbundled_phone_dialog_message">%1$s numaralı telefon Xiaomi hesabı %2$s ile ilişkilendirilmiş durumda. Devam etmeniz durumunda Xiaomi hesabı %3$s ile ilişkisi sonlandırılacaktır. Devam edilsin mi?</string>
     <string name="copy">Kopyala</string>
@@ -245,6 +261,8 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="device_status_waiting">Gönderiliyor</string>
     <string name="dind_device_service_not_open">Kapalı</string>
     <string name="dind_device_service_opened">Açık</string>
+    <string name="drawer_exit_confirm_message">Geri dönerseniz ilerlemeniz kaydedilmeyecek. Yine de geri dönmek istiyor musunuz?</string>
+    <string name="drawer_exit_confirm_title">Geri dönülsün mü?</string>
     <string name="dropdown_menu">Açılır menü</string>
     <string name="early_morning">ÖÖ</string>
     <string name="earthly_branches_chen">15</string>
@@ -288,6 +306,8 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="fido2_fingerprint_auth_desc"><Data>Xiaomi hesabınızda oturum açmak ve kimliğinizi doğrulamak için parmak izinizi kullanın. &lt;a href=>Daha fazla bilgi&lt;/a></Data></string>
     <string name="fido2_fingerprint_changed_and_afresh_register">Cihazınızın parmak izi değişti. Parmak izi doğrulamayı açabilmek için hesabınızı tekrar doğrulayın</string>
     <string name="fido2_fingerprint_verify">Parmak izi doğrulaması</string>
+    <string name="fido2_no_credential_available">Görünüşe göre bir geçiş anahtarınız (passkey) yok. Bir tane oluşturmak için hesabınızda oturum açın</string>
+    <string name="fido2_no_options_available">Kullanılabilir parola yöneticisi yok. Ayarlarınızı kontrol edin</string>
     <string name="fido2_psw_changed_and_afresh_register">Şifreniz değişti. Parmak izinizi tekrar doğrulayın</string>
     <string name="fido2_setting_ps_notify">Parmak izi doğrulamayı kullanabilmek için bir hesap şifresi ayarlamanız gerekecek. Bunu Ayarlar > Xiaomi hesabı > Hesap güvenliği > Şifre bölümünden yapabilirsiniz</string>
     <string name="fido2_verify_fingerprint">Parmak izini doğrula</string>
@@ -322,6 +342,7 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="find_device_unknown_error">Cihaz durumu alınamıyor. Bir veya iki dakika bekleyin ve tekrar deneyin</string>
     <string name="find_equipment">Cihazı bul</string>
     <string name="find_new_apk_version">Güncelleme kullanılabilir</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N-e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -339,6 +360,41 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="fmt_date_short_month_day">d MMM</string>
     <string name="fmt_date_short_year_month">MMM yyyy</string>
     <string name="fmt_date_short_year_month_day">d MMM, yyyy</string>
+    <string name="fmt_date_time">D T</string>
+    <string name="fmt_date_time_timezone">D T z</string>
+    <string name="fmt_date_timezone">D z</string>
+    <string name="fmt_date_year">yyyy</string>
+    <string name="fmt_time">T</string>
+    <string name="fmt_time_12hour">"h 'o''clock'"</string>
+    <string name="fmt_time_12hour_minute">h:mm</string>
+    <string name="fmt_time_12hour_minute_pm">h:mm a</string>
+    <string name="fmt_time_12hour_minute_second">h:mm:ms</string>
+    <string name="fmt_time_12hour_minute_second_millis">h:mm:ss.S</string>
+    <string name="fmt_time_12hour_minute_second_millis_pm">h:mm:ss.S a</string>
+    <string name="fmt_time_12hour_minute_second_pm">h:mm:ss a</string>
+    <string name="fmt_time_12hour_pm">ha</string>
+    <string name="fmt_time_24hour">"H 'o''clock'"</string>
+    <string name="fmt_time_24hour_minute">H:mm</string>
+    <string name="fmt_time_24hour_minute_second">H:mm:ss</string>
+    <string name="fmt_time_24hour_minute_second_millis">H:mm:ss.S</string>
+    <string name="fmt_time_millis">"S'ms'"</string>
+    <string name="fmt_time_minute">"m'min'"</string>
+    <string name="fmt_time_minute_second">"m'min' s's'"</string>
+    <string name="fmt_time_minute_second_millis">"m'min' s.S's'"</string>
+    <string name="fmt_time_second">"s's'"</string>
+    <string name="fmt_time_second_millis">"s.S's'"</string>
+    <string name="fmt_time_timezone">T z</string>
+    <string name="fmt_timezone">z</string>
+    <string name="fmt_weekday">W</string>
+    <string name="fmt_weekday_date">W, D</string>
+    <string name="fmt_weekday_date_time">W, D T</string>
+    <string name="fmt_weekday_date_time_timezone">W, D T z</string>
+    <string name="fmt_weekday_date_timezone">W, D z</string>
+    <string name="fmt_weekday_long">EEEE</string>
+    <string name="fmt_weekday_short">E</string>
+    <string name="fmt_weekday_time">W T</string>
+    <string name="fmt_weekday_time_timezone">W T z</string>
+    <string name="fmt_weekday_timezone">W z</string>
     <string name="friday">Cuma</string>
     <string name="friday_short">Cuma</string>
     <string name="friday_shortest">C</string>
@@ -351,6 +407,13 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="go_to_setting">Ayarlar</string>
     <string name="google">Google</string>
     <string name="google_login">Google ile oturum aç</string>
+    <string name="gt4_device_not_supported">Desteklenmeyen WebView bileşeni</string>
+    <string name="gt4_parameter_config_error">Geçersiz parametreler</string>
+    <string name="gt4_user_cancel">Doğrulama oturumu iptal edildi</string>
+    <string name="gt4_web_callback_error">Yükleme sırasında bir sorun oluştu</string>
+    <string name="gt4_web_view_load_error">Ağ hatası</string>
+    <string name="gt4_web_view_load_timeout">Web kaynakları istenirken zaman aşımı oluştu</string>
+    <string name="gt4_web_view_ssl_error">Sertifika hatası</string>
     <string name="has_no_new_version">Güncel</string>
     <string name="health_action_activate">Etkinleştir</string>
     <string name="health_action_install">Yükle</string>
@@ -399,6 +462,7 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="local_invite_prompt_enable_describe">"Yakındaki cihazlar aranıyor. Her iki cihazda da Bluetooth'u açın"</string>
     <string name="local_invite_prompt_enable_title">Yakındaki cihazları davet et</string>
     <string name="login_3rd_app_with_system_account">"%s'de oturum açın"</string>
+    <string name="login_by_passkey">Parola anahtarı ile oturum açın</string>
     <string name="login_check_find_device">Cihaz güvenlik bilgileri alınıyor</string>
     <string name="login_check_find_device_failed_title">Cihazı bul durumu kontrol edilemedi</string>
     <string name="login_find_device_bind">Bu cihaz mevcut Xiaomi hesabı (%s) ile ilişkilendirilmiş durumdadır</string>
@@ -409,6 +473,7 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="login_or_register_by_other_way">Başka bir yöntem kullan</string>
     <string name="login_with_other">Daha fazla seçenek</string>
     <string name="logout_account">Oturumu kapat</string>
+    <string name="logout_accout_find_device_confirm">Cihaz Bul özelliği açık. Oturumu kapatmak için parolanızı doğrulayın</string>
     <string name="logout_failed">Oturum kapatılamıyor</string>
     <string name="lunar_chinese_holiday_101">Bahar festivali</string>
     <string name="lunar_chinese_holiday_115">Fener festivali</string>
@@ -519,7 +584,11 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="month_september_short">Eylül</string>
     <string name="month_september_shortest">E</string>
     <string name="more">Daha fazla</string>
-    <string name="morning">ÖÖ</string>
+    <string name="morning">Sabah</string>
+    <string name="mover_error_auth_failed">Oturum açılamadı</string>
+    <string name="mover_error_network">Ağa bağlanılamadı</string>
+    <string name="mover_error_server">Bir hata oluştu</string>
+    <string name="mover_error_timeout">Ağınız dengesiz</string>
     <string name="multi_user_not_show_sync_activity_message_1">İlk alan Xiaomi hesabınızı kullanıyorsunuz gibi görünüyor</string>
     <string name="multi_user_not_show_sync_activity_message_2">Bu gibi durumlarda verilerin tamamı ikinci alanınıza senkronize edilir. Bu durumdan kaçınmak için Xiaomi bulut ile senkronizasyon özelliğini açmayın</string>
     <string name="multi_user_not_show_sync_activity_title">Xiaomi bulut ile senkronizasyonu aç</string>
@@ -585,6 +654,24 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="optional_permissions">İsteğe bağlı izinler</string>
     <string name="page_load_failed">Sayfa açılamıyor</string>
     <string name="pasport_register_dialog_message">Şimdi %s telefon numaranız üzerinden bir Xiaomi hesabı oluşturulsun mu?</string>
+    <string name="passkey_already_exist">Bu cihazda zaten bir geçiş anahtarı (passkey) bulunuyor</string>
+    <string name="passkey_create">Geçiş anahtarı oluştur</string>
+    <string name="passkey_create_privacy_notice">Kimliğinizi doğrulamak için parmak izi, yüz verileri ve ekran kilidi bilgileri gereklidir. Kişisel verilerinizi nasıl işlediğimizle ilgili sorularınız varsa &lt;a href=https://privacy.mi.com/support>https://privacy.mi.com/support&lt;/a> adresi üzerinden bizimle iletişime geçebilirsiniz</string>
+    <string name="passkey_create_success">Başarıyla oluşturuldu</string>
+    <string name="passkey_delete">Sil</string>
+    <string name="passkey_delete_confirm_message">Bu geçiş anahtarını Xiaomi Hesabınıza giriş yapmak için artık kullanamayacaksınız. Parola yöneticilerine kaydedilmiş geçiş anahtarlarının manuel olarak silinmesi gerekir</string>
+    <string name="passkey_delete_confirm_title">Geçiş anahtarı silinsin mi?</string>
+    <string name="passkey_delete_success">Başarıyla silindi</string>
+    <string name="passkey_detail_create_device">Oluşturulduğu cihaz</string>
+    <string name="passkey_detail_create_time">Oluşturulma tarihi</string>
+    <string name="passkey_detail_last_use_time">Son kullanım</string>
+    <string name="passkey_detail_name">Ad</string>
+    <string name="passkey_detail_provider">Depolama konumu</string>
+    <string name="passkey_empty_desc_create">Xiaomi hesabınız için bir geçiş anahtarı oluşturun</string>
+    <string name="passkey_empty_desc_use">Xiaomi Hesabınıza şunlarla giriş yapabilirsiniz:</string>
+    <string name="passkey_empty_feature_fingerprint">Parmak izi</string>
+    <string name="passkey_empty_feature_screen_lock">Ekran kilidi</string>
+    <string name="passkey_management">Geçiş anahtarı</string>
     <string name="passport_access_denied">Erişim engellendi</string>
     <string name="passport_account_crop_user_avatar">Fotoğrafı kırp</string>
     <string name="passport_account_empty_user_name">Adınızı girin</string>
@@ -873,13 +960,15 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="passport_to_verify_code_login">Mesaj ile oturum açın</string>
     <string name="passport_trust_device">Bu cihazı onaylı cihazlara ekle</string>
     <string name="passport_two_factor_auth">İki faktörlü kimlik doğrulama</string>
-    <string name="passport_two_factor_auth_dialog_desc">İki faktörlü kimlik doğrulamayı açarsanız diğer cihazlarda ve tüm internet sitelerinde Xiaomi hesabınızdan çıkış yapılır. Şimdi açılsın mı?</string>
+    <string name="passport_two_factor_auth_desc"><Data>Yeni bir cihazda veya web sayfalarında oturum açarken 2 adımlı doğrulamayı tamamlayın. &lt;a href= >Daha fazla bilgi edin&lt;/a></Data></string>
+    <string name="passport_two_factor_auth_dialog_desc">İki faktörlü kimlik doğrulamayı açarsanız, diğer cihazlardaki ve tüm internet sitelerindeki Xiaomi hesabınızdan çıkışınız yapılacaktır. Şimdi açmak ister misiniz?</string>
     <string name="passport_two_factor_auth_dialog_negative_btn">İptal et</string>
     <string name="passport_two_factor_auth_dialog_positive_btn">Aç</string>
     <string name="passport_two_factor_auth_dialog_title">Diğer cihazlardan çıkış yap</string>
     <string name="passport_two_factor_auth_hint"><Data>Xiaomi hesabınızda her oturum açtığınızda iki kimlik doğrulama turu tamamlayın. &lt;a href= >Daha fazla bilgi edinin&lt;/a></Data></string>
     <string name="passport_two_factor_auth_login_locate_dialog_comment">*Gösterilen konum ağ tarafından belirlenir ve tam doğru değildir. Bu oturum açma isteğini siz yaptıysanız doğrulama kodunu görüntülemek için izin ver seçeneğine dokunun</string>
     <string name="passport_two_factor_auth_login_locate_dialog_message">Birisi Xiaomi hesabınıza (%1$s) %3$s konumunda %2$s yakınlarında oturum açmaya çalışıyor. İzin verilsin mi?</string>
+    <string name="passport_two_factor_auth_login_locate_dialog_message_outside_mainland_china">Birisi, Çin ana karası dışında %2$s üzerinden Xiaomi hesabınıza (%1$s) giriş yapıyor. İzin verilsin mi?</string>
     <string name="passport_two_factor_auth_login_locate_dialog_message_without_location">Birisi Xiaomi hesabınıza (%1$s) %2$s konumunda oturum açmaya çalışıyor. İzin verilsin mi?</string>
     <string name="passport_two_factor_auth_login_locate_dialog_negative_btn">Reddet</string>
     <string name="passport_two_factor_auth_login_locate_dialog_positive_btn">İzin ver</string>
@@ -896,6 +985,7 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="passport_two_factor_set_phone_dialog_positive_btn">Ayarla</string>
     <string name="passport_two_factor_set_phone_dialog_title">Hesap parolası belirleyin</string>
     <string name="passport_two_factor_set_phone_hint">İki faktörlü kimlik doğrulamayı kullanabilmek için bir telefon numarası ekleyin</string>
+    <string name="passport_two_factor_trusted_devices">Bu Xiaomi hesabı doğrulama kodlarını alabilen güvenilir bir cihazdır</string>
     <string name="passport_tz_invalid">Güvenlik riskleri bulundu. Bu cihaz rootlanmış veya flaşlanmış olabilir. Diğer oturum açma seçeneklerini deneyin</string>
     <string name="passport_unknown_error">Bilinmeyen hata</string>
     <string name="passport_unknown_host_network_error">Ağ ayarlarınızı kontrol edin ve tekrar deneyin</string>
@@ -958,6 +1048,7 @@ Profiliniz %s hesabınızdaki bilgiler doğrultusunda güncellendi"</string>
     <string name="phone_ticket_register">Telefon numarası ile hesap oluşturun</string>
     <string name="photoPickerNotFoundText">Kullanılabilir fotoğraf yok</string>
     <string name="pm">ÖS</string>
+    <string name="positive_btn">Tamam</string>
     <string name="preference_copied">%1$s panoya kopyalandı</string>
     <string name="privacy_policy_reject_confirm_msg">Gizlilik politikasının yeni sürümünü kabul etmedikçe Xiaomi hesabını kullanmaya devam edemezsiniz. Güncellenen Xiaomi hesabı <a href="%1$s">gizlilik politikasını</a> kabul ediyor musunuz?</string>
     <string name="privacy_policy_reject_confirm_title">Xiaomi hesabını kullanamıyorum</string>
@@ -1091,6 +1182,9 @@ Aşağıdaki kodu bir Xiaomi uygulamasıyla tarayın"</string>
     <string name="solar_term_winter_solstice">Kış gündönümü</string>
     <string name="state_data_error">Veri alınamadı</string>
     <string name="state_loading">Yükleniyor</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="store_account_not_support_toast">Bu işlem demo cihazlarda desteklenmiyor</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Pazar</string>
     <string name="sunday_short">Pazar</string>
     <string name="sunday_shortest">P</string>
