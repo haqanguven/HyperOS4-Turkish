@@ -154,4 +154,12 @@ Durumu son görevler kısmından kontrol edebilirsiniz"</item>
         <item quantity="other">%d klip</item>
         <item quantity="one">%d klip</item>
     </plurals>
+    <plurals name="bpz">
+        <item quantity="other">%d derece döndür</item>
+        <item quantity="one">%d derece döndür</item>
+    </plurals>
+    <plurals name="bq0">
+        <item quantity="other">%d klip</item>
+        <item quantity="one">%d klip</item>
+    </plurals>
 </resources>

@@ -4,6 +4,22 @@
         <item quantity="other">Veri aktarımı %d saatte tamamlanacak</item>
         <item quantity="one">Veri aktarımı %d saatte tamamlanacak</item>
     </plurals>
+    <plurals name="micloud_cloud_done_password">
+        <item quantity="other">%d öğe</item>
+        <item quantity="one">%d öğe</item>
+    </plurals>
+    <plurals name="micloud_cloud_syncing_mobile_password">
+        <item quantity="other">Mobil veri kullanılarak %d parola eşitleniyor</item>
+        <item quantity="one">Mobil veri kullanılarak %d parola eşitleniyor</item>
+    </plurals>
+    <plurals name="micloud_cloud_syncing_password">
+        <item quantity="other">%d parola eşitleniyor</item>
+        <item quantity="one">%d parola eşitleniyor</item>
+    </plurals>
+    <plurals name="micloud_cloud_unsynced_password">
+        <item quantity="other">%d şifre</item>
+        <item quantity="one">%d şifre</item>
+    </plurals>
     <plurals name="miuix_appcompat_items_selected">
         <item quantity="other">%d öğe seçildi</item>
         <item quantity="one">%d öğe seçildi</item>
@@ -11,6 +27,10 @@
     <plurals name="miuix_indexer_selected">
         <item quantity="other">%1$d öğe seçildi</item>
         <item quantity="one">%1$d öğe seçildi</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d dakika önce</item>
+        <item quantity="one">1 dakika önce</item>
     </plurals>
     <plurals name="recently_delete_recover">
         <item quantity="other">%d öğe başarıyla geri yüklendi</item>

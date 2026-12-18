@@ -343,6 +343,7 @@
     <string name="audio_dialog_mode_meeting_sum">Toplantı modu %1$d-%2$d farklı kişinin sesini tanımanıza olanak tanır. Beta sürümde bazı tanıma hataları meydana gelebilir</string>
     <string name="audio_dialog_mode_meeting_use">Başlat</string>
     <string name="audio_file_not_exist">Dosya mevcut değil</string>
+    <string name="audio_import_blocked_while_recording">Kayıt devam ediyor. Ses analizi şu anda kullanılamıyor</string>
     <string name="audio_insights_ai_summary">Yapay zeka özeti</string>
     <string name="audio_note_title">Sesli notlar</string>
     <string name="audio_pause_talkback">Duraklat</string>
@@ -832,7 +833,6 @@
     <string name="cta_confirm_ok">İzin ver</string>
     <string name="cta_dialog_message">Notların normal şekilde çalışması için internete bağlanmak, ses kaydetmek ve kişilerinize erişmek için izinlere ihtiyacı vardır. İzin vermek istiyor musunuz?</string>
     <string name="cta_dialog_title">Gerekli izinler</string>
-    <string name="cta_lite_app_purpose">Notlara hoş geldiniz. Bu uygulamayı metin, görsel, sesli not ve yapılacaklar listesi öğeleri kaydetmek için kullanabilirsiniz</string>
     <string name="cta_perm_microphone_desc">Sesli steno ve not kaydetme işlevleri için kullanılır</string>
     <string name="cta_perm_read_contacts_desc">Notlardaki iletişim bilgilerini ilişkilendirmek için kullanılır</string>
     <string name="cta_perm_storage_desc">Not resimlerini ve eklerini yerel depolamaya kaydetmek için kullanılır</string>
@@ -1245,6 +1245,7 @@ Anlayışınız ve desteğiniz için teşekkür ederiz"</string>
     <string name="hand_write_syncing">Senkronize ediliyor</string>
     <string name="handwrite_ai_qa_dialog_content">El yazısı notlar için uapay zeka soru-cevap özelliğine hoş geldiniz. Bu özellik çalışma alanınızdaki el yazılarını, görselleri ve metinleri algılayarak notlarınızın içeriğine dayalı soruları yanıtlayabilir ve önemli noktaları özetleyebilir. Bu özelliğin çalışabilmesi için el yazısı notlarınızın, görsellerinizin ve metin bilgilerinizin toplanması gerekir. Özelliği kullanmak için internet bağlantısı gereklidir</string>
     <string name="handwrite_ai_qa_dialog_title">El yazısı notlar için uapay zeka soru-cevap</string>
+    <string name="handwrite_cloud_content_missing">Bulut verileri eksik. Lütfen orijinal cihazdan senkronizasyon yapın ve tekrar deneyin</string>
     <string name="handwrite_description">El yazısı ile not</string>
     <string name="handwrite_description_window">El yazısı penceresi</string>
     <string name="handwrite_downloading">Notlar indiriliyor. Lütfen bekleyin</string>
@@ -1283,6 +1284,9 @@ Anlayışınız ve desteğiniz için teşekkür ederiz"</string>
     <string name="hint_template_schedule_no_time">Program tanınmıyor. Belirli zamanlar ve etkinlikler eklemeyi deneyin</string>
     <string name="hint_template_todo_content_mismatch">Yapılacaklar listesi oluşturuldu. Bazı öğeler tam olarak çıkarılmamış olabilir. Bu liste yalnızca referans amaçlıdır</string>
     <string name="hint_template_todo_no_action">Yapılacak iş öğesi tanınmıyorsa belirli bir görev açıklaması eklemeyi deneyin</string>
+    <string name="home_import_audio_title">Ses kaydından</string>
+    <string name="home_import_image_title">Resimden</string>
+    <string name="home_import_menu_title">İçe aktar</string>
     <string name="hover_bold">MD: **Metin** alanı</string>
     <string name="hover_font_first_level">MD: # boşluk</string>
     <string name="hover_font_second_level">MD: ## boşluk</string>

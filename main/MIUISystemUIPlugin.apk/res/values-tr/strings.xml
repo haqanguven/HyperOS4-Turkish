@@ -61,6 +61,7 @@
     <string name="already_in_small_freeform">Bazı uygulamalar yüzen pencerelerde açılır</string>
     <string name="am">ÖÖ</string>
     <string name="app_name">Sistem arayüz eklentisi</string>
+    <string name="app_volume_guide_message">Birden fazla uygulamadaki ses düzeyini ayarla</string>
     <string name="bottomsheet_action_collapse">Alt sayfayı daralt</string>
     <string name="bottomsheet_action_expand">Alt sayfayı genişlet</string>
     <string name="bottomsheet_action_expand_halfway">Yarıya kadar genişlet</string>
@@ -700,6 +701,7 @@ Uzun süre yüksek sese maruz kalmak işitme sorunlarına yol açabilir"</string
     <string name="state_take_photo">Kullanılıyor çapraz cihaz kamerası</string>
     <string name="state_video_cast">Xiaomi akıllı oynatma aracılığıyla video yayınlama</string>
     <string name="status_bar_setting_title">Kontrol merkezi &amp; durum çubuğu</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Pazar</string>
     <string name="sunday_short">Paz</string>
     <string name="sunday_shortest">Paz</string>

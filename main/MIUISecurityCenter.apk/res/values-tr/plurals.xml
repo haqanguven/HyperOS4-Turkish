@@ -197,6 +197,10 @@ Mobil veriyi tekrar açmanız durumunda operatörünüz tarafından ek ücretlen
         <item quantity="other">%d gizlilikle ilgili risk</item>
         <item quantity="one">%d gizlilikle ilgili risk</item>
     </plurals>
+    <plurals name="first_aid_card_kadun_summary4">
+        <item quantity="other">%1$d uygulamada, cihazınızı yavaşlatabilecek erişilebilirlik özellikleri açık durumda</item>
+        <item quantity="one">%1$d uygulamada, cihazınızı yavaşlatabilecek erişilebilirlik özellikleri açık durumda</item>
+    </plurals>
     <plurals name="first_aid_result_summary_exception">
         <item quantity="other">%1$d sorun optimizasyon gerektirir</item>
         <item quantity="one">%1$d sorun optimizasyon gerektirir</item>

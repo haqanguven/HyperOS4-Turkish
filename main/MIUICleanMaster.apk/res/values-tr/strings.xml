@@ -182,6 +182,9 @@
     <string name="cached_garbage">Önbellek</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya geç</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="cancel">İptal et</string>
     <string name="cancel_select_all">Tüm seçimi kaldır</string>
     <string name="cd_back">Geri</string>
@@ -431,6 +434,7 @@
     <string name="file">Dosyalar</string>
     <string name="file_not_found">Dosya bulunamadı</string>
     <string name="flow_rank_title">Veri kullanımı</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N-e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -916,6 +920,7 @@
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
     <string name="size_suffix">%1$s%2$s</string>
+    <string name="size_suffix_separate">%1$s %2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="solar_chinese_holiday_1001">Ulusal gün</string>
     <string name="solar_chinese_holiday_101">Yılbaşı</string>

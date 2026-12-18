@@ -49,6 +49,17 @@
     <string name="Settings_title_garbage_cleanup">Temizleyici ayarları</string>
     <string name="Settings_title_network_assistants">Veri kullanım ayarları</string>
     <string name="Settings_title_power_center">Pil ayarları</string>
+    <string name="a11y_disable_dialog_summary">%1$s, erişilebilirlik izinleri aracılığıyla ekranınızı kontrol edebilir. Bu durum gizliliğinizi veya paranızı riske atabilir. Bu uygulamaların erişilebilirlik izinlerini kullanmaya devam etmesine izin verilsin mi?</string>
+    <string name="a11y_disable_dialog_summary_one">%1$s, erişilebilirlik izinleri aracılığıyla ekranınızı kontrol edebilir. Bu durum gizliliğinizi veya paranızı riske atabilir. Bu uygulamanın erişilebilirlik izinlerini kullanmaya devam etmesine izin verilsin mi?</string>
+    <string name="a11y_disable_dialog_title">Erişilebilirlik izinleri verilsin mi?</string>
+    <string name="a11y_disable_notification_summary">%1$s, %2$s ve diğer uygulamalar, ekranınızı kontrol etmek için erişilebilirlik izinlerini kullanıyor. Bu durum gizliliğinizi veya paranızı riske atabilir</string>
+    <string name="a11y_disable_notification_summary_one">%1$s, ekranınızı kontrol etmek için erişilebilirlik izinlerini kullanıyor. Bu durum gizliliğinizi veya paranızı riske atabilir</string>
+    <string name="a11y_disable_notification_summary_two">%1$s ve %2$s, ekranınızı kontrol etmek için erişilebilirlik izinlerini kullanıyor. Bu durum gizliliğinizi veya paranızı riske atabilir</string>
+    <string name="a11y_disable_notification_title">%1$s ve diğer uygulamalar için erişilebilirlik izinleri kısıtlandı</string>
+    <string name="a11y_disable_notification_title_one">%1$s için erişilebilirlik izinleri kısıtlandı</string>
+    <string name="a11y_virus_sheet_confirm">Anlaşıldı</string>
+    <string name="a11y_virus_sheet_summary">Bu uygulama kötü amaçlı olabilir. Cihazınızı korumak amacıyla erişilebilirlik izinleri kısıtlandı</string>
+    <string name="a11y_virus_sheet_title">Riskler algılandı</string>
     <string name="abc_action_bar_home_description">Eve gidiş yolunu göster</string>
     <string name="abc_action_bar_up_description">Yukarı git</string>
     <string name="abc_action_menu_overflow_description">Diğer seçenekler</string>
@@ -732,6 +743,7 @@ bireysel kırmızı zarfları ve grup kırmızı zarfları destekler"</string>
     <string name="applock_lock_mode_locked_or_exit_summary">Uygulamaları uygulamadan ayrıldığınızda, çıktığınızda veya başka bir uygulamaya geçtiğinizde kilitle</string>
     <string name="applock_lock_mode_locked_summary">Cihaz kilitlenene kadar doğrulama gerektirme</string>
     <string name="applock_login_and_add_account">Oturum aç &amp; ekle</string>
+    <string name="applock_mirroring_biometric_paused">Ekran yansıtma etkin. Biyometrik kimlik doğrulama duraklatıldı</string>
     <string name="applock_mixed_input_password_hint_text">Şifrenizi girin</string>
     <string name="applock_mixtype_hidepwd_icon">Gizle</string>
     <string name="applock_mixtype_showpwd_icon">Göster</string>
@@ -784,9 +796,11 @@ Henüz bir ekran kilidi ayarlamadıysanız ayarlamak için talimatları izleyin"
     <string name="apps_item_virus_summary_uninstalled">Apk</string>
     <string name="apps_layout_all_apps">Tüm uygulamalar</string>
     <string name="apps_layout_all_freeform_apps">Mevcut uygulamalar</string>
+    <string name="apps_layout_collapse">Daralt</string>
     <string name="apps_layout_recommend_apps">Önerilen uygulamalar</string>
     <string name="apps_layout_search_app">Uygulama ara</string>
     <string name="apps_layout_search_app_no_result">Sonuç bulunamadı</string>
+    <string name="apps_layout_search_clear">Aramayı temizle</string>
     <string name="apps_layout_shortcut">Kısayollar</string>
     <string name="apps_list_header_title_sms">Mesajlaşma uygulamasını kontrol et</string>
     <string name="apps_list_header_title_sms_access">Doğrulama kodlarına erişimi kısıtla</string>
@@ -1270,6 +1284,8 @@ Ancak bazı işlemleriniz henüz tamamlanmadı. Onayınızı geri çekebilmek i�
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya geç</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya geç</string>
     <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="call_address">Engelli alan listesi</string>
     <string name="call_all_number_block">Tüm aramaları engelle</string>
     <string name="call_and_contact">Aramalar ve kişiler</string>
@@ -1626,7 +1642,7 @@ Bu özelliği Kontrol merkezinden açıp kapatabilirsiniz"</string>
     <string name="create_table_thirddesktop">CREATE TABLE THIRD_DESKTOP( _id INTEGER PRIMARY KEY AUTOINCREMENT, package_name TEXT NOT NULL, application_name TEXT NOT NULL, type INTEGER NOT NULL );</string>
     <string name="create_table_vaid">CREATE TABLE VAID( _id INTEGER PRIMARY KEY AUTOINCREMENT, package_name TEXT NOT NULL, vaid TEXT NOT NULL );</string>
     <string name="create_talbe_fwlog">CREATE TABLE fwlog( _id INTEGER PRIMARY KEY AUTOINCREMENT, number TEXT DEFAULT NULL, date INTEGER NOT NULL DEFAULT 0, type INTEGER NOT NULL DEFAULT 0, reason INTEGER NOT NULL DEFAULT 0, data1 TEXT DEFAULT NULL, data2 TEXT DEFAULT NULL, read INTEGER NOT NULL DEFAULT 0, simid TEXT DEFAULT -1, mode INTEGER NOT NULL DEFAULT 0, callType INTEGER NOT NULL DEFAULT 0 );</string>
-    <string name="cs_camera_bubble">Kullanılabilir kamera algılandı.Geçiş yapmak için dokunun</string>
+    <string name="cs_camera_bubble">Kullanılabilir kamera algılandı. <annotation value="switchCamera" key="action">Değiştirmek için dokunun</annotation></string>
     <string name="cs_close_vt_camera_first_tips">Cihazlar arası kamera kullanılırken bu özellik kullanılamaz</string>
     <string name="cs_color_sense">Renk sıcaklığı</string>
     <string name="cs_conversation_record_using">Kaydediliyor</string>
@@ -2328,6 +2344,7 @@ gönüllüsü"</string>
     <string name="extreme_power_save_mode_title">Aşırı pil tasarrufu</string>
     <string name="face_too_many_filed_locked">Çok fazla deneme yapıldı. Geçici olarak kilitlendi</string>
     <string name="face_unlock">Yüz verileriyle kilidi açın</string>
+    <string name="face_unlock_bad_lighting">İyi aydınlatılmış bir alana geçin</string>
     <string name="face_unlock_be_on_the_screen">Cihazı yüzünüzün önünde tutun</string>
     <string name="face_unlock_check_failed">Sizi tanıyamadım</string>
     <string name="face_unlock_face_auth_failed_title">Yüz verisi doğrulanamadı. Diğer kilit açma yöntemlerine geçiliyor</string>
@@ -2405,6 +2422,7 @@ gönüllüsü"</string>
     <string name="first_aid_card_kadun_button1">Alan boşalt</string>
     <string name="first_aid_card_kadun_button2">Kısıtla</string>
     <string name="first_aid_card_kadun_button3">Kapat</string>
+    <string name="first_aid_card_kadun_downloaded_app">İndirilen uygulamalar</string>
     <string name="first_aid_card_kadun_summary1">Cihazınızın normal olarak çalışabilmesi için yer boşaltın</string>
     <string name="first_aid_card_kadun_summary2">Bazı uygulamalar yönetici izinlerine sahip. Bu durum cihazınızı yavaşlatabilir</string>
     <string name="first_aid_card_kadun_summary3">Çok fazla erişilebilirlik özelliği aynı anda çalışıyor. Bu durum cihazınızı yavaşlatabilir</string>
@@ -2451,6 +2469,7 @@ gönüllüsü"</string>
     <string name="fixed_package_tips">Limite ulaştığınızda ek ücretler oluşacaktır</string>
     <string name="fixed_traffic_quota">Veri sınırı (Zorunlu)</string>
     <string name="fixed_traffic_quota_offline">Veri sınırı (Gerekli)</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -2572,6 +2591,12 @@ gönüllüsü"</string>
     <string name="gallery_confirm_start_activity">%s, fotoğraflara başka bir uygulama üzerinden erişmeye çalışıyor. İzin vermek istiyor musunuz?</string>
     <string name="game_ad_recommendation">Herkes oynuyor</string>
     <string name="game_anti_disturb_msg">Oyun rahatsız etme modu</string>
+    <string name="game_audio_gear_level_1">Düşük</string>
+    <string name="game_audio_gear_level_3">Standart</string>
+    <string name="game_audio_gear_level_5">Yüksek</string>
+    <string name="game_audio_sound_type_footstep">Ayak sesleri</string>
+    <string name="game_audio_sound_type_gunshot">Silah sesleri</string>
+    <string name="game_audio_sound_type_npc">NPC sesleri</string>
     <string name="game_balance_gpu_enhance_title">GPU geliştirme</string>
     <string name="game_balance_more_setting_title">Ek ayarlar</string>
     <string name="game_balance_none_gpu_enhance_subtitle">Geliştirilmiş görsel performans</string>
@@ -2629,9 +2654,16 @@ gönüllüsü"</string>
     <string name="game_toolbox_cooling_fan_enabled_performance_mode">Soğutma fanı performans moduna ayarlandı</string>
     <string name="game_toolbox_cooling_fan_enabled_quiet_mode">Soğutma fanı sessiz moda ayarlandı</string>
     <string name="game_toolbox_cooling_fan_enabled_smart_mode">Soğutma fanı akıllı moda ayarlandı</string>
+    <string name="game_toolbox_cooling_fan_enabled_standard_mode">Soğutma fanı şu anda standart moduna ayarlandı</string>
+    <string name="game_toolbox_cooling_fan_mode_performance">Performans</string>
+    <string name="game_toolbox_cooling_fan_mode_quiet">Sessiz</string>
+    <string name="game_toolbox_cooling_fan_mode_smart">Akıllı</string>
+    <string name="game_toolbox_cooling_fan_mode_standard">Standart</string>
     <string name="game_toolbox_cooling_fan_settings_guide_confirm">Ayarlar</string>
     <string name="game_toolbox_cooling_fan_settings_guide_message">Oyun oynarken soğutma fanını kullanmak için Ayarlar > Soğutma fanı bölümünde oyun seçeneğini açın veya kullanım senaryolarını tümü olarak ayarlayın</string>
     <string name="game_toolbox_cooling_fan_settings_guide_title">Dikkat</string>
+    <string name="game_toolbox_cooling_fan_switch_summary">Fan cihazınızı serin tutar. Bu durum güç tüketimini bir miktar artırabilir</string>
+    <string name="game_toolbox_cooling_fan_switch_title">Soğutma fanı</string>
     <string name="game_toolbox_cooling_fan_title">Soğutma fanı</string>
     <string name="game_toolbox_d2_185hz_conflict_disabled">Mevcut kare hızı ve çözünürlük çok yüksek. Harici GPU kapalı</string>
     <string name="game_toolbox_d2_185hz_conflict_reject">"Mevcut kare hızı ve çözünürlük harici GPU'yu etkinleştirmek için çok yüksek"</string>
@@ -2701,6 +2733,12 @@ Akıllı kare hızı açıkken oyun içi ve üçüncü taraf kare hızı algıla
     <string name="game_toolbox_slow_charge_title">Yavaş şarj</string>
     <string name="game_toolbox_slow_charge_toast">Yavaş şarj açık</string>
     <string name="game_toolbox_smart_charge_title">Akıllı şarj</string>
+    <string name="game_toolbox_smart_thermal_charge_desc">Şarj sırasında oluşan fazladan ısıyı azaltmak için sistemin doğrudan güçle beslenmesine öncelik verin</string>
+    <string name="game_toolbox_smart_thermal_charge_notice">"Not:
+%1$d. Bu özellik, sistemin doğrudan güçle beslenmesine öncelik verdiğinden pil seviyesi artmayacaktır.
+%2$d. Oyundan çıktığınızda bu özellik duraklatılır ve şarj işlemi normal hızına döner. Özellik açık kalmaya devam eder ve oyuna geri döndüğünüzde otomatik olarak yeniden devreye girer. Şarj cihazının bağlantısını kesip tekrar taktığınızda, mevcut şarj oturumu sonlanır ve bu özellik kapatılır"</string>
+    <string name="game_toolbox_smart_thermal_charge_tip">Daha iyi sonuçlar almak için bu özelliği kullanmadan önce cihazla birlikte gelen şarj aletini bağlayın</string>
+    <string name="game_toolbox_smart_thermal_charge_title">Akıllı şarj</string>
     <string name="game_toolbox_smotion_vibrate_close_toast">Dokunsal geri bildirim orijinal düzenlerle çalışmıyor. Dokunsal geri bildirim kapalı</string>
     <string name="game_toolbox_smotion_vibrate_conflic_toast">Dokunsal geri bildirim orijinal düzenlerle çalışmıyor</string>
     <string name="game_toolbox_smotion_vibrate_desc">Oyun hareketlerine göre dokunsal geri bildirim ekleyin. Yalnızca bazı oyunlar desteklenir</string>
@@ -3043,6 +3081,12 @@ Dizileri kaydedin ve istediğiniz zaman kullanı"</string>
     <string name="gb_perf_display_picture_style">Görünüm stili</string>
     <string name="gb_perf_display_picture_style_desc_hdr">HDR desteğiyle oyun görünüm stilini ayarlayın</string>
     <string name="gb_perf_display_picture_style_desc_normal">Birden fazla stil seçeneğiyle oyun görünüm stilini ayarlayın</string>
+    <string name="gb_perf_display_shadow_boost_desc_v1">Düşük ışık koşullarında daha iyi görülebilmesi için karanlık alanlardaki detayları ve renkleri iyileştirin</string>
+    <string name="gb_perf_display_shadow_boost_desc_v2">Görselleri daha canlı hale getirmek için renk detaylarını iyileştirin</string>
+    <string name="gb_perf_display_shadow_boost_note_v1">Not: Karanlık alan iyileştirme özelliği görsel stillerle birlikte kullanılamaz</string>
+    <string name="gb_perf_display_shadow_boost_note_v2">Not: Renk iyileştirme özelliği görsel stillerle birlikte kullanılamaz</string>
+    <string name="gb_perf_display_shadow_boost_v1">Karanlık alan iyileştirme</string>
+    <string name="gb_perf_display_shadow_boost_v2">Renk iyileştirme</string>
     <string name="gb_perf_display_super_resolution">Süper çözünürlük</string>
     <string name="gb_perf_display_super_resolution_desc">Daha ince ayrıntılar için yapay zeka ile çözünürlüğü artırın</string>
     <string name="gb_perf_dnd_barrage_app_manage">Uygulamaları yönet</string>
@@ -3275,6 +3319,8 @@ Ayrıca güç tüketimini ve ısı üretimini artıracağından uzun süreli kul
 %dFPS"</string>
     <string name="gb_vision_enhance_frme_insertion_tips">"Akıllı kare hızı
 %dFPS"</string>
+    <string name="gb_vision_enhance_long_stable_frame">Sürekli kare hızı</string>
+    <string name="gb_vision_enhance_long_stable_frame_desc">Uzun süreli oyun oturumları sırasında kare hızını daha istikrarlı tutun ve aynı zamanda ısıyı azaltın. Bu özellik süper çözünürlük ile aynı anda kullanılamaz</string>
     <string name="gb_vision_enhance_smart_frame_enhance">Kare hızını arttır</string>
     <string name="gb_vision_enhance_smart_frame_insertion">Akıllı kare hızı</string>
     <string name="gb_vision_enhance_smart_frame_insertion_desc">Hareketi daha akıcı hale getirmek için kare hızını otomatik olarak ayarlayın</string>
@@ -3680,7 +3726,7 @@ manzara moduna geçin"</string>
     <string name="intercept_accessibility_virus_notifiction_summary">%s dahil olmak üzere birden fazla uygulama erişilebilirlik izinlerini kötüye kullanıyor.</string>
     <string name="intercept_accessibility_virus_notifiction_summary_one">Bu uygulama erişilebilirlik izinlerini kötüye kullanıyor. Görüntülemek için dokunun.</string>
     <string name="intercept_accessibility_virus_notifiction_title_one">%s zararlı uygulama engellendi</string>
-    <string name="intercept_all_mark_calls">\"%s\" olarak etiketlenmiş tüm aramaları engellemek ister misiniz?</string>
+    <string name="intercept_all_mark_calls">%s olarak etiketlenmiş tüm aramaları engellemek ister misiniz?</string>
     <string name="intercept_calls_nofify_hide_text">Diğer etiketli numaralar için engelleme kuralları belirlemek için buraya dokunun</string>
     <string name="intercept_calls_notify_title">Bu etikete sahip aramalar otomatik olarak sonlandırılacaktır. Şimdi engellensin mi?</string>
     <string name="intercept_garbage_msg">Spam mesajlar</string>
@@ -3713,6 +3759,11 @@ manzara moduna geçin"</string>
     <string name="item_dev_mode">Geliştirici seçenekleri</string>
     <string name="item_eighty">%d CNY</string>
     <string name="item_fifty">%d CNY</string>
+    <string name="item_game_shadow_boost_desc_v1">Düşük ışıklı ortamlarda görmeyi kolaylaştırmak için karanlık alanlardaki detayları ve renkleri iyileştirir. Görsel stillerle birlikte kullanılamaz</string>
+    <string name="item_game_shadow_boost_desc_v2">Görselleri daha canlı hale getirmek için renk detaylarını iyileştirir. Görsel stillerle birlikte kullanılamaz</string>
+    <string name="item_game_shadow_boost_pic_original">Orijinal</string>
+    <string name="item_game_shadow_boost_v1">Karanlık alan iyileştirme</string>
+    <string name="item_game_shadow_boost_v2">Renk iyileştirme</string>
     <string name="item_hundred">%d CNY</string>
     <string name="item_install_monitor">İzleyiciyi yükle</string>
     <string name="item_mms">İstenmeyen mesajları filtrele</string>
@@ -4652,11 +4703,13 @@ Yönlendiriciniz ile bağlantı için kullandığınız ethernet kablosunu deği
     <string name="pb_activity_title">Power bank detayları</string>
     <string name="pb_battery_health">Sağlık</string>
     <string name="pb_battery_model">Model</string>
+    <string name="pb_battery_update_tip">Pil seviyesi yaklaşık her %1$d dakikada bir güncellenir ve gerçek seviyeden farklı olabilir</string>
     <string name="pb_cell_code">Hücre kimliği</string>
     <string name="pb_cell_detail">Hücre %1$d</string>
     <string name="pb_cycle_count">Döngü sayısı</string>
     <string name="pb_data_fetch_all_error">Veriler okunamadı. Power bank bağlantısı kesilmiş olabilir veya desteklenmiyor olabilir</string>
     <string name="pb_data_fetch_all_error_new">Veriler okunamadı. Power bank bağlantısı kesilmiş veya desteklenmiyor olabilir. Bağlantısı kesilmişse şarj kablosunu yeniden bağlayıp tekrar deneyin</string>
+    <string name="pb_data_fetch_all_error_v3">Veriler okunamadı. Taşınabilir şarj cihazının bağlantısı kesilmiş olabilir veya cihaz desteklenmiyor olabilir. Eğer bağlantı kesildiyse, şarj kablosunu yeniden takın ve tekrar deneyin. Telefonunuzu taşınabilir şarj cihazının USB-C bağlantı noktasını kullanarak bağlayın</string>
     <string name="pb_data_fetch_partial_error">Bazı ürünler gecikme veya desteklenmeyen bir taşınabilir şarj cihazı nedeniyle mevcut değil</string>
     <string name="pb_data_fetch_partial_error_new">Bazı ürünler gecikme veya desteklenmeyen bir taşınabilir şarj cihazı nedeniyle mevcut değil</string>
     <string name="pb_manufacturer">Üretici</string>
@@ -4789,6 +4842,10 @@ Yönlendiriciniz ile bağlantı için kullandığınız ethernet kablosunu deği
     <string name="pc_fast_charge_notifi_switch_title">Şarj hızı bildirimi</string>
     <string name="pc_fast_charge_notifi_title">%dW şarj oluyor</string>
     <string name="pc_fast_charge_notifi_title_on">Şarj hızını artırmayı durdurun</string>
+    <string name="pc_fast_charge_notify_action_text_on_new">Aç</string>
+    <string name="pc_fast_charge_notify_summary_new">Bu özellik şarj hızını artırır ancak cihazınız ısınabilir</string>
+    <string name="pc_fast_charge_notify_title_new">En yüksek hızda şarj edilsin mi?</string>
+    <string name="pc_fast_charge_notify_title_on_new">En yüksek hızda şarj ediliyor</string>
     <string name="pc_fast_charge_switch_summary">Şarj işlemini hızlandırmak için açabilirsiniz. Xiaomi cihazınızın güvenliğini sağlarken şarj hızına öncelik verir. Piliniz ne kadar düşükse o kadar hızlı şarj olur. Bu özellik cihazınızı ısıtabilir</string>
     <string name="pc_fast_charge_switch_summary_new">Birlikte verilen şarj cihazı bağlandığında ve pil ayarlanan seviyenin altına düştüğünde şarj hızını artırmayı hatırlatın</string>
     <string name="pc_fast_charge_switch_title">Şarj hızını arttır</string>
@@ -4885,7 +4942,9 @@ kapat"</string>
     <string name="pc_night_charge_protect_summary">Pil ömrünü korumak için şarj süresini otomatik olarak ayarlayın</string>
     <string name="pc_night_charge_protect_title">Gece şarj koruması</string>
     <string name="pc_night_sleep_mode_summary">Uyku algılandığında pilden tasarruf etmek için bazı özellikleri otomatik olarak kapatın</string>
-    <string name="pc_night_sleep_mode_summary_pad">Ekran kapalıyken cihazınız arka plan uygulamalarını kapatacak ve ağ kullanımını kısıtlayacaktır. Cihaz uzun süre kullanılmazsa otomatik olarak uyku moduna geçecek veya kapanacaktır</string>
+    <string name="pc_night_sleep_mode_summary_new">Uyku durumu algılandığında pil tasarrufu sağlamak için bazı özellikler otomatik olarak kapatılır. Bildirimler gecikebilir</string>
+    <string name="pc_night_sleep_mode_summary_pad">Ekran kapalıyken cihazınız arka plan uygulamalarını kapatır ve ağ kullanımını kısıtlar. Cihaz uzun süre kullanılmadığında otomatik olarak uyku moduna geçer veya kapanır</string>
+    <string name="pc_night_sleep_mode_summary_pad_new">Ekran kapalıyken cihazınız arka plan uygulamalarını kapatır ve ağ kullanımını kısıtlar. Bildirimler gecikebilir. Cihaz uzun süre kullanılmadığında otomatik olarak uyku moduna geçer veya kapanır</string>
     <string name="pc_night_sleep_mode_title">Gece modu</string>
     <string name="pc_no_more_remind">Hatırlatma</string>
     <string name="pc_notify_low_battery_health_msg">Pilini değiştirme zamanı geldi</string>
@@ -4998,6 +5057,7 @@ kapat"</string>
     <string name="peep_protection_v2_category_suggest">Önerilen</string>
     <string name="peep_protection_v2_category_tip_dismiss">Hayır</string>
     <string name="peep_protection_v2_category_tip_message">"Xiaomi Hyper XiaoAi kişiselleştirilmiş uygulama grupları oluşturmanıza yardımcı olsun. Örneğin, Galeri, Şifreler ve Notlar'ı "Subway" adlı bir gizlilik görüntüleme grubuna ekleyebilirsiniz. Ayrıca Xiaomi Hyper XiaoAi'ye uygulamalarınızın nasıl gruplandırılmasını istediğinizi söyleyebilir ve diğer akıllı etkinleştirme kurallarını ekleyebilirsiniz"</string>
+    <string name="peep_protection_v2_category_tip_message_v2">"Xiaomi Hyper XiaoAi'nin, kişiselleştirilmiş uygulama grupları oluşturmanıza yardımcı olmasına izin verin. Örneğin; Galeri, Parolalar ve Notlar gibi uygulamaları iş adını verdiğiniz gizlilik odaklı bir uygulama grubuna ekleyebilirsiniz. Ayrıca uygulamalarınızın nasıl gruplandırılmasını istediğinizi Xiaomi Hyper XiaoAi'ye belirtebilir ve başka akıllı tetikleme kuralları da ekleyebilirsiniz"</string>
     <string name="peep_protection_v2_category_tip_prompt">"Gizlilik ekranı uygulaması grubu oluşturun. Bu gruba %1$s'yi ekleyin, adını "Özel" olarak belirleyin ve bu uygulamalar için gizlilik ekranını etkinleştirin"</string>
     <string name="peep_protection_v2_category_tip_title">Kendi grubunuzu oluşturun</string>
     <string name="peep_protection_v2_color_inversion_closed_msg">Bu özellik renk ters çevirme ile çalışmaz. Akıllı gizlilik ekranı kapalı</string>
@@ -5243,6 +5303,7 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="permission_action_desc_reject">Bu izin kullanılamaz</string>
     <string name="permission_action_foreground">Uygulamayı kullanırken</string>
     <string name="permission_action_prompt">Bildir</string>
+    <string name="permission_action_prompt_new">Konum düğmesine dokunduğunuzda her seferinde sorulmasını sağlayın ve izin verin</string>
     <string name="permission_action_reject">Reddet</string>
     <string name="permission_action_tag">Gizlilik koruması</string>
     <string name="permission_action_virtual">Boş mesajları döndür</string>
@@ -5343,6 +5404,7 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="permission_instruction_write_contacts">Bu izin uygulamaların cihazınızda depolanan kişi bilgilerini düzenlemesine, eklemesine ve silmesine izin verir. Bu bilgiler, belirli kişilerle aramalar, e-postalar ve diğer yöntemler yoluyla iletişiminizin sıklığını içerebilir. Bu izin uygulamaların kişilerinizi silmesine de izin verir</string>
     <string name="permission_instruction_write_settings">Bu izin uygulamaların sistem ayarlarını değiştirmesine izin verir. Kötü amaçlı uygulamalar bu izin özelliğini sistem ayarlarınızla birlikte kullanabilir ve cihazınızın normal kullanımını etkileyebilir</string>
     <string name="permission_legacy_storage">Fotoğraflara, videolara, seslere ve dosyalara erişme</string>
+    <string name="permission_modify_selected_media">İzin verilen içeriği yönetin</string>
     <string name="permission_oaid_desc">"%1$s'in diğer uygulamalardaki ve internet sitelerindeki aktivitelerinizi izlemesine izin veriyor musunuz?"</string>
     <string name="permission_only_opening_screen">Uygulama başlatılırken erişimi kısıtla</string>
     <string name="permission_optimization_recommendation1">Her zaman izin ver seçeneğini reddet olarak değiştirin</string>
@@ -5703,6 +5765,7 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="power_optimize_close_wake_notification">Bildirimler için ekranı uyandırma</string>
     <string name="power_optimize_close_wlan">Taşınabilir ortak erişim noktasını kapat</string>
     <string name="power_optimize_close_wlan_summary">Bağlı cihaz yokken güç tasarrufu yap</string>
+    <string name="power_optimize_close_wlan_summary_new">Diğer cihazlar bu cihazın erişim noktasına bağlanamayacak</string>
     <string name="power_optimize_darkmode">Karanlık moda geç</string>
     <string name="power_optimize_darkmode_dialog_confirm">Aç</string>
     <string name="power_optimize_darkmode_dialog_summary">Karanlık mod sistem kullanıcı arayüzünün ve seçilen uygulamaların renk düzenini değiştirerek pilden tasarruf etmenizi ve göz yorgunluğunu azaltmanızı sağlar</string>
@@ -5910,8 +5973,6 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="pp_privacy_lab_operator_introduction_summary">Uygulamalar telefon numaranızı daha önce almışsa saklayabilir. Bu izni değiştirmek daha önce alınan telefon numaralarını silemez</string>
     <string name="pp_privacy_protection">Koruma</string>
     <string name="pp_privacy_protection_function">Gizlilik koruma özellikleri</string>
-    <string name="pp_privacy_risk_detection">Gizlilik risklerini tespit et</string>
-    <string name="pp_privacy_risk_detection_detail">Gizlilik risklerini otomatik olarak tespit edin ve koruma önlemleri hakkında öneriler alın</string>
     <string name="pp_privacy_safe_box">Özel alan</string>
     <string name="pp_private_file_dir">Özel dosyalar</string>
     <string name="pp_private_file_dir_detail">Öğeleri bir ekran kilidiyle şifreleyin ve koruyun</string>
@@ -6799,6 +6860,7 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
     <string name="size_suffix">%1$s %2$s</string>
+    <string name="size_suffix_separate">%1$s %2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skin_change_close_toast">Değişiklikler Güvenlik uygulamasını bir sonraki açışınızda uygulanacaktır</string>
     <string name="sms_address">Engelli alan listesi</string>
@@ -7102,6 +7164,8 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="st_confirm_dialog_summary_oversea_call">Yabancı telefon numaralarından gelen tüm aramalar engellenecektir.</string>
     <string name="st_confirm_dialog_summary_stranger_call">İstisnalarınızda veya kişilerinizde bulunmayan numaralardan gelen aramalar engellenecektir. Şimdi etkinleştirilsin mi?</string>
     <string name="st_confirm_dialog_title_oversea_call">Uluslararası aramalar engellensin mi?</string>
+    <string name="st_confirm_message_all_dialog_message_all_open_summary">İstisnalarınızda yer almayan herhangi bir numaradan veya bölgeden gelen mesaj ve multimedya mesajlar engellenecektir. Şimdi engellemek ister misiniz?</string>
+    <string name="st_confirm_message_all_dialog_message_strange_open_summary">İstisnalarınızda veya kişilerinizde bulunmayan herhangi bir numaradan ya da bölgeden gelen mesaj ve multimedya mesajlar engellenecektir. Şimdi engellemek ister misiniz?</string>
     <string name="st_filter_keywords_setting_summary1">Bu listedeki kelimeleri içeren bilinmeyen numaralardan gelen mesajlar engellenecektir</string>
     <string name="st_filter_keywords_setting_summary2">(Birden fazla anahtar kelimeyi ayırmak için virgül kullanın)</string>
     <string name="st_filter_keywords_setting_summary3">Bu listedeki kelimeleri içeren bilinmeyen numaralardan gelen mesajlara izin verilecektir</string>
@@ -7110,8 +7174,10 @@ Azaltılmış yan açı görünürlüğüne ek olarak, sistem, sizden başka bir
     <string name="st_hint_add_phonenumber">Telefon numarasını girin</string>
     <string name="st_hint_operatelist">Görünüşe göre bu kural zaten mevcut</string>
     <string name="st_intercept_all_dialog_title">Tüm aramalar engellensin mi?</string>
+    <string name="st_intercept_dialog_message_strange_title">Yabancılardan gelen mesajlar engellensin mi?</string>
     <string name="st_intercept_dialog_strange_title">Bilinmeyen numaralardan gelen aramalar engellensin mi?</string>
     <string name="st_intercept_dialog_title">Dikkat</string>
+    <string name="st_intercept_message_dialog_title">Tüm mesajlar engellensin mi?</string>
     <string name="st_mark_call_intercept_threshold_summary">Belirli bir sayıdan fazla bildirilen numaraları otomatik olarak engelle</string>
     <string name="st_mark_call_intercept_threshold_title">Engelleme eşiği</string>
     <string name="st_mark_number_group">Bildirilen numaralardan gelen aramaları engelle</string>
@@ -8104,7 +8170,6 @@ Kalan veri miktarı geçen aydan kalan veri miktarınıda içerir"</string>
     <string name="usb_insert_summary">USB cihazını bağlayın</string>
     <string name="usb_install_desc">Uygulamayı USB üzerinden yüklemek istiyor musunuz?</string>
     <string name="usb_mount">USB cihazını tak</string>
-    <string name="usb_mount_summary" />
     <string name="usbsharenet_exception_summary">"USB üzerinden paylaşılan internet kullanılarak internete bağlanılamıyor. Cihazınızın USB bağlantısını kontrol edin ve ardından Mi PC Suite'yi yeniden başlatın"</string>
     <string name="usbsharenet_exception_title">USB üzerinden paylaşılan interneti test et</string>
     <string name="usbsharenet_pc_exception_summary">USB üzerinden paylaşılan internet kullanılarak internete bağlanılamıyor. Bilgisayarınızın internet bağlantısını kontrol edin</string>
@@ -8562,6 +8627,7 @@ Sistemin tüm araba kazalarını algılayamayacağını lütfen unutmayın"</str
     <string name="wlan_change_protection_title">Ağ arası geçiş yapmaktan kaçın</string>
     <string name="wlan_optimization_summary">Wifi ağ gecikmesini azaltın</string>
     <string name="wlan_optimization_title">Wifi optimizasyonu</string>
+    <string name="write_calllog_consent_title">%1$s uygulamasının arama geçmişini düzenlemesine izin verilsin mi?</string>
     <string name="write_clipboard_tip_content">Bu izin uygulamaların öğeleri panoya kaydetmesine izin verir. İstenmeyen mesajlar panoyu normal kullanımınızı etkileyebilir</string>
     <string name="write_clipboard_tip_title">Öğeleri panoya kaydetme</string>
     <string name="wrong_password">Hatalı şifre</string>

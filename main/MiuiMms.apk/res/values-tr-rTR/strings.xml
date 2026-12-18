@@ -180,6 +180,8 @@ Tekrar deneyin"</string>
     <string name="calendar_date_picker_a11y_next_month">Gelecek aya göre değiştir</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya göre değiştir</string>
     <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="can_not_send_by_rcs">5G mesajlaşma kullanamazsınız</string>
     <string name="can_not_view_group_chat_stranger">Yabancıların ayrıntılarını göremiyorum</string>
     <string name="cancel">İptal et</string>
@@ -468,6 +470,8 @@ Tekrar deneyin"</string>
     <string name="feature_smart_sms_summary"><b>"Akıllı mesajlaşma gönderen kimliği tanıma ve akıllı menüler sunar</b>". Akıllı mesajlaşma kısmen Yulore tarafından sağlanmaktadır. Bu özelliği kullanmadan önce Yulore'nin "<font color="#B3000000"><a href="http://url3">Gizlilik politikası</a></font>"nı okuyun ve kabul edin"</string>
     <string name="file_expired">Bu dosyanın süresi doldu</string>
     <string name="file_name_too_long">Gönderilemedi. Dosya adı çok uzun</string>
+    <string name="flatshow_page_no">%1$d</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N-e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -744,6 +748,7 @@ Tekrar deneyin"</string>
     <string name="miuix_show_password">Şifreyi göster</string>
     <string name="miuix_stretchablewidget_collapsed">Daraltılmış</string>
     <string name="miuix_stretchablewidget_expanded">Genişletilmiş</string>
+    <string name="miuix_text_toolbar_select">Seç</string>
     <string name="mms">Multimedya</string>
     <string name="mms_5g_mms_privacy_policy">5G mesajlaşma gizlilik politikası</string>
     <string name="mms_5g_mms_privacy_policy_revoke">5G mesajlaşmanın gizlilik politikasına ilişkin onayınızı geri çekin</string>
@@ -1222,11 +1227,13 @@ Mobil veriyi açın ve bu sayfayı tekrar açın"</string>
     <string name="rcs_message">5G mesajları</string>
     <string name="rcs_message_disable">Bu mesaj ikinci alanda görüntülenemiyor</string>
     <string name="rcs_message_title">RCS mesajlaşma</string>
+    <string name="rcs_mobile">Çin mobil</string>
     <string name="rcs_more_bar_title">Daha fazla bilgi</string>
     <string name="rcs_msg">5G mesajları</string>
     <string name="rcs_msg_privacy_policy">5G mesajlaşma gizlilik politikası</string>
     <string name="rcs_my_black_chatbot_title">Engelleme listesi</string>
     <string name="rcs_not_online">5G mesajlaşma kullanılamaz. Ağ ayarlarınızı kontrol edip tekrar deneyin</string>
+    <string name="rcs_not_uniform">Kullandığınız Sim kart seçilen operatörle eşleşmiyor. Farklı bir Sim kart kullanın</string>
     <string name="rcs_offline">5G mesajlaşmada oturum açılmamış. Bir veya iki dakika bekleyin ve tekrar deneyin</string>
     <string name="rcs_offline_hint">5G mesajlaşma çevrimdışı. Bu mesajı iletemezsiniz</string>
     <string name="rcs_pref_category_rcs">RCS mesajlaşma</string>
@@ -1296,12 +1303,16 @@ Mobil veriyi açın ve bu sayfayı tekrar açın"</string>
     <string name="rcs_service_write_file_title">günlük yazma dosyası</string>
     <string name="rcs_setting">5G mesajlaşma ayarları</string>
     <string name="rcs_silence_message">Mesaj bildirimleri sessiz</string>
+    <string name="rcs_sim_1">Sim %d</string>
+    <string name="rcs_sim_2">Sim %d</string>
     <string name="rcs_summary_auto_resend_mms">Orijinal mesaj gönderilemezse 5G multimedya mesajlarını mesaja dönüştürün. Bu mesaj için operatörünüz sizi ücretlendirecektir</string>
     <string name="rcs_summary_auto_resend_sms">Orijinal mesaj gönderilemezse 5G metin mesajlarını mesaja dönüştürün. Bu mesaj için operatörünüz sizi ücretlendirecektir</string>
     <string name="rcs_summary_silence_message">Masaüstü istemcisi çalışırken bildirimler sessiz</string>
     <string name="rcs_summary_silence_message_translation_for_pad">Masaüstü istemcisi çalışırken mesaj bildirimlerini sessize al</string>
+    <string name="rcs_telecom">Çin Telecom</string>
     <string name="rcs_unable_send_file">Bu dosya gönderilemedi</string>
     <string name="rcs_unavailable">Şimdi 5G mesajlaşmayı kullanamıyorum. 5G Sim kart varsayılan veri kartınız değil</string>
+    <string name="rcs_unicom">Çin Unicom</string>
     <string name="rcs_up_not_online">5G mesajlaşma çevrimdışı. Ağ ayarlarınızı kontrol edin ve tekrar deneyin</string>
     <string name="rcs_wait_for_retry_text">Bekliyor</string>
     <string name="received_label">"Alındı: "</string>
@@ -1465,6 +1476,7 @@ Mobil veriyi açın ve bu sayfayı tekrar açın"</string>
     <string name="send_sms_with_location">Konumunuzu da içeren mesajlar gönderebilmek için bu uygulamanın konumunuza erişmesine izin verin. Bu izni ayarlardan verebilirsiniz</string>
     <string name="send_success">Başarıyla gönderildi</string>
     <string name="send_to">Kime:</string>
+    <string name="send_to_index_contact">%1$s/%2$s</string>
     <string name="sent_label">"Gönderildi: "</string>
     <string name="service_message_not_found">Mesajın süresi doldu veya kullanılamıyor</string>
     <string name="service_network_problem">Ağ sorunu nedeniyle gönderilemedi</string>

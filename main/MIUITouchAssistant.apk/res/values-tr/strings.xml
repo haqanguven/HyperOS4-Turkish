@@ -33,6 +33,9 @@
     <string name="applications">Uygulamalar</string>
     <string name="calendar_date_picker_a11y_next_month">Sonraki aya ertelendi</string>
     <string name="calendar_date_picker_a11y_prev_month">Önceki aya ertelendi</string>
+    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
+    <string name="calendar_date_picker_panel_label_month">Ay</string>
+    <string name="calendar_date_picker_panel_label_year">Yıl</string>
     <string name="category_others">Diğer</string>
     <string name="category_setting">Ayarlar</string>
     <string name="chinese_day_1">"/1"</string>
@@ -131,6 +134,7 @@
     <string name="enable_touch_assistant">Hızlı erişim</string>
     <string name="evening">Öğleden sonra</string>
     <string name="expand_button_title">Gelişmiş</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N-e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>

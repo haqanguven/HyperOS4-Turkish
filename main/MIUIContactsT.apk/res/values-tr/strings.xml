@@ -734,6 +734,7 @@ Neden: %s"</string>
     <string name="firewall_setting">Engelli listesi</string>
     <string name="five_letter">JKL</string>
     <string name="flow_use_analyse">Kullanım istatistikleri</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -1020,6 +1021,7 @@ Neden: %s"</string>
     <string name="miuix_show_password">Şifreyi göster</string>
     <string name="miuix_stretchablewidget_collapsed">Daraltılmış</string>
     <string name="miuix_stretchablewidget_expanded">Genişletilmiş</string>
+    <string name="miuix_text_toolbar_select">Seç</string>
     <string name="mobile_equipment_identification">Mobil cihaz kimliği</string>
     <string name="monday">Pazartesi</string>
     <string name="monday_short">Pazartesi</string>

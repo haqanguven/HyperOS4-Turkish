@@ -443,6 +443,7 @@ Dosyaları cihazınızdan Mi sürücü'ye taşımayı deneyin"</string>
     <string name="file_upload_nas">Dosyalar Xiaomi akıllı depolamaya başarıyla yüklendi</string>
     <string name="file_upload_pc">Öğeler %s klasörüne yükleniyor</string>
     <string name="file_upload_success">Yükleme başarıyla tamamlandı</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N/e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -744,9 +745,11 @@ Dosyaları cihazınızdan Mi sürücü'ye taşımayı deneyin"</string>
     <string name="mtrl_badge_numberless_content_description">Yeni bildirim</string>
     <string name="mtrl_chip_close_icon_content_description">%1$s kaldır</string>
     <string name="mtrl_exceed_max_badge_number_content_description">"%1$d'den fazla yeni bildirim"</string>
+    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Gelecek aya geç</string>
     <string name="mtrl_picker_a11y_prev_month">Önceki aya geç</string>
     <string name="mtrl_picker_announce_current_selection">Şu anki seçim: %1$s</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Bir tarih seçin</string>
     <string name="mtrl_picker_date_header_unselected">Seçilen tarih</string>
     <string name="mtrl_picker_day_of_week_column_header">Gün sütunu: %1$s</string>
@@ -866,6 +869,7 @@ Dosyaları cihazınızdan Mi sürücü'ye taşımayı deneyin"</string>
     <string name="operation_send">Gönder</string>
     <string name="operation_send_to_pc">Bilgisayara taşı</string>
     <string name="operation_set_pic_wallpaper">Duvar kağıdı olarak ayarla</string>
+    <string name="operation_share">Paylaş</string>
     <string name="operation_show_privacy_policy">Gizlilik politikasını göster</string>
     <string name="operation_show_sys">Gizli dosyaları göster</string>
     <string name="operation_sync_cloud_data_error">Bir sunucu hatası meydana geldi. Bir veya iki dakika bekleyin ve tekrar deneyin.</string>

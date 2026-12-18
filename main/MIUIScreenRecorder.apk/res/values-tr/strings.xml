@@ -224,6 +224,14 @@
     <string name="is_checked">Seçildi</string>
     <string name="is_go_home">Ekran kaydediciye geri dön</string>
     <string name="is_go_home_summary">Kaydı durdurduktan sonra ekran kaydedicinin başlangıç sayfasını aç</string>
+    <string name="island_action_mic_off">Mikrofon kapalı</string>
+    <string name="island_action_mic_on">Mikrofon açık</string>
+    <string name="island_action_stop">Kaydı durdur</string>
+    <string name="island_record_done">Tamamlandı</string>
+    <string name="island_title_countdown">Hazırlanıyor</string>
+    <string name="island_title_done">Tamamlandı</string>
+    <string name="island_title_recording">Kaydediliyor</string>
+    <string name="island_title_saving">Kaydediliyor</string>
     <string name="loopback_sound">Hoparlör</string>
     <string name="low_battery">Kayda başlamadan önce telefonunuzu şarj edin</string>
     <string name="low_battery_for_pad">Kayda başlamadan önce cihazınızı şarj edin</string>
@@ -314,6 +322,9 @@
     <string name="privacy_settings">Gizlilik</string>
     <string name="protect_oneself_when_recording">Arama kaydediliyor. Bu özelliği kullanırken sizin ve diğer kişilerin gizliliğini koruyun</string>
     <string name="quit_recording">Ekran kaydedici kapatıldı</string>
+    <string name="record_island_summary">Ekran kayıtlarına Xiaomi HyperIsland'ı dahil edin. Kapalı olduğunda, yalnızca ana ekran kaydedilir.</string>
+    <string name="record_island_title">Xiaomi Hyper adayı kaydet</string>
+    <string name="record_island_toast_recording">Ekran kaydını durdurun ve tekrar deneyin</string>
     <string name="record_time_too_short">Kaydedilen video çok kısa</string>
     <string name="recording_failure">Son kayıt başarısız oldu. Lütfen kaydı yeniden başlatın</string>
     <string name="recording_max_size">Kayıt maksimum video boyutu nedeniyle durduruldu ve otomatik olarak kaydedildi. Kayıt yapmaya devam etmek istiyorsanız yeni bir kayıt başlatabilirsiniz</string>
@@ -387,6 +398,7 @@
     <string name="solar_term_white_dews">Çiğ</string>
     <string name="solar_term_winter_begins">Kış başlıyor</string>
     <string name="solar_term_winter_solstice">Kış gündönümü</string>
+    <string name="sound_settings_category">Ses ayarları</string>
     <string name="sound_source">Ses kaynağı</string>
     <string name="sound_source_summary">Sistem sesleri veya mikrofon</string>
     <string name="sound_source_summary_without_system_sounds">Mikrofon kullan veya sesi sustur</string>
@@ -402,6 +414,7 @@
     <string name="sunday">Pazar</string>
     <string name="sunday_short">Pazar</string>
     <string name="sunday_shortest">P</string>
+    <string name="system_sound_title">Sistem sesini kaydet</string>
     <string name="tap_to_view">Görüntülemek için dokunun</string>
     <string name="thursday">Perşembe</string>
     <string name="thursday_short">Perşembe</string>
